@@ -1,0 +1,8 @@
+# makepkg and AppImage build output
+arch/*/src/
+arch/*/pkg/
+arch/*/86box-enhanced/
+arch/*/*.pkg.tar.*
+arch/*/*.AppImage
+arch/*/*.tgz
+arch/*/squashfs-root/

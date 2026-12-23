@@ -1,0 +1,61 @@
+# 86Box-Enhanced from the release AppImage: the same binary the AppImage users run, unpacked
+# into /opt (no FUSE needed), with an 86Box command, the desktop entry and icons.
+#
+# pkgver and sha256sums are filled in for each release by packaging/arch/update-bin.sh, which
+# the release workflow runs. To package a local AppImage instead:
+#
+#   packaging/arch/update-bin.sh /path/to/86Box-Enhanced-<version>-x86_64.AppImage
+#   cd packaging/arch/86box-enhanced-bin && ENHANCED_APPIMAGE_URL=file:///path/to/... makepkg
+
+pkgname=86box-enhanced-bin
+pkgver=0
+pkgrel=1
+pkgdesc='86Box with a visual preset Wizard: an emulator for classic IBM PC clones (AppImage build)'
+arch=('x86_64')
+url='https://github.com/akitaonrails/86Box-Enhanced'
+license=('GPL-2.0-or-later' 'CC-BY-4.0')
+depends=('glibc' 'hicolor-icon-theme' 'libglvnd' 'libx11' 'libxcb' 'libxkbcommon' 'libxkbcommon-x11' 'wayland')
+optdepends=(
+    '86box-roms: ROM files (the Wizard can also download the ROM set it was tested with)'
+    'ghostscript: Printing with Generic PostScript Printer'
+    'libpcap: Networking not limited to TCP/IP'
+)
+provides=('86box')
+conflicts=('86box' '86box-git' '86box-enhanced-git')
+options=('!strip' '!debug')
+_appimage="86Box-Enhanced-${pkgver}-x86_64.AppImage"
+_assets=6.0
+source=(
+    "${_appimage}::${ENHANCED_APPIMAGE_URL:-https://github.com/akitaonrails/86Box-Enhanced/releases/download/v${pkgver}/${_appimage}}"
+    "86box-assets-${_assets}.tgz::https://github.com/86Box/assets/archive/refs/tags/v${_assets}.tar.gz"
+)
+noextract=("${_appimage}")
+sha256sums=('SKIP'
+            'a99c42c907291d477e0b488d4ee5dfa151ec925179746733ca19f94ae97fcc01')
+
+prepare() {
+    chmod +x "$_appimage"
+    rm -rf squashfs-root
+    "./$_appimage" --appimage-extract >/dev/null
+}
+
+package() {
+    install -d "$pkgdir/opt"
+    cp -a squashfs-root "$pkgdir/opt/86box-enhanced"
+    # The AppImage's own entries and icon links point into its root; the system's are below.
+    rm -f "$pkgdir/opt/86box-enhanced/"*.desktop "$pkgdir/opt/86box-enhanced/"*.png "$pkgdir/opt/86box-enhanced/.DirIcon"
+    chmod -R u=rwX,go=rX "$pkgdir/opt/86box-enhanced"
+
+    install -d "$pkgdir/usr/bin"
+    cat > "$pkgdir/usr/bin/86Box" <<'EOF'
+#!/bin/sh
+exec /opt/86box-enhanced/AppRun "$@"
+EOF
+    chmod 755 "$pkgdir/usr/bin/86Box"
+
+    install -Dm644 squashfs-root/usr/share/applications/net.86box.86Box.desktop -t "$pkgdir/usr/share/applications"
+    cp -a squashfs-root/usr/share/icons "$pkgdir/usr/share/"
+    [ -d squashfs-root/usr/share/metainfo ] && cp -a squashfs-root/usr/share/metainfo "$pkgdir/usr/share/"
+    install -d "$pkgdir/usr/share/86Box/assets"
+    cp -a "assets-${_assets}/sounds" "$pkgdir/usr/share/86Box/assets"
+}

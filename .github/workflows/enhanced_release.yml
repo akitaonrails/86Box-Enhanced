@@ -1,0 +1,175 @@
+name: 86Box-Enhanced release
+
+# The fork's own packages, run by hand (Actions > 86Box-Enhanced release > Run workflow):
+#
+# - AppImages for x86_64 and arm64 (packaging/appimage/build.sh, as built locally).
+# - The Arch package 86box-enhanced-bin, made from the x86_64 AppImage
+#   (packaging/arch/86box-enhanced-bin, packaging/arch/update-bin.sh).
+#
+# With "publish" ticked, it also creates the GitHub release v<version> at the commit built, with
+# those files, and, when the repository has an AUR_SSH_PRIVATE_KEY secret (the key of the AUR
+# account that maintains 86box-enhanced-bin), pushes the updated PKGBUILD and .SRCINFO to the
+# AUR. The version is the one the packages use: CMakeLists.txt's, the commit count and the commit
+# (7.0.r30398.gf7e61a87a).
+#
+# packaging/arch/86box-enhanced-git builds from source on the user's machine and needs no CI.
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Create the GitHub release (and update the AUR package if AUR_SSH_PRIVATE_KEY is set)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+
+  appimage:
+    name: AppImage, ${{ matrix.arch }}
+    runs-on: ${{ matrix.runner }}
+    strategy:
+      fail-fast: true
+      matrix:
+        include:
+          - arch: x86_64
+            runner: ubuntu-26.04
+          - arch: aarch64
+            runner: ubuntu-26.04-arm
+    outputs:
+      version: ${{ steps.build.outputs.version }}
+
+    steps:
+      # The Qt 6 list from cmake_linux.yml, plus libarchive for the preset Wizard.
+      - name: Install dependencies
+        run: >-
+          sudo apt update && sudo apt install
+          build-essential ninja-build libfreetype-dev libgles2-mesa-dev libsdl3-dev libpng-dev
+          libc6-dev libopenal-dev libslirp-dev libfluidsynth-dev libvdeplug-dev
+          libserialport-dev libzstd-dev libarchive-dev
+          qt6-base-dev qt6-base-private-dev qt6-tools-dev qt6-tools-dev-tools qt6-l10n-tools
+          qt6-translations-l10n libevdev-dev libxkbcommon-x11-dev libvulkan-dev
+
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0  # the version counts the commits
+
+      - name: Build the AppImage
+        id: build
+        run: |
+          out="$RUNNER_TEMP/appimage"
+          file="$(packaging/appimage/build.sh "$out" | tail -n 1)"
+          name="$(basename "$file")"
+          version="${name#86Box-Enhanced-}"
+          echo "file=$file" >> "$GITHUB_OUTPUT"
+          echo "version=${version%-${{ matrix.arch }}.AppImage}" >> "$GITHUB_OUTPUT"
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: 86Box-Enhanced-${{ steps.build.outputs.version }}-${{ matrix.arch }}.AppImage
+          path: ${{ steps.build.outputs.file }}
+          if-no-files-found: error
+
+  arch:
+    name: Arch package (86box-enhanced-bin)
+    needs: appimage
+    runs-on: ubuntu-26.04
+    container: archlinux:base-devel
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Download the x86_64 AppImage
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: 86Box-Enhanced-${{ needs.appimage.outputs.version }}-x86_64.AppImage
+          path: appimage
+
+      # makepkg refuses to run as root.
+      - name: Make the package
+        run: |
+          pacman -Syu --noconfirm --needed git
+          useradd -m builder
+          chown -R builder: .
+          appimage="$PWD/appimage/86Box-Enhanced-${{ needs.appimage.outputs.version }}-x86_64.AppImage"
+          su builder -c "packaging/arch/update-bin.sh '$appimage'"
+          su builder -c "cd packaging/arch/86box-enhanced-bin && ENHANCED_APPIMAGE_URL='file://$appimage' makepkg --noconfirm"
+
+      - name: Upload the package
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: 86box-enhanced-bin-${{ needs.appimage.outputs.version }}
+          path: |
+            packaging/arch/86box-enhanced-bin/*.pkg.tar.zst
+            packaging/arch/86box-enhanced-bin/PKGBUILD
+            packaging/arch/86box-enhanced-bin/.SRCINFO
+          include-hidden-files: true
+          if-no-files-found: error
+
+  release:
+    name: GitHub release
+    if: inputs.publish
+    needs: [appimage, arch]
+    runs-on: ubuntu-26.04
+    permissions:
+      contents: write
+
+    steps:
+      - name: Download the packages
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          path: dist
+          merge-multiple: true
+
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.appimage.outputs.version }}
+        run: |
+          gh release create "v$VERSION" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "86Box-Enhanced $VERSION" \
+            --notes "86Box with the VM Manager's preset Wizard, built from $GITHUB_SHA." \
+            dist/*.AppImage dist/*.pkg.tar.zst
+
+  aur:
+    name: AUR (86box-enhanced-bin)
+    if: inputs.publish
+    needs: [appimage, release]
+    runs-on: ubuntu-26.04
+    container: archlinux:base-devel
+
+    steps:
+      - name: Download the PKGBUILD
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: 86box-enhanced-bin-${{ needs.appimage.outputs.version }}
+          path: pkg
+
+      - name: Push to the AUR
+        env:
+          AUR_KEY: ${{ secrets.AUR_SSH_PRIVATE_KEY }}
+          VERSION: ${{ needs.appimage.outputs.version }}
+        run: |
+          if [ -z "$AUR_KEY" ]; then
+            echo "No AUR_SSH_PRIVATE_KEY secret: the AUR package is left as it is."
+            exit 0
+          fi
+          pacman -Syu --noconfirm --needed git openssh
+          install -d -m 700 ~/.ssh
+          printf '%s\n' "$AUR_KEY" > ~/.ssh/aur && chmod 600 ~/.ssh/aur
+          ssh-keyscan -t ed25519 aur.archlinux.org >> ~/.ssh/known_hosts
+          export GIT_SSH_COMMAND="ssh -i ~/.ssh/aur"
+          git clone ssh://aur@aur.archlinux.org/86box-enhanced-bin.git aur
+          cp pkg/PKGBUILD pkg/.SRCINFO aur/
+          cd aur
+          git config user.name "86Box-Enhanced release"
+          git config user.email "noreply@github.com"
+          git add PKGBUILD .SRCINFO
+          git diff --cached --quiet && { echo "AUR package already at $VERSION"; exit 0; }
+          git commit -m "Update to $VERSION"
+          git push origin HEAD:master
