@@ -4169,6 +4169,15 @@
      ]
     ],
     [
+     "Adaptec AHA-154xCF #1",
+     [
+      [
+       "bios_addr",
+       "DC000"
+      ]
+     ]
+    ],
+    [
      "Hard disks",
      [
       [
@@ -9864,6 +9873,15 @@
       [
        "scsicard_1",
        "aha2940"
+      ]
+     ]
+    ],
+    [
+     "Adaptec AHA-2940 (AIC-7870) #1",
+     [
+      [
+       "bios",
+       "1"
       ]
      ]
     ],
