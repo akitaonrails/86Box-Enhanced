@@ -1,0 +1,71 @@
+/*
+ * 86Box    A hypervisor and IBM PC system emulator that specializes in
+ *          running old operating systems and software designed for IBM
+ *          PC systems and compatibles from 1981 through fairly recent
+ *          system designs based on the PCI bus.
+ *
+ *          This file is part of the 86Box distribution.
+ *
+ *          Preset library for the VM Manager wizard: where pre-installed
+ *          hard disk images ("masters") and install media live, copying a
+ *          master into a new machine, and importing downloaded archives.
+ *
+ *          Layout under the library folder:
+ *            images/hdd/<preset>/<os>/   86box.cfg, disk.img, nvr/ (a master)
+ *            media/<os>/                 disk images and CD images
+ *            downloads/<os>/             archives as downloaded (WinWorld etc.)
+ *
+ * Authors: AkitaOnRails
+ *
+ *          Copyright 2026 AkitaOnRails
+ */
+#ifndef QT_PRESETLIBRARY_HPP
+#define QT_PRESETLIBRARY_HPP
+
+#include <QString>
+#include <QStringList>
+
+class PresetLibrary {
+public:
+    explicit PresetLibrary(const QString &root = QString());
+
+    // $INFINITEPC_ROOT if set, else <data dir>/86Box/library.
+    static QString defaultRoot();
+    const QString &root() const { return root_; }
+
+    // The master for a preset and OS, or "" if there is none (86box.cfg and disk.img present).
+    QString masterDir(const QString &preset, const QString &os) const;
+    QString mediaDir(const QString &os) const;
+    QString downloadsDir(const QString &os) const;
+
+    // Copy a master into an empty folder: the disk (sparse), the CMOS (nvr/) and the
+    // configuration. The master itself is never written to. Returns false and sets error on failure.
+    static bool copyMaster(const QString &masterDir, const QString &destDir, QString *error);
+    // Copy a file without writing its runs of zero blocks, so disk images stay sparse.
+    static bool copySparse(const QString &from, const QString &to, QString *error);
+
+    static bool isFloppyImage(const QString &path);
+    static bool isCdImage(const QString &path);
+    static bool isArchive(const QString &path);
+
+    struct Found {
+        QStringList floppies; // in disk order
+        QStringList cds;
+    };
+    // Disk images under the OS's media folder (and its sub-folders).
+    Found findMedia(const QString &os) const;
+    static Found findMediaIn(const QString &dir);
+
+    // Extract the disk and CD images from an archive into destDir. Returns how many were
+    // extracted, or -1 and sets error.
+    static int importArchive(const QString &archive, const QString &destDir, QString *error);
+
+    // Write an .m3u playlist of floppies (relative to its folder) so the floppy menu can step
+    // through the set. Returns the playlist path, or "" on failure.
+    static QString writePlaylist(const QStringList &floppies, const QString &path);
+
+private:
+    QString root_;
+};
+
+#endif

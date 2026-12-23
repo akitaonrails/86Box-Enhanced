@@ -130,6 +130,7 @@
         <file>qt/icons/interpreter.ico</file>
         <file>qt/icons/recompiler.ico</file>
         <file>qt/icons/new_vm.ico</file>
+        <file>qt/icons/preset_wizard.png</file>
         <file>qt/icons/take_screenshot.ico</file>
         <file>qt/icons/take_raw_screenshot.ico</file>
         <file>qt/icons/copy_screenshot.ico</file>

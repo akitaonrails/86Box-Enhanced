@@ -74,6 +74,7 @@ public slots:
     void cadButtonPressed() const;
     void searchSystems(const QString &text) const;
     void newMachineWizard();
+    void presetWizard();
     void updateGlobalSettings();
     void deleteSystem(VMManagerSystem *sysconfig);
     void addNewSystem(const QString &name, const QString &dir, const QString &displayName = QString(), const QString &configFile = {});
@@ -99,6 +100,7 @@ public slots:
     void       setPaneSizes(const QList<int> &sizes);
 
 private:
+    void addCreatedSystem(const QString &configFile, const QString &displayName);
     Ui::VMManagerMain *ui;
 
     VMManagerModel   *vm_model;

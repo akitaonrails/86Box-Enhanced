@@ -326,6 +326,15 @@ add_library(ui STATIC
     qt_vmmanager_details.ui
     qt_vmmanager_addmachine.cpp
     qt_vmmanager_addmachine.hpp
+    qt_vmmanager_presetwizard.cpp
+    qt_vmmanager_presetwizard.hpp
+    qt_presetcatalog.cpp
+    qt_presetcatalog.hpp
+    qt_presetlibrary.cpp
+    qt_presetlibrary.hpp
+    qt_romdownloader.cpp
+    qt_romdownloader.hpp
+    presets/presets.qrc
     qt_vmmanager_detailsection.cpp
     qt_vmmanager_detailsection.hpp
     qt_vmmanager_detailsection.ui
@@ -476,6 +485,15 @@ target_link_libraries(plat PRIVATE
     Qt${QT_MAJOR}::Network
     Threads::Threads
 )
+
+# The preset wizard imports downloaded archives and the ROM set through libarchive, as
+# media mounting does (src/utils).
+find_package(PkgConfig REQUIRED)
+if(LibArchive_ROOT)
+    list(APPEND CMAKE_PREFIX_PATH "${LibArchive_ROOT}")
+endif()
+pkg_check_modules(LIBARCHIVE REQUIRED IMPORTED_TARGET libarchive)
+target_link_libraries(ui PRIVATE PkgConfig::LIBARCHIVE)
 
 target_link_libraries(ui PRIVATE
     Qt${QT_MAJOR}::Widgets
@@ -799,4 +817,17 @@ if(BUILD_TESTING)
         endif()
     endif()
     add_test(NAME PC98_118_DeviceConfig COMMAND pc98_118_deviceconfig_tests)
+
+    add_executable(presetwizard_tests
+        ../../tests/qt/presetwizard_test.cpp
+        qt_presetcatalog.cpp qt_presetcatalog.hpp
+        qt_presetlibrary.cpp qt_presetlibrary.hpp
+        qt_romdownloader.cpp qt_romdownloader.hpp
+    )
+    target_include_directories(presetwizard_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})
+    target_compile_definitions(presetwizard_tests PRIVATE
+        PRESET_CATALOG="${CMAKE_CURRENT_SOURCE_DIR}/presets/catalog.json")
+    target_link_libraries(presetwizard_tests PRIVATE
+        Qt${QT_MAJOR}::Core Qt${QT_MAJOR}::Network PkgConfig::LIBARCHIVE GTest::gtest_main)
+    add_test(NAME PresetWizard COMMAND presetwizard_tests)
 endif()

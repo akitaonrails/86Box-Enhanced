@@ -34,6 +34,7 @@
 #include "ui_qt_vmmanager_main.h"
 #include "qt_vmmanager_model.hpp"
 #include "qt_vmmanager_addmachine.hpp"
+#include "qt_vmmanager_presetwizard.hpp"
 
 extern VMManagerMainWindow *vmm_main_window;
 
@@ -398,6 +399,9 @@ illegal_chars:
             QAction newMachineAction(tr("&New machine…"));
             contextMenu.addAction(&newMachineAction);
             connect(&newMachineAction, &QAction::triggered, this, &VMManagerMain::newMachineWizard);
+            QAction presetAction(tr("New machine from a &preset (Wizard)…"));
+            contextMenu.addAction(&presetAction);
+            connect(&presetAction, &QAction::triggered, this, &VMManagerMain::presetWizard);
 
             contextMenu.exec(ui->listView->viewport()->mapToGlobal(pos));
         }
@@ -701,6 +705,40 @@ VMManagerMain::newMachineWizard()
 }
 
 void
+VMManagerMain::presetWizard()
+{
+    VMManagerPresetWizard wizard(this);
+    if (wizard.exec() != QDialog::Accepted)
+        return;
+    // The wizard wrote a complete machine, so add it without opening Settings first.
+    addCreatedSystem(wizard.createdConfig(), wizard.displayName());
+}
+
+// Add a machine that was just created on disk, select it, and rescan the rest in the background.
+void
+VMManagerMain::addCreatedSystem(const QString &configFile, const QString &displayName)
+{
+    auto *added = new VMManagerSystem(configFile);
+    if (added->isValid()) {
+        if (!displayName.isEmpty())
+            added->setDisplayName(displayName);
+        vm_model->addConfigToModel(added);
+
+        const QModelIndex srcIndex = vm_model->getIndexForConfigFile(added->config_file);
+        if (srcIndex.isValid()) {
+            const QModelIndex mapped = proxy_model->mapFromSource(srcIndex);
+            ui->listView->setCurrentIndex(mapped);
+            ui->listView->scrollTo(mapped, QAbstractItemView::PositionAtCenter);
+        }
+    } else {
+        delete added;
+    }
+
+    // Verify the rest of the filesystem in the background (no blocking dialog)
+    startBackgroundDiscovery();
+}
+
+void
 VMManagerMain::addNewSystem(const QString &name, const QString &dir, const QString &displayName, const QString &configFile)
 {
     const auto newSystemDirectory = QDir(QDir::cleanPath(dir + "/" + name));
@@ -766,24 +804,7 @@ VMManagerMain::addNewSystem(const QString &name, const QString &dir, const QStri
                 const auto newPath = new_system->config_file.absoluteFilePath();
                 delete new_system;
 
-                auto *added = new VMManagerSystem(newPath);
-                if (added->isValid()) {
-                    if (!displayName.isEmpty())
-                        added->setDisplayName(displayName);
-                    vm_model->addConfigToModel(added);
-
-                    const QModelIndex srcIndex = vm_model->getIndexForConfigFile(added->config_file);
-                    if (srcIndex.isValid()) {
-                        const QModelIndex mapped = proxy_model->mapFromSource(srcIndex);
-                        ui->listView->setCurrentIndex(mapped);
-                        ui->listView->scrollTo(mapped, QAbstractItemView::PositionAtCenter);
-                    }
-                } else {
-                    delete added;
-                }
-
-                // Verify the rest of the filesystem in the background (no blocking dialog)
-                startBackgroundDiscovery();
+                addCreatedSystem(newPath, displayName);
             });
 }
 

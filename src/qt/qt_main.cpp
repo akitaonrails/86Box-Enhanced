@@ -97,6 +97,7 @@ extern "C" {
 #include "qt_vmmanager_clientsocket.hpp"
 #include "qt_vmmanager_config.hpp"
 #include "qt_vmmanager_mainwindow.hpp"
+#include "qt_vmmanager_presetwizard.hpp"
 
 #include "qt_osd.hpp"
 
@@ -531,6 +532,7 @@ main(int argc, char *argv[])
     app.setApplicationName(EMU_NAME);
     Q_INIT_RESOURCE(qt_resources);
     Q_INIT_RESOURCE(qt_translations);
+    Q_INIT_RESOURCE(presets);
 
 #ifdef __APPLE__
     CocoaEventFilter cocoafilter;
@@ -586,8 +588,11 @@ main(int argc, char *argv[])
                              QObject::tr("%1 could not find any usable ROM images.\n\nPlease <a href=\"%2\">download</a> a ROM set and extract it into the \"roms\" directory.").arg(EMU_NAME, EMU_ROMS_URL),
                              QMessageBox::Ok);
         fatalbox.setTextFormat(Qt::TextFormat::RichText);
+        // The preset wizard's pinned ROM set can be fetched right here.
+        const auto *download = fatalbox.addButton(QObject::tr("Download ROMs…"), QMessageBox::AcceptRole);
         fatalbox.exec();
-        return 6;
+        if (fatalbox.clickedButton() != download || !VMManagerPresetWizard::downloadPinnedRoms(nullptr) || !pc_init_roms())
+            return 6;
     }
 
     if (start_vmm) {

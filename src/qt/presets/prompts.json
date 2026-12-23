@@ -1,0 +1,932 @@
+{
+ "model": "Nano Banana 2 (fal.ai) via Blender MCP generate_image",
+ "style_reference": "style-reference.jpg",
+ "items": [
+  {
+   "id": "ibm-pc-xt",
+   "prompt": "Clean isometric 3D product illustration of IBM 5160 Personal Computer XT desktop system unit with an IBM 5153 Color Display (CGA) sitting on top and an IBM Model F 83-key XT keyboard in front. No mouse. Low, wide, boxy steel-and-plastic system unit in IBM pearl-white/light beige, about 50 cm wide, with a monitor resting directly on its flat lid. Front panel: small rectangular badge at the top-left corner, horizontal ventilation slots along the lower left, and a recessed black drive area on the right holding two side-by-side 5.25\" bays (left: floppy drive with a horizontal slot and a flip-down latch; right: either a second floppy or the fixed-disk bay with plain bezel). The 5153 colour monitor is a squarish off-white CRT cabinet with slightly rounded edges, a vented top, two round knobs at the lower right of the bezel, and a dark curved 13-inch tube. The Model F keyboard is heavy, beige with grey keycaps, wedge-shaped, connected by a thick coiled cable. On screen: A 4-colour CGA screen: white C:\\> DOS prompt after a DIR listing, or a CGA business app (e.g. a cyan/magenta palette chart). Chunky 40/80-column text. Render it in exactly the same illustration style, camera angle, lighting and background as the first reference image (a different computer); the other reference photos show what this machine really looks like, so follow them for shape, colour and details. Soft studio lighting, gentle shadow, subtle warm off-white gradient background, accurate proportions, matte plastic textures, no text labels, no logos, centered with margin.",
+   "images": [
+    "style-reference.jpg",
+    "refs/ibm-pc-xt-0.jpg",
+    "refs/ibm-pc-xt-1.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/IBM_Personal_Computer_XT_with_5153_Color_Monitor_%2853998049768%29.jpg/1280px-IBM_Personal_Computer_XT_with_5153_Color_Monitor_%2853998049768%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/IBM_PC_XT_color.jpg/1280px-IBM_PC_XT_color.jpg"
+   ],
+   "accuracy_notes": "Same chassis as the 5150 but sold with a hard disk; no cassette port. Power switch is a large red paddle on the RIGHT SIDE near the REAR, not on the front. Model F XT keyboard has 10 function keys in TWO COLUMNS ON THE LEFT, no separate cursor keys, no LEDs, a small Enter key. Monitor sits directly on the unit (no swivel stand). Early XTs had full-height drives; later (1986) ones half-height — the preset's 3.5\" 720K drive is an emulator convenience and would not have been visible on a real XT. The XT's first monitor offerings were 5151 green mono or 5153 CGA colour; use 5153 for CGA.",
+   "template": "v1"
+  },
+  {
+   "id": "olivetti-m24",
+   "prompt": "Clean isometric 3D product illustration of Olivetti M24 desktop (the same machine AT&T sold as the PC 6300): low system unit, the Olivetti 12\" monitor on a tilt/swivel pedestal on top, Olivetti keyboard in front; a small mouse was optional. Flat, wide system unit in light warm grey/off-white with a dark charcoal front panel strip. The two half-height 5.25\" floppy (or floppy + hard disk) drives are stacked one above the other on the RIGHT side of the front panel, with small square badge plate on the left side and a power LED. The monitor is an off-white CRT cabinet on a round tilt/swivel foot, either green monochrome or colour, with a high-resolution 640x400 crisp display. The keyboard is a long, flat off-white board with grey keys, a separate numeric keypad and a row of function keys along the top. AT&T 6300 version is the same shape in a lighter cream with a dark front panel. On screen: Sharp 640x400 text: an MS-DOS 2.11/3.x prompt with a directory listing, or a green-on-black word-processor screen. Text should look noticeably crisper (more scan lines) than CGA. Render it in exactly the same illustration style, camera angle, lighting and background as the first reference image (a different computer); the other reference photos show what this machine really looks like, so follow them for shape, colour and details. Soft studio lighting, gentle shadow, subtle warm off-white gradient background, accurate proportions, matte plastic textures, no text labels, no logos, centered with margin.",
+   "images": [
+    "style-reference.jpg",
+    "refs/olivetti-m24-0.jpg",
+    "refs/olivetti-m24-1.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Olivetti_M24_%281987_-_1988%29.jpg/1280px-Olivetti_M24_%281987_-_1988%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/4/48/Vintage_ATT_6300.jpg"
+   ],
+   "accuracy_notes": "Not an IBM beige box: the drives are stacked VERTICALLY on the right, the unit is low and wide, and the monitor is on a pedestal rather than directly on the case. Keyboard layout differs from IBM's (Olivetti's own design; early keyboards had 18 function keys along the top — exact count uncertain). Check reference photos for the exact front-panel arrangement; do not show any brand wordmarks.",
+   "template": "v1"
+  },
+  {
+   "id": "compaq-portable",
+   "prompt": "Clean isometric 3D product illustration of Compaq Portable (1983) luggable computer, standing upright with its detachable keyboard unclipped and lying in front of it. Built-in 9\" monochrome monitor. No separate monitor, no mouse. A sewing-machine-sized luggable box in Compaq's greige/light putty colour, roughly 50 x 40 x 22 cm, with a sturdy carrying handle on the top. The front face, when the keyboard is removed, shows a small 9-inch green-phosphor CRT on the LEFT and two half-height 5.25\" floppy drives stacked vertically on the RIGHT, set in a dark recessed panel, with a small badge strip above. The keyboard is a full-width beige keyboard with grey keys that normally clips over the front as a lid and is connected by a coiled cable. Squared-off case with rounded vertical edges and a slightly textured finish. On screen: Green-on-black monochrome text on the tiny 9\" screen: a DOS 1.x/2.x A> prompt or a WordStar/Lotus 1-2-3 screen. Render it in exactly the same illustration style, camera angle, lighting and background as the first reference image (a different computer); the other reference photos show what this machine really looks like, so follow them for shape, colour and details. Soft studio lighting, gentle shadow, subtle warm off-white gradient background, accurate proportions, matte plastic textures, no text labels, no logos, centered with margin.",
+   "images": [
+    "style-reference.jpg",
+    "refs/compaq-portable-0.jpg",
+    "refs/compaq-portable-1.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Compaq-Portable.jpg/1280px-Compaq-Portable.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c7/Compaq_portable.jpg"
+   ],
+   "accuracy_notes": "The monitor is BUILT IN (green, 9\", left side) — do not add an external monitor. Drives stacked vertically on the right. Handle is on TOP of the case. 28 lb luggable, not a laptop: no hinged screen, no battery. Keyboard clips over the front face when carried. Colour is greige, not bright white.",
+   "template": "v1"
+  },
+  {
+   "id": "ibm-pc-5150",
+   "prompt": "Clean isometric 3D product illustration of IBM 5150 Personal Computer (1981) with two full-height floppy drives, an IBM 5153 Color Display (CGA) on top, and the IBM Model F 83-key keyboard. No mouse, no hard disk. Classic low, wide pearl-white/beige system unit with a monitor sitting directly on top. Front panel: small rectangular badge at the top-left, a block of horizontal vent slots on the lower left, and on the right a black recessed area with TWO FULL-HEIGHT 5.25\" floppy drives side by side, each with a horizontal slot and a lever-style door latch. The 5153 monitor is a squarish off-white cabinet with a dark, curved 13-inch CRT and two round control knobs at the lower right. The Model F keyboard is a heavy beige wedge with grey keys and a coiled cable. On screen: CGA colour: white text on black with a DOS A> prompt and a few lines of BASIC/DOS output, or a cyan-magenta-white CGA graphic. Render it in exactly the same illustration style, camera angle, lighting and background as the first reference image (a different computer); the other reference photos show what this machine really looks like, so follow them for shape, colour and details. Soft studio lighting, gentle shadow, subtle warm off-white gradient background, accurate proportions, matte plastic textures, no text labels, no logos, centered with margin.",
+   "images": [
+    "style-reference.jpg",
+    "refs/ibm-pc-5150-0.jpg",
+    "refs/ibm-pc-5150-1.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Ibm_pc_5150.jpg/1280px-Ibm_pc_5150.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/6/69/IBM_PC_5150.jpg"
+   ],
+   "accuracy_notes": "Both drives are FULL-HEIGHT, side by side, occupying the right two-thirds of the front; no hard-disk light. Power switch is the big red paddle on the RIGHT SIDE at the REAR. Model F keyboard: 10 function keys in two columns on the LEFT, no arrow-key cluster, no LEDs. The 5153 colour monitor shipped from 1983; a 1981 setup might show the 5151 green mono — with a CGA preset use the 5153.",
+   "template": "v1"
+  },
+  {
+   "id": "tandy-1000",
+   "prompt": "Clean isometric 3D product illustration of Tandy 1000 SX desktop with a Tandy colour monitor (CM-5/CM-11 class), the separate Tandy 90-key keyboard, and a Tandy deluxe joystick. No mouse. Wide, low desktop system unit in light beige/off-white, with two half-height 5.25\" floppy drives stacked vertically on the RIGHT of the front panel, a smaller badge area on the left and, on the front, joystick ports and a volume knob near the lower edge. The colour monitor is a boxy CRT with a dark grey/charcoal bezel sitting on top of the unit. The separate keyboard is a long, light beige board with function keys F1–F12 in a row across the TOP and a numeric keypad. A small analogue joystick with a square base and a single stick sits beside the keyboard. On screen: A 16-colour 320x200 Sierra adventure game in Tandy graphics, e.g. a King's Quest scene with a castle, green grass and blue sky, with a text parser line at the bottom. Render it in exactly the same illustration style, camera angle, lighting and background as the first reference image (a different computer); the other reference photos show what this machine really looks like, so follow them for shape, colour and details. Soft studio lighting, gentle shadow, subtle warm off-white gradient background, accurate proportions, matte plastic textures, no text labels, no logos, centered with margin.",
+   "images": [
+    "style-reference.jpg",
+    "refs/tandy-1000-0.jpg",
+    "refs/tandy-1000-1.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Tandy_1000_SX_with_IBM_Monitor.jpg/1280px-Tandy_1000_SX_with_IBM_Monitor.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Tandy_1000_computer_original.jpg/1280px-Tandy_1000_computer_original.jpg"
+   ],
+   "accuracy_notes": "Tandy 1000 machines had two front joystick ports and a headphone/volume control — they were home PCs, not IBM clones visually. Keyboard F-keys are along the top (unlike the IBM Model F). Monitor often had a darker bezel than the case. The original 1984 Tandy 1000 (in the reference) is very similar to the SX; exact SX front-panel details (badge position) may differ slightly.",
+   "template": "v1"
+  },
+  {
+   "id": "turbo-xt",
+   "prompt": "Clean isometric 3D product illustration of A generic 1986 Taiwanese 'Turbo XT' clone desktop with an amber monochrome monitor (Hercules) on top and a generic 84-key XT-style keyboard. No mouse, modelled on the FIRST reference photo: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Plain beige/light grey flip-top XT-style desktop case, same footprint as an IBM PC, with a hinged or slide-off metal lid. Front panel on the left: small square 'TURBO' push button, a green power LED and an amber/yellow turbo LED, a round key lock; on the right one half-height 5.25\" floppy drive with a lever latch and a half-height hard disk with a red activity LED behind a blank bezel. The monitor is a 12\" generic amber monochrome CRT in a beige or dark brown/black cabinet with a tilt base. Generic clone keyboard, beige with function keys in two columns on the left. On screen: Amber-on-black Hercules text: a C:\\> prompt or a Lotus 1-2-3 spreadsheet in sharp 720x348 monochrome. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/turbo-xt-0.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/PC%27s_Limited_Turbo_PC.jpg/1280px-PC%27s_Limited_Turbo_PC.jpg"
+   ],
+   "accuracy_notes": "1986 clones had a TURBO button and LEDs but no 2-digit MHz display yet (those appeared around 1988-89). Amber phosphor, not green. No brand badges; generic look. Keyboard should be XT layout (F-keys on the left). Reference: a 1985 PC's Limited Turbo PC, a real turbo XT clone (its monitor is green, use amber).",
+   "template": "v2"
+  },
+  {
+   "id": "ibm-pcjr",
+   "prompt": "Clean isometric 3D product illustration of IBM PCjr (1984) with the IBM PCjr Color Display (4863), the infrared wireless 'chiclet' keyboard, and a PCjr joystick. No mouse, modelled on the FIRST 2 reference photos: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Compact, off-white/light grey system unit with a sloping vented top. Front panel: one half-height 5.25\" floppy drive at the upper RIGHT, and two side-by-side ROM-cartridge slots with flip-up dust covers along the lower front, a small badge and power LED at the left. The PCjr colour display is a compact off-white CRT cabinet with a squarish dark screen and vented sides, set on top or beside the unit. The cordless keyboard is a thin off-white slab with small rectangular rubber chiclet keys with no printed legends on the keytops (legends printed above the keys on the plate), no cable. A small beige analogue joystick sits beside. On screen: A bright 16-colour fantasy adventure scene: a small hero in front of a grey castle with green grass and blue sky. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin. It must not look like an IBM PC: a smaller unit with a single floppy drive and a vented left front, and a small cordless chiclet keyboard with no cable and no separate function-key or numeric block, exactly as in the photos.",
+   "images": [
+    "refs/ibm-pcjr-0.jpg",
+    "refs/ibm-pcjr-1.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Ibm_pcjr_with_display.jpg/1280px-Ibm_pcjr_with_display.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/8/88/IBM_PCjr_Personal_computers_%28cropped%29.jpg"
+   ],
+   "accuracy_notes": "The 1984 keyboard is the CHICLET Freeboard (wireless infrared, battery powered) — the later 1984/85 replacement had typewriter-style keys; for 1984 use chiclet. Two cartridge slots on the front. Single floppy only. Unit is smaller than an IBM PC. Expansion 'sidecars' attach to the right side (optional).",
+   "edited": "screen text made generic (no named games/characters)",
+   "template": "v2",
+   "retried": "first try copied the IBM 5150 style image: two floppy drives and a full corded IBM keyboard"
+  },
+  {
+   "id": "mindset",
+   "prompt": "Clean isometric 3D product illustration of Mindset Personal Computer (1984): the main unit with the stacked matching floppy-drive module, Mindset colour monitor, the Mindset keyboard and its two-button mouse, modelled on the FIRST reference photo: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). A sleek, low, dark charcoal/graphite grey system with crisp industrial styling (it is in MoMA's design collection). The main unit has two cartridge slots on the front; on top sits a matching low module with two 5.25\" floppy drives, the two parts stacked like a layered slab. The detachable keyboard is dark grey with lighter grey keys and a separate numeric/cursor cluster, attached by a coiled cable. The mouse is a chunky, angular light grey block with two round red buttons. A colour CRT monitor shows vivid graphics. On screen: Bright, smooth multicolour computer graphics typical of a 1984 demo: a colourful paint/graphics program or animated geometric demo in 320x200 16-colour. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/mindset-0.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Mindset_computer.jpg/1280px-Mindset_computer.jpg"
+   ],
+   "accuracy_notes": "The case is DARK grey/charcoal, not beige. Floppy drives live in a separate module stacked on top of the main unit. Mouse has two round RED buttons. I could not confirm which monitor Mindset bundled — use a generic dark-grey colour CRT.",
+   "template": "v2"
+  },
+  {
+   "id": "compaq-deskpro-386",
+   "prompt": "Clean isometric 3D product illustration of Compaq Deskpro 386 (1986) desktop with a Compaq colour monitor on a tilt/swivel base on top and the Compaq Enhanced (101-key) keyboard. No mouse. Large, wide desktop system unit in Compaq's warm greige/light putty colour with slightly rounded corners. Front panel: a darker grey panel band holding drive bays on the RIGHT — a 5.25\" 1.2 MB floppy and a 3.5\" floppy or half-height bays, with a power/disk LED cluster — and a ventilated left section with a small badge. The monitor is a greige Compaq colour CRT with a tilt/swivel pedestal. The keyboard is greige with light keys and darker grey modifier/function keys, function keys along the top, separate inverted-T cursor keys. On screen: MS-DOS 3.1 C:\\> prompt with a colour directory listing, or Windows/386 2.x tiled-window desktop. Render it in exactly the same illustration style, camera angle, lighting and background as the first reference image (a different computer); the other reference photos show what this machine really looks like, so follow them for shape, colour and details. Soft studio lighting, gentle shadow, subtle warm off-white gradient background, accurate proportions, matte plastic textures, no text labels, no logos, centered with margin.",
+   "images": [
+    "style-reference.jpg",
+    "refs/compaq-deskpro-386-0.jpg",
+    "refs/compaq-deskpro-386-1.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Compaq_Deskpro_386_16Mhz_edit.jpg/1280px-Compaq_Deskpro_386_16Mhz_edit.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Compaq_Deskpro_%282297154213%29.jpg/1280px-Compaq_Deskpro_%282297154213%29.jpg"
+   ],
+   "accuracy_notes": "Colour is greige/putty, NOT IBM pearl white. Monitor on a pedestal. The VGA in the preset arrived in 1987; Compaq's 1986 monitors were EGA/dual-mode mono — keep the screen simple. Original Deskpro 386 drive arrangement may vary (photo shows the later Deskpro 386 16 MHz).",
+   "template": "v1"
+  },
+  {
+   "id": "ibm-ps2-model-80",
+   "prompt": "Clean isometric 3D product illustration of IBM PS/2 Model 80 (1987) floor-standing tower beside an IBM 8513 12\" VGA colour display on a desk, with the IBM Model M 101-key keyboard and an IBM PS/2 two-button mouse, modelled on the FIRST 2 reference photos: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Tall, slim floor-standing tower in IBM pearl white with dark-grey accents and finely ribbed vent slots at the bottom. At the top front: a 3.5\" 1.44 MB floppy drive with a small rectangular eject button, power/disk indicators, and a small badge; below, a large flat front door covering further drive bays, and a round key lock. The 8513 monitor is a compact off-white box on a tilt/swivel base with a 12\" VGA tube and controls under the bezel. Model M keyboard: off-white with grey keys, function keys F1–F12 across the top, separate cursor and numeric clusters. Small two-button PS/2 mouse. On screen: OS/2 1.x: either the text-mode OS/2 1.0 program selector or the OS/2 1.1 Presentation Manager with a blue/grey window and a white desktop; or the blue PS/2 Reference Disk main menu. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/ibm-ps2-model-80-0.jpg",
+    "refs/ibm-ps2-model-80-1.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/b/b6/IBM_PS-2_Model_80.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/e/ec/DeuxPS2.jpg"
+   ],
+   "accuracy_notes": "PS/2 styling is angular with ribbed vents, NOT the 5150-style box. The Model 80 is a tower (the Model 50/70 are desktops). The power switch is on the front. Keyboard is Model M (101 key, F-keys on top). PS/2 ports for keyboard and mouse.",
+   "template": "v2"
+  },
+  {
+   "id": "ibm-pc-at",
+   "prompt": "Clean isometric 3D product illustration of IBM 5170 Personal Computer AT (1984) with an IBM 5154 Enhanced Color Display (EGA) on top and the IBM Model F 84-key AT keyboard. No mouse, modelled on the FIRST 2 reference photos: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). A wider and taller version of the IBM PC box in pearl-white/beige, with a monitor sitting directly on top. Front panel: small badge at the top left, large area of horizontal vent slots on the left and centre, a round key lock with power and hard-disk LEDs to the right of the vents, and on the far right the drive area with a 5.25\" 1.2 MB floppy (lever latch) above a blank panel or second bay. The 5154 monitor is an off-white squarish CRT cabinet similar to the 5153. The 84-key Model F AT keyboard has a separate numeric keypad with a SysRq key and three status LEDs above the keypad. On screen: An EGA 16-colour screen: DOS 3.0 C:\\> prompt, or a 16-colour EGA application/game title screen. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/ibm-pc-at-0.jpg",
+    "refs/ibm-pc-at-1.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/IBM_PC_AT.jpg/1280px-IBM_PC_AT.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Restoring_an_IBM_AT_5170.jpg/1280px-Restoring_an_IBM_AT_5170.jpg"
+   ],
+   "accuracy_notes": "AT keyboard has 10 F-keys on the LEFT in two columns, a large L-shaped/large Enter key, separate numeric pad and LEDs (unlike the PC/XT). The key lock and LEDs are on the front. Drives are on the right side. 1986+ ATs shipped with the Model M; for 1984 use the 84-key Model F.",
+   "template": "v2"
+  },
+  {
+   "id": "ibm-ps2-model-50",
+   "prompt": "Clean isometric 3D product illustration of IBM PS/2 Model 50 (1987) desktop with the IBM 8513 12\" VGA colour display on top, the IBM Model M 101-key keyboard and a two-button PS/2 mouse, modelled on the FIRST 2 reference photos: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Compact, wide-and-flat desktop unit in IBM pearl white with an angular, faceted front and fine horizontal ribbed vent slots across the lower front. Front panel: a round speaker grille on the far left, a 3.5\" 1.44 MB floppy drive with a rectangular eject button left of centre, a blank bay cover to its right, and a power switch/LED with a small badge at the right. The 8513 monitor is a compact off-white CRT cabinet on a tilt/swivel base. Model M keyboard and a small two-button mouse. On screen: VGA screen: DOS 3.3/4.0 prompt or the 256-colour VGA demo / IBM DOS Shell (DOS 4) in blue and white; or Windows 2.x. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/ibm-ps2-model-50-0.jpg",
+    "refs/ibm-ps2-model-50-1.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/IBM_PS2_Model_50_Z_-_Type_8550.jpg/1280px-IBM_PS2_Model_50_Z_-_Type_8550.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/IBM_PS2_model_50.jpg/1280px-IBM_PS2_model_50.jpg"
+   ],
+   "accuracy_notes": "3.5\" floppy only (no 5.25\" drive). Angular PS/2 styling with ribbed vents. The badge is a small dark rectangle — do not render legible text. Monitor on swivel base.",
+   "template": "v2"
+  },
+  {
+   "id": "sierra-286",
+   "prompt": "Clean isometric 3D product illustration of A 1988 Taiwanese 286-16 baby-AT clone desktop with a 14\" VGA colour monitor, generic 101-key keyboard, an analogue joystick, and a Roland MT-32 sound module sitting beside it, modelled on the FIRST reference photo: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Beige steel baby-AT desktop case with a beige plastic front bezel: on the left a key lock, TURBO and RESET push buttons, power, turbo and HDD LEDs (possibly a small 2-digit red LED reading '16'); on the right two drive bays stacked — 5.25\" 1.2 MB floppy over a 3.5\" 1.44 MB floppy in a 5.25\" adapter frame. Beige 14\" VGA CRT on a tilt base on top. The MT-32 is a black, wide, flat synth module with a small backlit LCD, a row of small buttons and a volume knob on its front-right section. Generic beige keyboard, black/beige joystick. On screen: A 1988 Sierra adventure in 16-colour EGA such as King's Quest IV: Rosella standing in a meadow with trees, with the Sierra status bar at the top. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/sierra-286-0.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Roland_MT-32.jpg/1280px-Roland_MT-32.jpg"
+   ],
+   "accuracy_notes": "Generic clone: no brand badges. The MT-32 is BLACK and low (see reference); keep its display free of legible text. An AdLib card is internal (not visible). VGA monitors were brand-new in 1988; an EGA monitor would also be period-correct. Reference shows the MT-32 module only.",
+   "template": "v2"
+  },
+  {
+   "id": "amstrad-pc1512",
+   "prompt": "Clean isometric 3D product illustration of Amstrad PC1512 (1986) with its PC1512 monitor (mono MM or colour CD; the monitor contains the power supply), Amstrad keyboard and the bundled two-button Amstrad mouse, modelled on the FIRST 2 reference photos: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Low, compact system unit in light grey/off-white with two 5.25\" 360 KB floppy drives side by side across the front (dual-drive DD model), each with a lever latch, and a thin dark trim line. The monitor sits on top: a light grey CRT with a slightly rounded cabinet and a visible vented top; the power switch and supply are in the monitor. The keyboard is light grey with dark-grey and red/blue accented keys and a joystick/mouse connector. A small light grey two-button mouse sits beside the keyboard. On screen: GEM Desktop: a white background with a grey menu bar, drive icons (A, B) and folder windows; on the mono monitor this appears paper-white on black. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/amstrad-pc1512-0.jpg",
+    "refs/amstrad-pc1512-1.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Schneider_Amstrad_PC_1512_DD_White_BG.jpg/1280px-Schneider_Amstrad_PC_1512_DD_White_BG.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Amstrad_PC1512.jpg/1280px-Amstrad_PC1512.jpg"
+   ],
+   "accuracy_notes": "The PC1512's MONITOR houses the power supply — there is no separate PSU fan box. The mouse came in the box (1986). Two drives side by side horizontally (DD model). Colour is light grey, not IBM beige.",
+   "template": "v2"
+  },
+  {
+   "id": "amstrad-pc1640",
+   "prompt": "Clean isometric 3D product illustration of Amstrad PC1640 HD20 (1987) with the Amstrad ECD (enhanced colour display, EGA) monitor on top, the Amstrad keyboard and the bundled mouse, modelled on the FIRST 2 reference photos: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Same compact light grey/off-white system unit design as the PC1512 but in the HD20 version: one 5.25\" 360 KB floppy drive on one side and a 20 MB hard disk behind a blank panel on the other, side by side across the front. The ECD colour monitor sits on top, light grey with a rounded cabinet and integrated power supply. Light grey keyboard with darker keys; small two-button mouse. On screen: GEM Desktop in EGA 16 colours, or a colourful EGA game; alternatively a DOS Plus / MS-DOS 3.2 prompt. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin. It must not look like an IBM PC: use the Amstrad shapes from the photos, a low unit with a dark grey recessed front band holding both drive bays, and the wide flat Amstrad keyboard with cream and grey keys and no IBM-style function-key block on the left.",
+   "images": [
+    "refs/amstrad-pc1640-0.jpg",
+    "refs/amstrad-pc1640-1.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Amstrad_PC1640HD20_%281%29.jpg/1280px-Amstrad_PC1640HD20_%281%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/PC1640HD20.jpg/1280px-PC1640HD20.jpg"
+   ],
+   "accuracy_notes": "Monitor contains the PSU (as with the PC1512). The case is nearly identical to the PC1512; only the badge and drive configuration differ. Mouse bundled.",
+   "template": "v2",
+   "retried": "first try copied the IBM 5150 style image's monitor and IBM keyboard"
+  },
+  {
+   "id": "ibm-ps2-model-30",
+   "prompt": "Clean isometric 3D product illustration of IBM PS/2 Model 30 (1987) slim desktop with an IBM 8512 12\" colour display on top, the IBM Model M 101-key keyboard, and a PS/2 mouse, modelled on the FIRST reference photo: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). A low, slim, wide pearl-white desktop with an angular front, fine ribbed vent slots, and a 3.5\" 720 KB floppy drive set roughly in the centre of the front panel with a rectangular eject button, a second drive bay or blank to the side, and a large red power switch at the right end with a small badge. The 8512 colour monitor is a compact off-white CRT on a tilt base. Model M keyboard: off-white, grey keys, 12 function keys on top. On screen: MCGA graphics: DOS 3.3 prompt, or a 256-colour MCGA game / IBM DOS shell. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/ibm-ps2-model-30-0.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/IBM_PS2_%28R%29_model_30.jpg/1280px-IBM_PS2_%28R%29_model_30.jpg"
+   ],
+   "accuracy_notes": "The Model 30 is noticeably thinner than the Model 50. 3.5\" floppy only. Power switch at the right front. Use 8512 or 8503 (mono) — I'm fairly but not fully sure which was more common.",
+   "template": "v2"
+  },
+  {
+   "id": "toshiba-t3100e",
+   "prompt": "Clean isometric 3D product illustration of Toshiba T3100e (1987) laptop/portable open on a desk, with its built-in orange gas-plasma screen and full-size keyboard. No external monitor; no mouse, modelled on the FIRST reference photo: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). A thick, heavy, briefcase-sized clamshell portable in dark charcoal grey with a slightly textured finish. The lid flips up to reveal a wide, flat 640x400 gas-plasma display glowing orange on black, framed by a thick dark bezel. The base is deep (about 8 cm) and holds a full-travel keyboard with grey keys, function keys along the top and a separate cursor block; a 3.5\" floppy drive is in the right side of the base. Runs on mains power (no battery). On screen: Orange-on-black text: MS-DOS 3.3 C:\\> prompt with a DIR listing, or WordPerfect 5.0's blue-less orange text editor. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/toshiba-t3100e-0.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Toshiba_T3100_%281%29.jpg/1280px-Toshiba_T3100_%281%29.jpg"
+   ],
+   "accuracy_notes": "The screen is ORANGE plasma (monochrome), not an LCD and not colour. The T3100e has NO battery and needs AC power. Case is dark grey, not beige. Do not render it as a modern thin laptop. Reference shows the 1986 T3100, the T3100e's near-identical predecessor.",
+   "template": "v2"
+  },
+  {
+   "id": "486dx-isa",
+   "prompt": "Clean isometric 3D product illustration of A 1990–92 high-end 486DX-33 clone in a beige full-height desktop or full tower, with a 14\" SVGA monitor, a generic 101-key keyboard, a serial mouse, a joystick, and a pair of small speakers, modelled on the FIRST reference photo: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Large beige baby-AT/full-AT desktop with a beige plastic bezel: key lock, TURBO and RESET buttons and a red 2-digit LED MHz display reading '33' on the left; on the right a 5.25\" 1.2 MB floppy and a 3.5\" 1.44 MB floppy plus a blanked half-height bay. A 14\" beige SVGA CRT with tilt/swivel base on top. Beige 101-key keyboard, beige two-button serial mouse on a pad, black analogue joystick (e.g. ThrustMaster/Gravis-style), small beige amplified speakers for the Sound Blaster Pro. On screen: Wing Commander II cockpit view in 256-colour VGA: a space fighter cockpit with a green radar and an enemy Kilrathi ship ahead, starfield background. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/486dx-isa-0.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Bond_Computer_Systems_Corp._A333CD.jpg/1280px-Bond_Computer_Systems_Corp._A333CD.jpg"
+   ],
+   "accuracy_notes": "Generic clone; no logos. MHz LED displays were common by 1990–91. A 1990–92 machine has no CD-ROM normally (CD-ROM add-ons began c.1992) — keep the front without an optical drive. Reference: a contemporary early-90s clone desktop (Bond A333CD).",
+   "template": "v2"
+  },
+  {
+   "id": "ibm-ps2-model-70-486",
+   "prompt": "Clean isometric 3D product illustration of IBM PS/2 Model 70 486 (8570-B61, 1990) desktop with an IBM 8513 or 8515 VGA colour display on top, the Model M keyboard and a PS/2 mouse, modelled on the FIRST 2 reference photos: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Wide, flat pearl-white PS/2 desktop with angular faceted front panel and horizontal ribbed vents along the bottom edge. Front: round speaker grille at the far left, a 3.5\" 1.44 MB floppy drive with eject button, a blank bay, and at the right a power switch, LEDs and a small badge plate. Compact off-white VGA monitor on tilt/swivel base. Model M 101-key keyboard and two-button PS/2 mouse. On screen: OS/2 2.0/2.1 Workplace Shell: a grey/teal desktop with icons for OS/2 System, Templates, Drives and a window showing folders; or OS/2 1.3 Presentation Manager. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/ibm-ps2-model-70-486-0.jpg",
+    "refs/ibm-ps2-model-70-486-1.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/6/6a/IBM_PS2_MCA_Model_70%2C_front_view.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/IBM_Model70_80386.JPG/1280px-IBM_Model70_80386.JPG"
+   ],
+   "accuracy_notes": "Same desktop case as the 386 Model 70 and very similar to the Model 50; not a tower. 3.5\" floppy only.",
+   "template": "v2"
+  },
+  {
+   "id": "386dx-40",
+   "prompt": "Clean isometric 3D product illustration of A 1991 AMD 386DX-40 clone in a beige baby-AT desktop case with a 14\" SVGA monitor, generic 101-key keyboard, serial mouse, joystick and small speakers, modelled on the FIRST reference photo: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Beige steel baby-AT desktop with a beige plastic front bezel: key lock, TURBO and RESET buttons, power/turbo/HDD LEDs and a red 2-digit 7-segment LED display reading '40' on the left; on the right two stacked drives, a 5.25\" 1.2 MB and a 3.5\" 1.44 MB floppy, plus a blanked bay. A 14\" beige VGA/SVGA CRT on a tilt/swivel base sits on top. Generic beige keyboard, two-button beige mouse, black analogue joystick, beige mini speakers for the Sound Blaster Pro. On screen: A 1991 VGA DOS game: Wing Commander or Monkey Island 2 (pirate scene in 256 colours), or Civilization's map. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/386dx-40-0.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Bond_Computer_Systems_Corp._A333CD.jpg/1280px-Bond_Computer_Systems_Corp._A333CD.jpg"
+   ],
+   "accuracy_notes": "No CD-ROM (rare in 1991). No logos; the MHz display shows '40'. Turbo LED lit. Reference: a contemporary early-90s clone desktop (Bond A333CD) showing the typical bezel with key lock and buttons.",
+   "template": "v2"
+  },
+  {
+   "id": "ibm-ps1-2121",
+   "prompt": "Clean isometric 3D product illustration of IBM PS/1 Model 2121 (386SX, 1991) desktop with the IBM PS/1 colour display on top, the PS/1 101-key keyboard and two-button mouse; Prodigy-era home PC, modelled on the FIRST 2 reference photos: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Compact pearl-white PS/1 system unit with smoothly rounded edges and a slightly sloped front. A 3.5\" 1.44 MB floppy drive on the right, small coloured indicator lights, and a small badge. The 12\"/14\" PS/1 VGA colour monitor sits on top on a white tilt base, with the monitor and unit styled as one integrated stack. Off-white keyboard with grey keys and a small mouse. On screen: The PS/1 four-quadrant start-up menu: four coloured boxes labelled for DOS, Prodigy, Works and 'Your Software', or Windows 3.0 Program Manager. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/ibm-ps1-2121-0.jpg",
+    "refs/ibm-ps1-2121-1.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/IBMPS1_%28light_background%29.jpg/1280px-IBMPS1_%28light_background%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/IBM_PS1_-_Noche_de_Los_Museos_%28cropped%29.jpg/1280px-IBM_PS1_-_Noche_de_Los_Museos_%28cropped%29.jpg"
+   ],
+   "accuracy_notes": "The 1990 PS/1 (2011, 286) had its power supply in the monitor; the 2121 386SX used a revised, taller case — exact front layout of the 2121 not confirmed; reference photos show the earlier PS/1, which looks very similar. Avoid legible logos.",
+   "template": "v2"
+  },
+  {
+   "id": "packard-bell-pb300",
+   "prompt": "Clean isometric 3D product illustration of Packard Bell 386SX (PB300-class) home desktop from 1991 with a Packard Bell 14\" VGA colour monitor, keyboard and mouse, as sold at Sears/Walmart, modelled on the FIRST reference photo: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). A low beige desktop case with a beige plastic front bezel: 3.5\" 1.44 MB floppy and a blanked 5.25\" bay on the right, small power and HDD LEDs and a power button/turbo button on the left, a horizontal badge strip. 14\" beige VGA CRT on a tilt base on top. Beige 101-key keyboard and a beige two-button mouse. Proportions roughly 40 cm wide by 15 cm tall; matte finish with slightly rounded bezel corners. On screen: Windows 3.0 Program Manager with Main, Accessories and Games program groups on a light grey/teal background. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin. It must not look like an IBM PC: a low early-90s case with a smooth one-piece plastic bezel and a single small 3.5\" floppy slot, a rounded 14\" VGA monitor on a swivel base, and a 101-key keyboard with the function keys in a row along the top.",
+   "images": [
+    "refs/packard-bell-pb300-0.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Packard_Bell_PC386sx_%281%29.jpg/1280px-Packard_Bell_PC386sx_%281%29.jpg"
+   ],
+   "accuracy_notes": "The reference is a close-up of a 1990-91 Packard Bell PC386sx (keyboard and case corner), the PB300's contemporary sibling; the overall case shape is not confirmed. No logos.",
+   "template": "v2",
+   "retried": "first try copied the IBM 5150 style image (two 5.25-inch drives, 5153-style monitor, IBM PC keyboard)"
+  },
+  {
+   "id": "386sx-family",
+   "prompt": "Clean isometric 3D product illustration of A 1990 mass-market 386SX-16 family PC: beige desktop or mini-tower with a 14\" VGA monitor, keyboard, mouse and a pair of small speakers for its Sound Blaster, modelled on the FIRST reference photo: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Plain beige desktop (baby-AT) or early mini-tower with a beige bezel: key lock, TURBO and RESET buttons, power/turbo/HDD LEDs (possibly a small red '16' LED) and a single 3.5\" 1.44 MB floppy with blank 5.25\" bays. Beige 14\" VGA monitor on a tilt base. Beige 101-key keyboard, beige two-button mouse on a mousepad, small beige speakers. The monitor is a squarish 14-inch CRT with a deep rear cabinet and controls beneath the bezel; everything in matching warm beige. On screen: Windows 3.0 Program Manager: grey/blue windows with Main, Accessories and Games groups, the Reversi or Solitaire icon visible. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/386sx-family-0.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Bond_Computer_Systems_Corp._A333CD.jpg/1280px-Bond_Computer_Systems_Corp._A333CD.jpg"
+   ],
+   "accuracy_notes": "Generic: no logos. No CD-ROM. Trident VGA and Sound Blaster are internal (not visible). Reference: a contemporary early-90s clone desktop (Bond A333CD).",
+   "template": "v2"
+  },
+  {
+   "id": "dell-333sl",
+   "prompt": "Clean isometric 3D product illustration of Dell System 333s/L (1991) desktop with a Dell 14\" VGA monitor, Dell 101-key keyboard and mouse, Low, wide light-grey/beige desktop with a front bezel featuring horizontal vent ribs at the left, a 3.5\" floppy drive and a blank bay on the right, and power button/LEDs. Beige VGA monitor on top. Beige 101-key keyboard. The case is about 42 cm wide and 15 cm tall with a flat steel lid that the monitor rests on. The 14\" VGA CRT is a squarish beige cabinet on a tilt/swivel foot with front controls below the screen. A beige 101-key keyboard with function keys along the top and a two-button beige serial or PS/2 mouse complete the set. On screen: MS-DOS 5 / Windows 3.0 Program Manager. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "I could not verify a photo of the 333s/L itself; the case description is typical of Dell's early-90s desktops, not confirmed. A later 1993 Dell Dimension 433SV desktop exists on Commons ('Dell Dimension 433SV 486.jpg') but was deliberately not used as a reference. Do not show legible logos.",
+   "template": "v2"
+  },
+  {
+   "id": "tandy-1000-rsx",
+   "prompt": "Clean isometric 3D product illustration of Tandy 1000 RSX (1991) desktop with a Tandy VGA colour monitor (VGM-series), the Tandy 101-key keyboard, a two-button mouse and a Tandy joystick, Low, compact light-grey/off-white Tandy desktop with a smooth front bezel: a 3.5\" 1.44 MB floppy drive with a small eject button on the right, a blank half-height bay, small power and HDD LEDs, a power switch, and a front headphone jack/volume control typical of Tandy home PCs. A light-grey 14\" VGA CRT on a tilt base sits on top. Light-grey 101-key keyboard with F-keys along the top, small two-button mouse, beige joystick. On screen: Tandy DeskMate 3 graphical shell: a light-blue/grey screen with large application buttons (Text, Draw, Calendar, Music, Sound) and a menu bar; or a Sierra VGA game such as King's Quest V. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "I could not find a verified photo of the RSX itself. The RL/RLX of the same year share the Tandy slim light-grey styling but are smaller; the RSX was the slightly larger 386SX model — exact bay layout unconfirmed. No logos.",
+   "template": "v2"
+  },
+  {
+   "id": "amstrad-megapc",
+   "prompt": "Clean isometric 3D product illustration of Amstrad Mega PC (1993): a 386SX PC with an integrated Sega Mega Drive, with an Amstrad 14\" colour monitor, the Amstrad keyboard and two Sega control pads, modelled on the FIRST 2 reference photos: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Low, wide desktop in light beige/off-white (not black) with rounded front edges. The front panel: a 3.5\" floppy drive on the left, a central section carrying the Mega Drive slot and controls, and a separate right-hand section with power/reset buttons and LEDs; the Mega Drive cartridge slot is on the TOP of the case near the front, and two 9-pin game-pad ports on the front. Beige monitor on top. Off-white keyboard with grey modifier keys. Two small black three-button Sega game pads. On screen: Either Windows 3.1 Program Manager on the PC side or Sonic the Hedgehog (blue sky, green hills, checkered ground) on the Mega Drive side. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/amstrad-megapc-0.jpg",
+    "refs/amstrad-megapc-1.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Amstrad_Mega_PC_%285058669424%29_%28retouched%29.jpg/1280px-Amstrad_Mega_PC_%285058669424%29_%28retouched%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Amstrad_Mega_PC_%285058052657%29.jpg/1280px-Amstrad_Mega_PC_%285058052657%29.jpg"
+   ],
+   "accuracy_notes": "The case is BEIGE, not black. The Mega Drive portion is integrated in the PC case (cartridge slot on top). The console side isn't emulated, but it's visually part of the machine. No legible logos.",
+   "template": "v2"
+  },
+  {
+   "id": "pentium-133-win95",
+   "prompt": "Clean isometric 3D product illustration of A 1995 Pentium 133 home/office PC (Intel Endeavor-board class) in a beige mini-tower or desktop case, with a 15\" beige SVGA monitor, beige 104-key Windows 95 keyboard, two-button mouse and small beige multimedia speakers, modelled on the FIRST reference photo: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Beige AT mini-tower (about 35-40 cm tall) with a beige plastic front bezel: two or three 5.25\" bays at the top (a tray-loading CD-ROM drive with a small eject button, volume knob and headphone jack in the top bay, blanks below), a 3.5\" 1.44 MB floppy bay beneath, then a small column of controls — power button, reset button, TURBO button — and a red 7-segment 2-3 digit MHz LED display with green power and amber/red HDD LEDs; horizontal vent grooves on the lower bezel. A 15\" beige SVGA CRT on a tilt/swivel base. Beige keyboard with the new Windows keys, beige two-button PS/2 mouse on a mouse pad, a pair of small beige amplified speakers flanking the monitor. On screen: Windows 95 desktop: teal (#008080) background, My Computer, Recycle Bin and Network Neighborhood icons at the top left, grey taskbar along the bottom with the Start button and clock; optionally the Start menu open. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/pentium-133-win95-0.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Micron_Millenia_M55HIPLUS-P166-MT-thumb_%28edit%29.jpg/1280px-Micron_Millenia_M55HIPLUS-P166-MT-thumb_%28edit%29.jpg"
+   ],
+   "accuracy_notes": "1995 cases were AT-style, not ATX. The LED display would read '133' if present (many brand-name PCs omitted it). Windows 95 teal desktop, not the later Windows 98 look. No logos.",
+   "template": "v2"
+  },
+  {
+   "id": "gateway-p5-90",
+   "prompt": "Clean isometric 3D product illustration of Gateway 2000 P5-90 (1994) Pentium, in Gateway's beige tower (or desktop), with a Gateway CrystalScan/Vivitron 15\" beige monitor, the Gateway AnyKey/101-key keyboard, mouse and small speakers, modelled on the FIRST 2 reference photos: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Tall beige tower with a plain beige front: several 5.25\" bays at the top with a double-speed CD-ROM and a 3.5\" floppy, a small badge strip at the very top, power and reset buttons with LEDs mid-front, and a large panel of vertical vent ribs on the lower half. Beige 15\" CRT with a rounded bezel and a tilt/swivel base. Beige keyboard and mouse; small beige speakers. On screen: Windows 3.11 Program Manager (grey and blue windows with program group icons) or MS-DOS 6.22. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/gateway-p5-90-0.jpg",
+    "refs/gateway-p5-90-1.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/9/9c/Gateway_2000_P5-120_front_view.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Gateway_2000.jpg/1280px-Gateway_2000.jpg"
+   ],
+   "accuracy_notes": "Gateway's black-and-white cow-spot pattern was on the SHIPPING BOXES, not the PC — do not paint the case with cow spots. References: a Gateway 2000 P5-120 tower (1995, same family) and a Gateway desktop with Vivitron monitor; exact 1994 P5-90 case may differ slightly. No logos.",
+   "template": "v2"
+  },
+  {
+   "id": "os2-warp3-workstation",
+   "prompt": "Clean isometric 3D product illustration of A 1994 486DX2-66 VESA Local Bus build in a beige mini-tower with an external SCSI-era setup: 15\" or 17\" beige SVGA monitor, beige 101-key keyboard, two-button mouse and small speakers. Running IBM OS/2 Warp 3, Beige AT mini-tower (about 35-40 cm tall) with a beige plastic front bezel: two or three 5.25\" bays at the top (a tray-loading CD-ROM drive with a small eject button, volume knob and headphone jack in the top bay, blanks below), a 3.5\" 1.44 MB floppy bay beneath, then a small column of controls — power button, reset button, TURBO button — and a red 7-segment 2-3 digit MHz LED display reading '66' with green power and amber/red HDD LEDs; horizontal vent grooves on the lower bezel. The CD-ROM is a SCSI caddy-or-tray drive. A beige 15\"/17\" SVGA monitor on top or beside. Beige keyboard and mouse. On screen: OS/2 Warp 3 Workplace Shell: a desktop with folder icons (OS/2 System, Templates, Information, Connections) on a dark blue-green background and the Warp 3 LaunchPad — a small floating grey toolbar with buttons — near the bottom of the screen. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "OS/2 Warp 3 has the floating LaunchPad, NOT the Windows 95 taskbar and NOT the Warp 4 WarpCenter bar. Its default background is not the Windows teal. Avoid legible text/logos. The VLB cards are internal (not visible).",
+   "template": "v2"
+  },
+  {
+   "id": "doom-486dx2-66",
+   "prompt": "Clean isometric 3D product illustration of The archetypal 1993 486DX2-66 VLB gaming PC in a beige mini-tower, with a 14\" or 15\" SVGA monitor, beige 101-key keyboard, two-button mouse, black analogue joystick, small amplified speakers, and a Roland Sound Canvas module beside it, Beige AT mini-tower (about 35-40 cm tall) with a beige plastic front bezel: two or three 5.25\" bays at the top (a double-speed caddy-loading CD-ROM drive in the top bay, blanks below), a 5.25\" 1.2 MB and a 3.5\" 1.44 MB floppy drive beneath, then a small column of controls — power button, reset button, TURBO button — and a red 7-segment 2-3 digit MHz LED display reading '66' with green power and amber/red HDD LEDs; horizontal vent grooves on the lower bezel. The Roland SC-55 Sound Canvas is a small, black, half-rack desktop synth module with a backlit orange/amber LCD and small buttons. Beige 14\"/15\" SVGA CRT; joystick and speakers on the desk. On screen: Doom (1993), E1M1 Hangar: the green/brown marine status bar along the bottom with the face, ammo and health counters, the shotgun or pistol in the centre, brown/grey techbase walls and a zombieman ahead. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "In 1993 CD-ROMs were 2x caddy drives and still optional — showing one is fine. LED display '66'. Doom status bar at the bottom. Avoid legible text/logos on the hardware.",
+   "template": "v2"
+  },
+  {
+   "id": "packard-bell-legend",
+   "prompt": "Clean isometric 3D product illustration of Packard Bell Legend (1995) family multimedia desktop with a Packard Bell 14\"/15\" monitor with speakers attached to its sides, the Packard Bell keyboard, mouse, and a joystick, modelled on the FIRST reference photo: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Low, beige consumer desktop with a softly styled front bezel: a 4x tray-loading CD-ROM and a 3.5\" floppy on the right, power button and LEDs, and a horizontal badge strip on the left. On top, a beige Packard Bell CRT flanked by two small clip-on beige speakers mounted directly to the monitor's sides. Beige keyboard, mouse on a pad, joystick. CD-ROMs and floppies scattered on the desk would be period-typical. On screen: Packard Bell Navigator 3.x: a cartoonish 3D 'house' interface (a living room/kitchen with clickable objects) over Windows 95 or Windows 3.11. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin. The monitor bezel and the case front must be completely blank, with no brand name, wordmark or logo anywhere.",
+   "images": [
+    "refs/packard-bell-legend-0.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Old_packard_bell_pc.jpg/1280px-Old_packard_bell_pc.jpg"
+   ],
+   "accuracy_notes": "The side-mounted speakers on the monitor are a Packard Bell signature. Reference 1 is an unidentified mid-90s Packard Bell desktop setup (not confirmed as a Legend). No logos.",
+   "template": "v2",
+   "retried": "first try had a legible 'Packard Bell' logo on the monitor bezel"
+  },
+  {
+   "id": "compaq-presario-7100",
+   "prompt": "Clean isometric 3D product illustration of Compaq Presario 7100-series family desktop (mid-1990s) with a Compaq colour monitor, Compaq keyboard, mouse and speakers, modelled on the FIRST reference photo: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Low, wide light-beige/off-white Compaq consumer desktop with smoothly rounded front: on the left a small badge strip; at the right a 3.5\" floppy drive and a tray-loading CD-ROM side by side; power button with LEDs; recessed horizontal groove across the bezel. A beige Compaq CRT on a tilt/swivel base on top. Beige keyboard and mouse; small speakers. Proportions are roughly 45 cm wide by 15 cm tall, with the monitor resting on the flat lid. The keyboard is a beige 101-key board with darker grey modifier keys. On screen: Windows 3.11 Program Manager with Compaq's TabWorks tabbed shell, or Windows 95. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin. The keyboard, monitor and case must be completely blank, with no brand name, wordmark or logo anywhere.",
+   "images": [
+    "refs/compaq-presario-7100-0.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Dell_Dimension_XPS_D_266_%26_Compaq_Presario_7150.jpg/1280px-Dell_Dimension_XPS_D_266_%26_Compaq_Presario_7150.jpg"
+   ],
+   "accuracy_notes": "Accuracy issue: Compaq's Presario 7100 series appears to be a 1995 PENTIUM line (75/90/100 MHz), not a 1994 486; the 1994 486 Presarios were the 425/433 all-in-ones and the CDS 5xx/7xx desktops. The reference shows a Presario 7150 (the LOWER machine in the photo, under a Dell). No logos.",
+   "template": "v2",
+   "retried": "first try had a legible red 'COMPAQ' wordmark on the keyboard"
+  },
+  {
+   "id": "ibm-ps1-2133",
+   "prompt": "Clean isometric 3D product illustration of IBM PS/1 Model 2133 (486, 1993) desktop with an IBM PS/1 14\" SVGA colour monitor, IBM keyboard and two-button mouse, Compact pearl-white IBM PS/1 desktop with a slightly rounded front: a 3.5\" 1.44 MB floppy and a 5.25\" bay on the right, a power button and LEDs, a small dark badge. A pearl-white IBM SVGA monitor on a tilt/swivel base on top. Off-white keyboard with grey keys; small two-button mouse. The case is about 40 cm wide with rounded vertical edges and the monitor sitting on top. A matching pearl-white finish across monitor, case and keyboard. On screen: Windows 3.1 Program Manager, or the PS/1 IBM start-up menu. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin. It must not copy the style image's IBM PC keyboard: use a 101-key keyboard with the function keys in a row along the top, and show no IBM logo anywhere, including on the screen.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "I could not find a verified photo of the 2133. Its case is a later PS/1 design than the 1990 model in the PS/1 references for 2121. No logos.",
+   "template": "v2",
+   "retried": "first try had a legible IBM logo on screen and copied the style image's IBM PC keyboard"
+  },
+  {
+   "id": "budget-dx4-100",
+   "prompt": "Clean isometric 3D product illustration of A 1995 budget AMD 486DX4-100 PCI box in a beige mini-tower, with a 14\" SVGA monitor, beige keyboard, two-button mouse, and small beige speakers, Beige AT mini-tower (about 35-40 cm tall) with a beige plastic front bezel: two or three 5.25\" bays at the top (a tray-loading CD-ROM drive with a small eject button, volume knob and headphone jack in the top bay, blanks below), a 3.5\" 1.44 MB floppy bay beneath, then a small column of controls — power button, reset button, TURBO button — and a red 7-segment 2-3 digit MHz LED display reading '100' with green power and amber/red HDD LEDs; horizontal vent grooves on the lower bezel. 4x tray-loading CD-ROM at the top. 14\" beige SVGA CRT, beige 101/104-key keyboard and mouse, small beige speakers. On screen: Windows 95 teal desktop with the taskbar, or Doom II running. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "Generic budget clone: thin beige bezel, no brand badges. AT form factor.",
+   "template": "v2"
+  },
+  {
+   "id": "tandy-sensation-2",
+   "prompt": "Clean isometric 3D product illustration of Tandy Sensation! II (1994) multimedia home PC sold at Radio Shack, with a Tandy SVGA monitor, keyboard, mouse, speakers and a microphone/telephone handset for its voice-mail/fax features, Beige consumer desktop or mini-tower with a 2x CD-ROM, a 3.5\" floppy, power button and LEDs. A beige 14\" SVGA monitor, beige keyboard and mouse, small beige speakers. A desk microphone or phone line hints at its built-in voice-mail/fax modem. The 14\" CRT is a squarish beige cabinet with controls beneath the screen and a tilt/swivel base. Keyboard is a beige 101-key with function keys on top. The speakers are compact beige boxes either side of the monitor. Overall look: a generic 1994 retail multimedia PC in warm beige. On screen: Windows 3.1 with Tandy's multimedia launcher, or a CD-ROM encyclopedia/edutainment title. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin. No brand name or wordmark may appear anywhere, including on the screen.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "Obscure machine: I could not find specs or photos of the Sensation! II (the original 1993 Sensation was a 486SX-25 multimedia PC). Treat the case description as typical-of-era, not verified. No logos.",
+   "template": "v2",
+   "retried": "first try had a legible 'TANDY' wordmark on screen"
+  },
+  {
+   "id": "pentium-ii-300-voodoo",
+   "prompt": "Clean isometric 3D product illustration of A 1997 high-end Pentium II 300 (Slot 1, Intel AL440LX board) in a beige ATX mid-tower, with a 17\" beige monitor, beige 104-key keyboard, mouse, joystick or gamepad, and multimedia speakers with a subwoofer, Beige ATX mid-tower (about 42 cm) with a smooth beige front bezel: three 5.25\" bays at the top, the top one holding a 24x tray-loading CD-ROM with eject button and volume dial, a 3.5\" floppy below, a large round or square power button and a small reset button with green power and amber HDD LEDs; vent slots along the bottom. A 17\" beige CRT with a deeper cabinet and tilt/swivel base. Beige keyboard and mouse, black joystick, beige or black speakers with a separate subwoofer. On screen: GLQuake / Quake with 3D acceleration: smooth bilinear-filtered brown stone corridors, a Shambler or Ogre, the brown status bar at the bottom; alternatively Quake II (Dec 1997) in its orange-brown base. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "ATX (1997): the power button is a soft-power push button. The Voodoo Graphics card is a separate 3D-only add-in card connected to the Matrox 2D card by a short external VGA pass-through cable at the back — not visible from the front. No logos.",
+   "template": "v2"
+  },
+  {
+   "id": "pentium-pro-200",
+   "prompt": "Clean isometric 3D product illustration of A 1996 Pentium Pro 200 workstation (Intel VS440FX board) in a beige mid/full tower with a 17\" beige monitor, beige 104-key keyboard and a two-button mouse, modelled on the FIRST reference photo: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Tall beige tower (about 45-55 cm) with a plain beige front bezel: several 5.25\" bays at the top with an 8x tray CD-ROM in the top bay, a 3.5\" floppy drive, power and reset buttons with green/amber LEDs, and long vertical vent slits on the lower front. A 17\" beige CRT on tilt/swivel base on the desk. Beige keyboard and two-button mouse. On screen: Windows NT 4.0 Workstation desktop: teal background, My Computer, Network Neighborhood, Inbox and Recycle Bin icons, grey taskbar with Start; optionally a Task Manager window. (OS/2 Warp 4 or NeXTSTEP also fit this preset.) The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/pentium-pro-200-0.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Micron_Millenia_M55HIPLUS-P166-MT-thumb_%28edit%29.jpg/1280px-Micron_Millenia_M55HIPLUS-P166-MT-thumb_%28edit%29.jpg"
+   ],
+   "accuracy_notes": "The 1996 VS440FX is ATX; case is beige. Professional look, not a gaming rig — no joystick. No logos.",
+   "template": "v2"
+  },
+  {
+   "id": "glquake-p233",
+   "prompt": "Clean isometric 3D product illustration of A 1997 Pentium MMX 233 gaming PC (ASUS P55T2P4, Matrox Millennium + Diamond Monster 3D) in a beige AT/ATX mid-tower, with a 17\" beige monitor, beige 104-key keyboard, mouse, a joystick or gamepad, and speakers with subwoofer, Beige AT mini-tower (about 35-40 cm tall) with a beige plastic front bezel: two or three 5.25\" bays at the top (a tray-loading CD-ROM drive with a small eject button, volume knob and headphone jack in the top bay, blanks below), a 3.5\" 1.44 MB floppy bay beneath, then a small column of controls — power button, reset button, TURBO button — and a red 7-segment 2-3 digit MHz LED display reading '233' with green power and amber/red HDD LEDs; horizontal vent grooves on the lower bezel. 24x CD-ROM in the top bay. 17\" beige CRT on a tilt/swivel base, keyboard, mouse, black joystick and speakers. On screen: GLQuake: 3D-accelerated Quake with smooth, filtered textures — a dark brown stone level with lava glow, an Ogre or Fiend, the brown status bar at the bottom. (Tomb Raider with the Voodoo patch would also fit.) The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "The Monster 3D is a separate 3D-only card, connected to the Millennium's VGA output by a short loop-back cable at the rear (not visible from the front). Super Socket 7 era clone case; no logos.",
+   "template": "v2"
+  },
+  {
+   "id": "gateway-g5",
+   "prompt": "Clean isometric 3D product illustration of Gateway 2000 G5-200 (1996) Pentium in Gateway's beige tower, with a Gateway Vivitron 15\"/17\" beige monitor, Gateway keyboard, mouse and Boston Acoustics-style speakers, modelled on the FIRST 2 reference photos: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Tall beige tower with a beige front: an 8x tray CD-ROM in the top 5.25\" bay, more 5.25\" bays and a 3.5\" floppy, a badge strip at the top, power and reset buttons with LEDs, and a large field of vertical vent ribs on the lower half. A beige Vivitron CRT with a slightly rounded bezel and a round control dial on its lower-left. Beige keyboard and mouse, beige or black speakers. On screen: Windows 95 teal desktop with the taskbar. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin. The speakers, monitor and tower must be completely blank, with no brand name, wordmark or logo anywhere.",
+   "images": [
+    "refs/gateway-g5-0.jpg",
+    "refs/gateway-g5-1.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/9/9c/Gateway_2000_P5-120_front_view.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Gateway_2000.jpg/1280px-Gateway_2000.jpg"
+   ],
+   "accuracy_notes": "Cow-spot pattern is on the shipping boxes, not the PC. The tower reference is a P5-120 (1995); the G5 (1996) is the successor and likely very similar but not confirmed. No logos.",
+   "template": "v2",
+   "retried": "first try had a legible 'Boston' wordmark on a speaker"
+  },
+  {
+   "id": "dell-dimension-xps",
+   "prompt": "Clean isometric 3D product illustration of Dell Dimension XPS P200s (1997) Pentium desktop with a Dell 15\"/17\" beige monitor, Dell keyboard, mouse and small speakers, modelled on the FIRST reference photo: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Wide beige desktop case: on the left a large plain panel with a round power button and a small vertical slot-like key lock and LEDs; a vertical 3.5\" floppy-slot/control column in the middle; on the right stacked 5.25\" bays with an 8x CD-ROM at the top. Beige monitor on top, beige keyboard and mouse. Proportions roughly 45 cm wide by 17 cm tall, with flat lid. The beige 15\"/17\" CRT has a deep cabinet and controls under the bezel; beige 104-key keyboard. On screen: Windows 95 OSR2 desktop. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/dell-dimension-xps-0.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Dell_Dimension_XPS_D_266_%26_Compaq_Presario_7150.jpg/1280px-Dell_Dimension_XPS_D_266_%26_Compaq_Presario_7150.jpg"
+   ],
+   "accuracy_notes": "Reference shows a Dell Dimension XPS D266 (1997-98, the UPPER machine in the photo); the P200s is the earlier sibling and may use the same or a similar chassis — not confirmed. No logos.",
+   "template": "v2"
+  },
+  {
+   "id": "beos-multimedia",
+   "prompt": "Clean isometric 3D product illustration of A 1998 Pentium MMX multimedia PC in a beige ATX mini/mid-tower, with a 17\" beige monitor, beige keyboard, mouse and multimedia speakers, running BeOS, Beige ATX mini-tower with smooth beige bezel: 24x CD-ROM in the top 5.25\" bay, blank bay below, 3.5\" floppy, round power button, small reset, green/amber LEDs, vent slots. A 17\" beige CRT on tilt/swivel base. Beige keyboard and mouse, small beige speakers. The 17\" CRT has a deep beige cabinet, slightly curved screen and on-screen-display buttons beneath the bezel. Speakers are small beige boxes flanking the monitor. A two-button beige PS/2 mouse sits on a plain mouse pad. Overall the look is an ordinary late-90s beige box; the distinctiveness is on screen. On screen: BeOS R3/R4 desktop: plain blue-grey desktop, the Deskbar in the upper-right corner (a vertical panel with the 'Be' menu, running apps and a clock), Tracker windows with distinctive yellow title TABS that sit only over the left part of the window top, and a media player or the BeOS 'Pulse'/3D teapot demo window. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "BeOS window title bars are small yellow TABS, not full-width bars; the Deskbar is top-right, not a bottom taskbar. Generic case, no logos.",
+   "template": "v2"
+  },
+  {
+   "id": "packard-bell-multimedia",
+   "prompt": "Clean isometric 3D product illustration of Packard Bell Multimedia (1996) family desktop with a Packard Bell monitor with side-mounted speakers, keyboard, mouse and a joystick, modelled on the FIRST reference photo: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Beige consumer desktop with a rounded front bezel: an 8x tray-loading CD-ROM and a 3.5\" floppy on the right, power button and LEDs, small badge strip at the left. Beige Packard Bell CRT on top with two small speakers clipped to its sides. Beige keyboard, mouse, joystick. The case is about 42 cm wide and 15 cm tall with a flat lid holding the monitor; the 14-15\" CRT is a rounded beige cabinet. A mouse pad, a scatter of CD-ROMs and floppy disks on the desk are period-typical. On screen: Windows 95 desktop with Packard Bell Navigator 3.5 (the 3D 'house' interface) or the teal Windows 95 desktop. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin. The monitor must sit directly on top of the desktop case with nothing else on the case (no scanner or printer), and the discs and mouse pad must be plain with no printed text.",
+   "images": [
+    "refs/packard-bell-multimedia-0.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Old_packard_bell_pc.jpg/1280px-Old_packard_bell_pc.jpg"
+   ],
+   "accuracy_notes": "Side speakers on the monitor are characteristic. The reference is an unidentified mid-90s Packard Bell desktop (likely 1995-97). The 1998 'Multimedia D160' was a tower; for 1996 use a desktop. No logos.",
+   "template": "v2",
+   "retried": "first try put a scanner on the case with the monitor beside it, and had legible text on the CD sleeves and mouse pad"
+  },
+  {
+   "id": "compaq-presario-4500",
+   "prompt": "Clean isometric 3D product illustration of Compaq Presario 4500-series (1997) family PC with a Compaq 15\" colour monitor, Compaq keyboard with internet buttons, mouse and speakers, Light beige/off-white Compaq consumer desktop with a curved, sculpted front: a 16x CD-ROM tray and a 3.5\" floppy at the right, a round power button, small LEDs. Beige monitor on top, beige Compaq keyboard with a row of extra one-touch buttons, mouse and small speakers. The monitor is a rounded beige 15\" CRT on a tilt/swivel base. Speakers are small beige boxes either side of the monitor. The finish is a light warm beige with a matte texture, consistent across case, monitor and keyboard; the overall look is a soft, rounded 1997 retail family PC. On screen: Windows 95 desktop with Compaq's own icons (e.g. Compaq's help/online icons) on the teal background. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin. The case, monitor and keyboard must be completely blank, with no brand name, wordmark or logo anywhere.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "I could not verify a photo of the 4500 series; styling is extrapolated from Compaq's 1996 Presario 4100-series desktop (Commons: 'Compaq Presario 4110 1996.jpg'). No logos.",
+   "template": "v2",
+   "retried": "first try had legible red 'COMPAQ' wordmarks on the case and monitor"
+  },
+  {
+   "id": "sony-vaio-pcv90",
+   "prompt": "Clean isometric 3D product illustration of Sony VAIO PCV-90 (1996-97) — Sony's first desktop VAIO — a grey-and-violet mini-tower with a Sony Trinitron monitor, keyboard, mouse and speakers, Mini-tower in a mid-grey/charcoal-grey finish with purple/violet accents, designed to look like stackable hi-fi components. Front: 8x CD-ROM and 3.5\" floppy behind sculpted bezel, round power button. A Sony Trinitron CRT (flat-vertical aperture-grille tube) in matching grey. Grey keyboard and mouse. The tower is compact (around 40 cm tall) with sculpted, layered front panels like hi-fi components. The Trinitron CRT has a flat vertical screen profile and a grey cabinet. Small grey speakers flank the monitor. The overall aesthetic is cool grey with restrained violet trim, distinctly unlike the beige PCs of the time. On screen: Windows 95 desktop with Sony's media applications (VAIO Space / Sony launcher). The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin. The tower and monitor must be completely blank, with no brand name, wordmark or logo anywhere.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "Sony's designers chose GREY as the base colour with PURPLE accents for the first VAIO line, but I could not confirm the PCV-90's exact appearance or find a photo. No logos.",
+   "template": "v2",
+   "retried": "first try had a legible 'SONY' wordmark on the tower front"
+  },
+  {
+   "id": "cyrix-6x86-budget",
+   "prompt": "Clean isometric 3D product illustration of A 1996 bargain Cyrix 6x86 P166+ PC in a beige AT mini-tower, with a 14\" or 15\" beige SVGA monitor, beige keyboard, mouse and small speakers, Beige AT mini-tower (about 35-40 cm tall) with a beige plastic front bezel: two or three 5.25\" bays at the top (a tray-loading CD-ROM drive with a small eject button, volume knob and headphone jack in the top bay, blanks below), a 3.5\" 1.44 MB floppy bay beneath, then a small column of controls — power button, reset button, TURBO button — and a red 7-segment 2-3 digit MHz LED display reading '166' with green power and amber/red HDD LEDs; horizontal vent grooves on the lower bezel. 8x tray CD-ROM at the top. 15\" beige CRT, beige keyboard, mouse, small beige speakers. On screen: Windows 95 teal desktop with the taskbar; optionally Quake (software-rendered, 320x200, chunky pixels). The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "Budget clone: plain, no brand badges. AT form factor in 1996.",
+   "template": "v2"
+  },
+  {
+   "id": "cyrix-mediagx",
+   "prompt": "Clean isometric 3D product illustration of A 1997 sub-$1,000 Cyrix MediaGX home PC (Compaq Presario 2100-class) — a beige compact desktop/mini-tower with a 14\" or 15\" beige monitor, beige keyboard, mouse and small speakers, Compact beige consumer desktop or mini-tower with a rounded front: a 16x tray-loading CD-ROM, a 3.5\" floppy, and a round power button with LEDs. A 14\"/15\" beige CRT. Beige keyboard and mouse; small beige speakers. The CRT is a squarish 14-15 inch beige cabinet on a tilt/swivel foot. The keyboard is a standard beige 104-key board with Windows keys. Speakers are small beige boxes either side of the monitor. The whole set is in matching light warm beige plastic with rounded edges typical of 1997 retail PCs. On screen: Windows 95 OSR2 desktop: teal background, Internet Explorer and The Microsoft Network icons, taskbar at the bottom. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "Graphics and sound are integrated, so no add-in cards visible. Generic compact consumer PC; no logos.",
+   "template": "v2"
+  },
+  {
+   "id": "pii-450-voodoo2-sli",
+   "prompt": "Clean isometric 3D product illustration of The ultimate 1999 gaming rig: a Pentium II 450 (ASUS P2B-LS) in a beige ATX mid-tower with its left side panel removed, a 17\" or 19\" beige monitor, beige keyboard, mouse, gaming joystick or gamepad and a 4-speaker or 2.1 speaker set, modelled on the FIRST reference photo: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Beige ATX mid-tower with smooth beige bezel: DVD-ROM in the top 5.25\" bay, 3.5\" floppy, round power button. With the side panel off, two full-length Voodoo2 PCI cards sit side by side in adjacent PCI slots, joined at their top edges by a short grey ribbon SLI cable; nearby the AGP Matrox Millennium II, the Slot 1 Pentium II cartridge (black plastic SECC cartridge standing vertically on the motherboard with a big heatsink and fan), grey IDE ribbon cables. Beige 17\"/19\" CRT, beige keyboard, mouse, black joystick and speakers. On screen: Unreal (1998) or Quake II at 1024x768 with Voodoo2 SLI: a lush alien landscape with a castle in Unreal, or Quake II's orange-brown Strogg base with the green HUD numbers. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/pii-450-voodoo2-sli-0.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/STBVoodoo2SLIcards.jpg/1280px-STBVoodoo2SLIcards.jpg"
+   ],
+   "accuracy_notes": "SLI ribbon cable connects the two Voodoo2 cards at their TOP edges (internally); a VGA pass-through cable links the 2D card's output to the first Voodoo2 externally. The Pentium II is a vertical Slot 1 cartridge, not a socketed chip. No legible logos. Reference shows only the two STB Voodoo2 cards linked by the SLI cable.",
+   "template": "v2"
+  },
+  {
+   "id": "gateway-g6-450",
+   "prompt": "Clean isometric 3D product illustration of Gateway G6-450 (1999) Pentium II-450 in Gateway's beige ATX tower, with a Gateway EV700/EV900 beige 17\"/19\" monitor, keyboard, mouse and speakers with subwoofer, Beige ATX mid/full tower with Gateway's late-90s styling: DVD-ROM and 3.5\" floppy at the top, power button and LEDs, vertical vent ribs on the lower front. A beige 17\"/19\" CRT. Beige keyboard, mouse, speakers with a subwoofer. The tower is about 45 cm tall with flat beige steel side panels. The 17\"/19\" CRT has a deep beige cabinet and a flat-square screen with buttons beneath. Keyboard is a beige 104-key with Windows keys. Speakers are beige satellites with a separate subwoofer box under the desk. On screen: Windows 98 desktop with the teal background and icons, or Unreal running on the Voodoo3. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin. The monitor bezel, tower and speakers must be completely blank, with no brand name, wordmark or logo anywhere.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "Cow-spot pattern belongs to the BOXES. I could not verify a photo of the 1999 G6 case. No logos.",
+   "template": "v2",
+   "retried": "first try had a Gateway-style wordmark on the monitor bezel"
+  },
+  {
+   "id": "celeron-300a",
+   "prompt": "Clean isometric 3D product illustration of A 1998 overclocker's Celeron 300A @ 450 build (ABIT BX6, Voodoo3 2000) in a beige ATX mid-tower, with a 17\" beige monitor, keyboard, mouse and speakers, Beige ATX mid-tower with a plain beige bezel: 32x CD-ROM at the top, 3.5\" floppy, round power button, green/amber LEDs. Optionally side panel off showing the Slot 1 Celeron 'SEPP' card (a bare green PCB without plastic shell, with a large aluminium heatsink and fan) standing in the slot, and an AGP Voodoo3 card with a large black heatsink. Beige 17\" CRT, beige keyboard and mouse, speakers. On screen: Quake II or Half-Life (late 1998) running at 800x600; alternatively a Windows 98 desktop with the WCPUID/benchmark window showing 450 MHz. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "The Celeron 300A in 1998 was a Slot 1 SEPP card (socket 370 PPGA versions came in 1999). No legible logos.",
+   "template": "v2"
+  },
+  {
+   "id": "k6-2-super7",
+   "prompt": "Clean isometric 3D product illustration of A 1998 DIY AMD K6-2 Super Socket 7 gaming PC (FIC VA-503+, Voodoo Banshee) in a beige ATX/AT mid-tower, with a 17\" beige monitor, keyboard, mouse, gamepad/joystick and speakers, Beige mid-tower with beige bezel: 32x CD-ROM in the top bay, 3.5\" floppy, power/reset buttons and LEDs. Optionally side panel off revealing the socketed K6-2 chip under a fan-heatsink on a Socket 7 board and an AGP Voodoo Banshee card. 17\" beige CRT, beige keyboard, mouse, speakers. The bezel has horizontal grooves and a small window for LEDs. The 17\" CRT is a deep beige cabinet with a slightly curved screen and buttons under the bezel. Keyboard is a standard beige 104-key with Windows keys; speakers are compact beige boxes, perhaps with a small subwoofer under the desk. On screen: Quake II or Unreal running with 3D acceleration, or a Windows 98 desktop (teal, with the Channel bar and Active Desktop). The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin. The tower stands upright on the desk beside the monitor, fully visible and not overlapping or merged with it.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "K6-2 is a square socketed chip, NOT a cartridge. No logos.",
+   "template": "v2",
+   "retried": "first try rendered a malformed tower merged into/stacked on the monitor"
+  },
+  {
+   "id": "hp-pavilion-8500",
+   "prompt": "Clean isometric 3D product illustration of HP Pavilion 8500-series (1999) home PC, with an HP Pavilion 15\"/17\" monitor, HP keyboard with internet buttons, mouse and speakers, modelled on the FIRST reference photo: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Light grey/quartz-white mini-tower with HP's 1998-99 Pavilion styling: a curved front with the DVD-ROM drive at the top behind a grey bezel, a recessed 3.5\" floppy slot in a curved grey panel below, a round power button, and a lower grille. Matching light-grey monitor, keyboard with extra internet/multimedia buttons, mouse and small speakers. The tower is about 40 cm tall with flat light-grey side panels. The CRT is a light-grey cabinet with a slightly curved screen. On screen: Windows 98 SE desktop with HP's own icons, or an Unreal/Quake II screen. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin. Leave out the stickers from the photo: the tower, monitor and keyboard must be completely blank, with no stickers, brand name, wordmark or logo anywhere.",
+   "images": [
+    "refs/hp-pavilion-8500-0.png",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/HP_Pavilion_4450.PNG/1280px-HP_Pavilion_4450.PNG"
+   ],
+   "accuracy_notes": "Reference is an HP Pavilion 4450 of the same generation; the 8500 likely shares the chassis but is not confirmed. The later 8570c (late 1999) introduced a smoky translucent front panel. No logos.",
+   "template": "v2",
+   "retried": "first try copied the reference photo's front stickers and had legible logo text on the tower"
+  },
+  {
+   "id": "sony-vaio-pcv-r",
+   "prompt": "Clean isometric 3D product illustration of Sony VAIO PCV-R series (1999) slim tower in silver and violet, with a Sony Trinitron monitor, VAIO keyboard, mouse and speakers, modelled on the FIRST reference photo: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Slim, tall tower with a silver front and silver sides framed by violet/blue-purple bands down the front edges. Front: DVD-ROM and a second drive (CD-RW or blank) behind flush bezels in the top half, a 3.5\" floppy or i.LINK panel, a round power button. A silver/grey Sony Trinitron CRT with a flat screen. Silver-grey keyboard and mouse. The tower is tall and narrow (about 43 cm) with a brushed-silver look. On screen: Windows 98 SE desktop with VAIO-branded media apps, or a DVD video playing. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin. The tower front and sides must be completely blank, with no VAIO or Sony logo or any lettering anywhere.",
+   "images": [
+    "refs/sony-vaio-pcv-r-0.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Jcacsony.JPG/1280px-Jcacsony.JPG"
+   ],
+   "accuracy_notes": "Reference likely shows a later PCV-RX (2000-01) with the same silver/violet styling; PCV-R details may differ. No logos.",
+   "template": "v2",
+   "retried": "first try had legible VAIO logos on the tower front and side"
+  },
+  {
+   "id": "compaq-presario-k6-2",
+   "prompt": "Clean isometric 3D product illustration of Compaq Presario 5000-series (1998-99, AMD K6-2) family PC mini-tower with a Compaq 15\"/17\" monitor, Compaq internet keyboard, mouse and speakers, Off-white/light-beige Compaq mini-tower with a sculpted, curved front bezel: a 32x CD-ROM at the top, a 3.5\" floppy below, a large round power button and small LEDs; lower vent grille. Beige Compaq CRT, keyboard with a row of one-touch internet buttons, mouse, small speakers. The tower is about 38 cm tall with flat beige side panels. The 15\"/17\" CRT is a rounded beige cabinet on a tilt/swivel base with buttons beneath the screen. The finish is a light warm beige across all components. Overall a soft, rounded late-90s retail family PC. On screen: Windows 98 desktop with Compaq's own icons on teal. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin. The tower, monitor and keyboard must be completely blank, with no brand name, wordmark or logo anywhere.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "Naming pitfall: the Presario 5000 photo on Commons is the 2000-01 model with a BLUE translucent front (Athlon/Celeron era) — do NOT use that look for a 1998 K6-2 machine. I could not verify a photo of the K6-2 Presario. No logos.",
+   "template": "v2",
+   "retried": "first try had legible red 'COMPAQ' wordmarks on the monitor and keyboard"
+  },
+  {
+   "id": "ibm-aptiva",
+   "prompt": "Clean isometric 3D product illustration of IBM Aptiva E-series (1998, AMD K6-2) home PC mini-tower with an IBM 15\" monitor, IBM keyboard, mouse and speakers, modelled on the FIRST reference photo: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Off-white/light-beige mini-tower with a ribbed vertical vent pattern along the lower front, a 32x CD-ROM in the top 5.25\" bay, a second bay blank, a 3.5\" floppy, a round power button with LEDs, and a small badge and coloured IBM-style stripe near the bottom right. Off-white IBM CRT, keyboard and mouse, small speakers. The tower is about 40 cm tall with flat off-white side panels. Speakers are small off-white boxes either side of the monitor. On screen: Windows 98 desktop with IBM's Aptiva launcher icons. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/ibm-aptiva-0.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/IBM_Aptiva_2139_%281%29.jpg/1280px-IBM_Aptiva_2139_%281%29.jpg"
+   ],
+   "accuracy_notes": "Reference is an Aptiva 2139, which I believe is an E-series machine type but cannot fully confirm. Some Aptivas (S-series) were black with a separate media console — E-series were light coloured. No logos.",
+   "template": "v2"
+  },
+  {
+   "id": "budget-500",
+   "prompt": "Clean isometric 3D product illustration of A 1999 sub-$500 budget PC (eMachines eTower class) — a compact beige/off-white mini-tower with a 15\" off-white monitor, keyboard, mouse and small speakers, modelled on the FIRST reference photo: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Small off-white/beige mini-tower with a gently curved plastic front: a 40x CD-ROM in the top bay, a 3.5\" floppy drive beneath, a round power button, and lower front grille. A 15\" off-white CRT. Off-white keyboard, two-button mouse (maybe with a scroll wheel), small cheap speakers. The case is roughly 36 cm tall with a gently bowed front and a small round power button; side panels are flat beige steel. The 15\" CRT is a compact off-white cabinet with a slightly curved screen. Keyboard is an off-white 104-key with a few internet hot-keys. On screen: Windows 98 SE desktop: teal background, My Computer, Internet Explorer, Outlook Express icons, taskbar with Quick Launch icons; or an AOL sign-on screen. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/budget-500-0.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/EMachines_eTower.jpg/1280px-EMachines_eTower.jpg"
+   ],
+   "accuracy_notes": "Integrated graphics/sound, so no add-in cards. The reference is an eMachines eTower which matches this class; render it without legible text or logos and without shop price stickers.",
+   "template": "v2"
+  },
+  {
+   "id": "abit-bp6-dual",
+   "prompt": "Clean isometric 3D product illustration of A 1999 enthusiast dual-Celeron PC built on the ABIT BP6, in a beige ATX mid-tower with its side panel off, a 17\" beige monitor, keyboard, mouse and speakers, modelled on the FIRST reference photo: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Beige ATX mid-tower with beige bezel, 40x CD-ROM at the top, 3.5\" floppy, round power button. With the side panel removed: the BP6 motherboard with TWO Socket 370 Celeron chips side by side, each under its own fan-heatsink, an AGP Voodoo3 card with a black heatsink, grey IDE ribbon cables and PCI cards. Beige 17\" CRT, beige keyboard and mouse. On screen: Windows NT 4.0 / Windows 2000 Task Manager Performance tab showing TWO CPU usage graphs in green on black; or a Linux/BeOS desktop. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/abit-bp6-dual-0.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Abit-BP6.JPG/1280px-Abit-BP6.JPG"
+   ],
+   "accuracy_notes": "Two socketed (PPGA) Celerons on one board — not Slot 1 cartridges. No logos. Reference shows the ABIT BP6 motherboard only (two Socket 370 sockets).",
+   "template": "v2"
+  },
+  {
+   "id": "xp-celeron-533",
+   "prompt": "Clean isometric 3D product illustration of A 2001 Windows XP-capable Celeron 533 PC (ASUS CUBX, Voodoo3) in a beige ATX mid-tower, with a 17\" beige CRT, keyboard, wheel mouse and speakers, Beige ATX mid-tower with a beige bezel, DVD-ROM at the top, 3.5\" floppy, round power button, green/amber LEDs, possibly front USB ports. A 17\" beige or light-grey CRT. Beige keyboard and scroll-wheel mouse; small speakers. The 17\" CRT has a deep cabinet and slightly curved or flat-square screen with buttons beneath. Speakers are small beige or black boxes. The case is roughly 42 cm tall with flat beige steel side panels and a smooth plastic bezel with horizontal vent slots along the bottom. A mouse pad and wheel mouse sit beside the keyboard. On screen: Windows XP Luna desktop: the green 'Bliss' rolling hill under a blue sky with clouds, the blue taskbar with the green Start button, the Recycle Bin icon in the corner. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "2001: beige is still common; silver/black cases were just appearing. No logos.",
+   "template": "v2"
+  },
+  {
+   "id": "best-2000-rig",
+   "prompt": "Clean isometric 3D product illustration of A top-end 2000 gaming rig (ASUS P3B-F, Pentium III, Voodoo3 3500 TV, Aureal sound) in a beige ATX mid/full tower, with a 19\" CRT, keyboard, optical/wheel mouse, joystick or gamepad, and 4.1 speakers, Beige ATX mid/full tower with a beige bezel: DVD-ROM and CD-RW drives in the top two 5.25\" bays, a 3.5\" floppy, round power button. At the rear, the Voodoo3 3500 TV's thick breakout cable/dongle (video in/out, TV tuner) hangs from the AGP slot. 19\" beige CRT with flat-ish screen, black or beige speakers with a subwoofer, a joystick or gamepad. On screen: Quake III Arena or Unreal Tournament at 1024x768: brightly lit arena with a rocket launcher view, HUD at the bottom/corners. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "The Voodoo3 3500 TV is famous for its large multi-connector breakout cable. Beige still dominant in 2000. No logos.",
+   "template": "v2"
+  },
+  {
+   "id": "dual-celeron-win2000",
+   "prompt": "Clean isometric 3D product illustration of A 2000 dual-Celeron Windows 2000 workstation on the ABIT BP6 in a beige ATX mid-tower, with a 17\" beige CRT, keyboard and mouse, modelled on the FIRST reference photo: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Beige ATX mid-tower with beige bezel, DVD-ROM top bay, 3.5\" floppy, round power button. Optionally side panel off showing two socketed Celerons with fan-heatsinks on the BP6 board. 17\" beige CRT, beige keyboard, two-button wheel mouse. The case is a roughly 42 cm tall ATX mid-tower with flat beige steel side panels. Inside: grey IDE ribbon cables, a beige power supply at the top rear, and PCI cards in the lower slots. The 17\" CRT has a deep cabinet and on-screen-display buttons beneath the bezel. Plain workstation desk, no gaming peripherals. On screen: Windows 2000 Professional desktop: dark blue-teal background, grey taskbar, and Task Manager's Performance tab showing two CPU usage history graphs side by side. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/dual-celeron-win2000-0.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Abit-BP6.JPG/1280px-Abit-BP6.JPG"
+   ],
+   "accuracy_notes": "Windows 2000 has a grey (classic) taskbar, not XP's blue. Two CPUs visible in Task Manager. No logos. Reference shows the ABIT BP6 motherboard only (two Socket 370 sockets).",
+   "template": "v2"
+  },
+  {
+   "id": "dell-optiplex-gx1",
+   "prompt": "Clean isometric 3D product illustration of Dell OptiPlex GX1 (1999) corporate desktop (low-profile/desktop chassis) with a Dell 17\" beige monitor on top, Dell QuietKey keyboard and two-button mouse, modelled on the FIRST 2 reference photos: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Low, wide light-grey/beige desktop chassis with a rounded front edge and a subtle sunburst/radiating ridge pattern on the lid. Front: a round power button and two small LEDs at the centre-left, a 3.5\" floppy and CD-ROM stacked on the right, a small dark badge on the left. Beige 17\" CRT on top. Beige keyboard and mouse. Proportions roughly 42 cm wide by 12 cm tall. On screen: Windows NT 4.0 Workstation (teal desktop, grey taskbar) or Windows 2000 login screen. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin. Show the teal Windows NT 4.0 desktop with icons and the grey taskbar, not a login or splash screen with a product logo.",
+   "images": [
+    "refs/dell-optiplex-gx1-0.jpg",
+    "refs/dell-optiplex-gx1-1.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Computer_Dell_OptiPlex_GX1_from_1999_at_work_today.jpg/1280px-Computer_Dell_OptiPlex_GX1_from_1999_at_work_today.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Dell_OptiPlex_GX1.jpg/1280px-Dell_OptiPlex_GX1.jpg"
+   ],
+   "accuracy_notes": "The GX1 came in desktop, low-profile and mini-tower variants; references show the desktop. Corporate machine: no joystick or speakers. No logos.",
+   "template": "v2",
+   "retried": "first try showed a legible 'Windows 2000' logo splash on screen"
+  },
+  {
+   "id": "apollo-pro-133a",
+   "prompt": "Clean isometric 3D product illustration of A mainstream 2000 Socket 370 VIA Apollo Pro 133A desktop (ASUS CUV4X-class) in a beige ATX mid-tower, with a 17\" beige CRT, keyboard, wheel mouse and speakers, Beige ATX mid-tower with a beige bezel: 48x CD-ROM in the top bay, 3.5\" floppy, round power button with LEDs, vents. 17\" beige CRT, beige keyboard and mouse, small speakers. The tower is about 42 cm tall with flat steel side panels and horizontal vent grooves on the lower bezel; power and HDD LEDs in green and amber. The 17\" CRT is a deep beige cabinet with a slightly curved screen. A beige 104-key keyboard with Windows keys and a wheel mouse on a pad complete the set. On screen: Windows 98 SE or Windows Me desktop (teal background, taskbar with Quick Launch icons). The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "Generic beige box of 2000, no logos.",
+   "template": "v2"
+  },
+  {
+   "id": "budget-celeron-440zx",
+   "prompt": "Clean isometric 3D product illustration of A 2000 retail family PC with a Celeron on an Intel 440ZX micro-ATX board, in a compact beige consumer mini-tower, with a 15\" beige CRT, keyboard, mouse and small speakers, Compact beige micro-ATX mini-tower with a rounded consumer-style front bezel: a 48x CD-ROM at the top, a 3.5\" floppy below, a round power button, and lower vent grille. 15\" beige CRT, beige keyboard (with internet hot-keys), wheel mouse, small speakers. The case is about 36 cm tall with a gently curved front; the drive bays sit behind flush bezels. The 15\" CRT is a compact beige cabinet with buttons beneath the screen. Small beige speakers flank the monitor. Retail-style finish with matching beige plastics and rounded edges. On screen: Windows Me or 98 SE desktop with internet/AOL icons and the taskbar. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin. The computer is an upright mini-tower standing on the desk beside the monitor, not a flat desktop case under it.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "Onboard graphics and sound: no add-in cards visible. Generic, no logos.",
+   "template": "v2",
+   "retried": "first try drew a flat desktop case under the monitor instead of a mini-tower"
+  },
+  {
+   "id": "via-cyrix-iii",
+   "prompt": "Clean isometric 3D product illustration of A 2001 low-power VIA Cyrix III PC on a PC Chips board in a small beige micro-ATX case, with a 15\" CRT, keyboard, mouse and small speakers, Small beige micro-ATX desktop or mini-tower with a plain beige bezel: 48x CD-ROM in the top bay, 3.5\" floppy, round power button with LEDs. 15\" beige CRT, beige keyboard and mouse, small speakers. The case is compact (around 35 cm tall or a low desktop) with flat steel sides and a cheap, thin beige plastic bezel. The 15\" CRT is a small beige cabinet with a slightly curved screen. Keyboard is a basic beige 104-key; speakers are small beige boxes. Everything looks like a bottom-of-the-market 2001 office box. On screen: Windows 98 SE or Windows Me desktop. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin. Show the plain desktop with icons and the taskbar, not a splash or welcome screen with a product logo.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "Very generic low-end box. No logos.",
+   "template": "v2",
+   "retried": "first try showed a legible 'Windows 98 SE' logo splash on screen"
+  },
+  {
+   "id": "virtual-pc-2007",
+   "prompt": "Clean isometric 3D product illustration of Not a physical PC: depict a 2007 desktop setup running Microsoft Virtual PC 2007 — a black/silver ATX tower, a 19\" widescreen LCD monitor, black keyboard and optical mouse — with the virtual machine window on screen, A black-and-silver 2007 mid-tower with a glossy black front, silver trim, a DVD writer behind a flush drive door and front USB/audio ports. Beside it a 19\" widescreen LCD with a thin black bezel on a pedestal stand. Black keyboard and black optical mouse. The tower is about 43 cm tall with a matte black side panel and blue power LED. The LCD has a 16:10 aspect ratio and a matte screen. A small pair of black desktop speakers flanks the monitor. The overall setting is a tidy late-2000s home office desk. On screen: Windows Vista or XP host desktop showing the Virtual PC 2007 console and a VM window running Windows 98 or MS-DOS inside it (a smaller teal Windows 98 desktop inside a window frame). The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "This preset models Microsoft's emulated hardware (S3 Trio32, SB16, Intel 440BX) rather than a real retail PC — you could alternatively render an abstract 'virtual' beige 440BX tower. No logos.",
+   "template": "v2"
+  },
+  {
+   "id": "ibm-pc-at-xenix",
+   "prompt": "Clean isometric 3D product illustration of IBM 5170 Personal Computer AT (1985) with an IBM 5151 green monochrome display (or an amber Hercules-type monitor) on top and the 84-key Model F AT keyboard, running Xenix, modelled on the FIRST 2 reference photos: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). A wide pearl-white/beige IBM AT system unit: small badge at the top left, horizontal vent slots on the left and centre, a round key lock with power and hard-disk LEDs, and on the right a 5.25\" 1.2 MB floppy (lever latch) and a blank bay. On top sits the IBM 5151: a squarish off-white monochrome CRT with green phosphor, two knobs at the lower right. The 84-key Model F AT keyboard has 10 function keys in two columns on the left, a separate numeric pad and three LEDs. On screen: Green-on-black monochrome text: a Xenix login prompt ('login:') after boot messages, or a '$' / '#' shell prompt with an 'ls -l' listing. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/ibm-pc-at-xenix-0.jpg",
+    "refs/ibm-pc-at-xenix-1.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/IBM_PC_AT.jpg/1280px-IBM_PC_AT.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Restoring_an_IBM_AT_5170.jpg/1280px-Restoring_an_IBM_AT_5170.jpg"
+   ],
+   "accuracy_notes": "Same AT as the 'ibm-pc-at' preset but with a MONOCHROME monitor (green 5151). Key lock and LEDs on the front; red power switch on the right side near the rear.",
+   "template": "v2"
+  },
+  {
+   "id": "unix-workstation",
+   "prompt": "Clean isometric 3D product illustration of A 1997 Pentium Pro 200 SCSI workstation (Intel VS440FX, Adaptec SCSI) in a beige full tower, with a large 17\" CRT, keyboard and a three-button or two-button mouse, running Solaris x86 with CDE, modelled on the FIRST reference photo: follow their real shape, proportions, colours and parts exactly (where the description below disagrees with the photos, the photos win). Tall beige full tower (about 55-60 cm) with a plain beige front bezel: four or more 5.25\" bays at the top, one holding a SCSI CD-ROM drive, possibly an external-style SCSI tape or removable drive, a 3.5\" floppy, power and reset buttons with LEDs, long vertical vent slits. A 17\" beige CRT on a tilt/swivel base. Beige 104-key keyboard and mouse. On screen: Solaris CDE desktop: the CDE Front Panel along the bottom centre (a wide grey-brown/teal panel with clock, calendar, file manager, mail icons and four numbered workspace buttons in the middle), with dtterm terminal and File Manager windows with Motif-style bevelled frames. The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "refs/unix-workstation-0.jpg",
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Micron_Millenia_M55HIPLUS-P166-MT-thumb_%28edit%29.jpg/1280px-Micron_Millenia_M55HIPLUS-P166-MT-thumb_%28edit%29.jpg"
+   ],
+   "accuracy_notes": "CDE front panel is a large central control bar at the BOTTOM, not a Windows taskbar; Motif windows have thick bevelled borders. No logos.",
+   "template": "v2"
+  },
+  {
+   "id": "os2-warp452-workstation",
+   "prompt": "Clean isometric 3D product illustration of A 1999 OS/2 Warp 4.52 PC (Gigabyte GA-5SG100, Pentium 166 MMX) in a beige ATX mid-tower, with a 17\" beige CRT, keyboard and mouse, Beige ATX mid-tower with a plain beige front bezel: CD-ROM in the top 5.25\" bay, a blank bay, 3.5\" floppy, round power button and reset button with green/amber LEDs, vent slots on the lower bezel. A 17\" beige CRT on a tilt/swivel base. Beige keyboard and two-button mouse. The case is roughly 42 cm tall with flat beige steel side panels. The 17\" CRT is a deep beige cabinet with a slightly curved screen and on-screen-display buttons beneath the bezel. The beige 104-key keyboard has Windows keys (which OS/2 Warp 4 also supports). A plain beige mouse on a pad. On screen: OS/2 Warp 4 Workplace Shell: a desktop with OS/2 Warp-style icons (OS/2 System, Assistance Center, Connections, Programs) on a light blue/teal background, and the WarpCenter bar across the TOP edge of the screen (a thin grey bar with the 'Selected' menu, window list, CPU meter and clock). The LAST reference image is only a rendering-style guide: copy its isometric camera angle, soft studio lighting, gentle shadow, warm off-white gradient background and matte plastic look, but none of the shapes of its computer, monitor or keyboard. Accurate proportions, no text labels, no logos, centered with margin.",
+   "images": [
+    "style-reference.jpg"
+   ],
+   "aspect_ratio": "4:3",
+   "references": [],
+   "accuracy_notes": "Warp 4's WarpCenter sits at the TOP of the screen by default (not a Windows taskbar at the bottom, and not the Warp 3 LaunchPad). No logos.",
+   "template": "v2"
+  }
+ ],
+ "templates": {
+  "v1": "style image first, then photos (first six images)",
+  "v2": "photos first, style image last as a rendering-style guide only"
+ },
+ "note": "Each image was generated from 'prompt' with 'images' as input: the reference photos listed in 'references' (downloaded to refs/<id>-N.jpg, not kept here) and style-reference.jpg. Template v1 put the style image first; v2 puts the photos first and the style image last, as a rendering-style guide only. art/<id>.jpg is the chosen 1200x896 output scaled to 800 px wide."
+}

@@ -55,6 +55,15 @@ VMManagerMainWindow::
 
     // Set up the buttons
     connect(ui->actionNew_Machine, &QAction::triggered, vmm, &VMManagerMain::newMachineWizard);
+    // The preset wizard sits next to "New machine", which stays as it is.
+    auto *presetAction = new QAction(QIcon(":/menuicons/qt/icons/preset_wizard.png"), tr("&Wizard…"), this);
+    presetAction->setToolTip(tr("New machine from a preset: pick a classic PC and an operating system"));
+    for (QWidget *w : { static_cast<QWidget *>(ui->menuFile), static_cast<QWidget *>(ui->toolBar) }) {
+        const auto actions = w->actions();
+        const int  at      = actions.indexOf(ui->actionNew_Machine) + 1;
+        w->insertAction(at > 0 && at < actions.size() ? actions.at(at) : nullptr, presetAction);
+    }
+    connect(presetAction, &QAction::triggered, vmm, &VMManagerMain::presetWizard);
     connect(ui->actionStartPause, &QAction::triggered, vmm, &VMManagerMain::startButtonPressed);
     connect(ui->actionSettings, &QAction::triggered, vmm, &VMManagerMain::settingsButtonPressed);
     connect(ui->actionHard_Reset, &QAction::triggered, vmm, &VMManagerMain::restartButtonPressed);
