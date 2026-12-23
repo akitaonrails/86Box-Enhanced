@@ -396,9 +396,20 @@ static void
 intel_flash_file(intel_flash_t *dev, FILE *fp, int write)
 {
     static const uint8_t order[] = { BLOCK_MAIN1, BLOCK_MAIN2, BLOCK_MAIN3, BLOCK_MAIN4, BLOCK_DATA1, BLOCK_DATA2 };
+    int                  data_only = 0;
+
+    /* A file the size of the two data blocks holds only those (the BIOS's own settings, such as
+       ESCD and DMI, without a copy of the BIOS): the main blocks keep the ROM's contents. */
+    if (!write && (fseek(fp, 0, SEEK_END) == 0)) {
+        data_only = (ftell(fp) == (long) (dev->block_len[BLOCK_DATA1] + dev->block_len[BLOCK_DATA2]));
+        fseek(fp, 0, SEEK_SET);
+    }
 
     for (uint8_t i = 0; i < sizeof(order); i++) {
         const uint8_t b = order[i];
+
+        if (data_only && (b != BLOCK_DATA1) && (b != BLOCK_DATA2))
+            continue;
 
         /* Main block 1 and the data blocks always go in, even if empty. */
         if ((dev->block_len[b] == 0) && (b != BLOCK_MAIN1) && (b != BLOCK_DATA1) && (b != BLOCK_DATA2))
