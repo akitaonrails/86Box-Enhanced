@@ -146,21 +146,35 @@ PresetLibrary::copyMaster(const QString &masterDir, const QString &destDir, QStr
         return false;
     }
 
-    const QDir nvr(src.filePath(QStringLiteral("nvr")));
-    if (nvr.exists()) {
-        dst.mkpath(QStringLiteral("nvr"));
-        for (const auto &f : nvr.entryList(QDir::Files)) {
-            const auto to = dst.filePath(QStringLiteral("nvr/") + f);
-            QFile::remove(to);
-            if (!QFile::copy(nvr.filePath(f), to)) {
-                if (error)
-                    *error = tr("Can't copy %1").arg(nvr.filePath(f));
-                return false;
-            }
-            QFile::setPermissions(to, QFileDevice::ReadOwner | QFileDevice::WriteOwner | QFileDevice::ReadGroup | QFileDevice::ReadOther);
+    return copyNvr(src.filePath(QStringLiteral("nvr")), destDir, error);
+}
+
+bool
+PresetLibrary::copyNvr(const QString &fromDir, const QString &destDir, QString *error)
+{
+    const QDir nvr(fromDir);
+    if (!nvr.exists())
+        return true;
+    QDir dst(destDir);
+    dst.mkpath(QStringLiteral("nvr"));
+    for (const auto &f : nvr.entryList(QDir::Files)) {
+        const auto to = dst.filePath(QStringLiteral("nvr/") + f);
+        QFile::remove(to);
+        if (!QFile::copy(nvr.filePath(f), to)) {
+            if (error)
+                *error = tr("Can't copy %1").arg(nvr.filePath(f));
+            return false;
         }
+        // Masters and resources are read-only; 86Box rewrites the CMOS and flash on exit.
+        QFile::setPermissions(to, QFileDevice::ReadOwner | QFileDevice::WriteOwner | QFileDevice::ReadGroup | QFileDevice::ReadOther);
     }
     return true;
+}
+
+QString
+PresetLibrary::presetCmosDir(const QString &preset, int diskMb)
+{
+    return QStringLiteral(":/presets/nvr/%1/%2").arg(preset).arg(diskMb);
 }
 
 static const QStringList &

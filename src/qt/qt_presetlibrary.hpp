@@ -41,6 +41,11 @@ public:
     // Copy a master into an empty folder: the disk (sparse), the CMOS (nvr/) and the
     // configuration. The master itself is never written to. Returns false and sets error on failure.
     static bool copyMaster(const QString &masterDir, const QString &destDir, QString *error);
+    // Copy the files of an nvr folder into destDir/nvr, writable. A missing folder is not an error.
+    static bool copyNvr(const QString &fromDir, const QString &destDir, QString *error);
+    // The CMOS (and flash settings) shipped for a preset with a blank disk of diskMb, the BIOS
+    // set up so the first boot doesn't stop for setup: a resource folder, which may not exist.
+    static QString presetCmosDir(const QString &preset, int diskMb);
     // Copy a file without writing its runs of zero blocks, so disk images stay sparse.
     static bool copySparse(const QString &from, const QString &to, QString *error);
 

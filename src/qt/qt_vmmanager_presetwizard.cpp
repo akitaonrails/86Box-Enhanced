@@ -805,6 +805,8 @@ VMManagerPresetWizard::create()
             if (!ok)
                 error = tr("Unable to open the configuration file at %1 for writing").arg(cfg.fileName());
         }
+        if (ok)
+            ok = PresetLibrary::copyNvr(PresetLibrary::presetCmosDir(p->id, mb), dir.path(), &error);
     }
     if (!ok) {
         QMessageBox::critical(this, tr("New machine"), error);

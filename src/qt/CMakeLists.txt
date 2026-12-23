@@ -823,7 +823,9 @@ if(BUILD_TESTING)
         qt_presetcatalog.cpp qt_presetcatalog.hpp
         qt_presetlibrary.cpp qt_presetlibrary.hpp
         qt_romdownloader.cpp qt_romdownloader.hpp
+        presets/presets.qrc
     )
+    set_target_properties(presetwizard_tests PROPERTIES AUTORCC ON)
     target_include_directories(presetwizard_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})
     target_compile_definitions(presetwizard_tests PRIVATE
         PRESET_CATALOG="${CMAKE_CURRENT_SOURCE_DIR}/presets/catalog.json")

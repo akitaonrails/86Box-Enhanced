@@ -109,6 +109,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "msserial"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -224,6 +233,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "msserial"
       ]
      ]
     ],
@@ -347,6 +365,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "msserial"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -466,6 +493,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "msserial"
       ]
      ]
     ],
@@ -610,6 +646,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "msserial"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -738,6 +783,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "msserial"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -854,6 +908,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "msserial"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -966,6 +1029,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "msserial"
       ]
      ]
     ],
@@ -1103,6 +1175,15 @@
       [
        "fpu_type",
        "none"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "msserial"
       ]
      ]
     ],
@@ -1254,6 +1335,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -1381,6 +1471,15 @@
       [
        "fpu_type",
        "none"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "msserial"
       ]
      ]
     ],
@@ -1546,6 +1645,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -1680,6 +1788,15 @@
       [
        "fpu_type",
        "none"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "msserial"
       ]
      ]
     ],
@@ -1833,6 +1950,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "msserial"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -1949,6 +2075,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "msserial"
       ]
      ]
     ],
@@ -2070,6 +2205,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -2178,6 +2322,15 @@
       [
        "fpu_type",
        "none"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "msserial"
       ]
      ]
     ],
@@ -2313,6 +2466,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "msserial"
       ]
      ]
     ],
@@ -2460,6 +2622,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -2593,6 +2764,15 @@
       [
        "fpu_type",
        "none"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "msserial"
       ]
      ]
     ],
@@ -2740,6 +2920,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -2870,6 +3059,15 @@
       [
        "fpu_type",
        "none"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
       ]
      ]
     ],
@@ -3015,6 +3213,15 @@
       [
        "fpu_type",
        "none"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "msserial"
       ]
      ]
     ],
@@ -3170,6 +3377,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -3299,6 +3515,15 @@
       [
        "fpu_type",
        "none"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
       ]
      ]
     ],
@@ -3445,6 +3670,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -3575,6 +3809,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
       ]
      ]
     ],
@@ -3720,6 +3963,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -3860,6 +4112,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "msserial"
       ]
      ]
     ],
@@ -4025,6 +4286,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -4173,6 +4443,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -4308,6 +4587,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
       ]
      ]
     ],
@@ -4450,6 +4738,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -4578,6 +4875,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
       ]
      ]
     ],
@@ -4720,6 +5026,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -4858,6 +5173,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
       ]
      ]
     ],
@@ -5021,6 +5345,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
       ]
      ]
     ],
@@ -5194,6 +5527,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -5346,6 +5688,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -5481,6 +5832,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
       ]
      ]
     ],
@@ -5628,6 +5988,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -5762,6 +6131,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
       ]
      ]
     ],
@@ -5904,6 +6282,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -6038,6 +6425,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
       ]
      ]
     ],
@@ -6184,6 +6580,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -6318,6 +6723,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
       ]
      ]
     ],
@@ -6461,6 +6875,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
       ]
      ]
     ],
@@ -6622,6 +7045,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -6758,6 +7190,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
       ]
      ]
     ],
@@ -6905,6 +7346,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -7044,6 +7494,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -7179,6 +7638,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
       ]
      ]
     ],
@@ -7324,6 +7792,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -7465,6 +7942,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -7600,6 +8086,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
       ]
      ]
     ],
@@ -7745,6 +8240,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -7885,6 +8389,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
       ]
      ]
     ],
@@ -8045,6 +8558,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -8180,6 +8702,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
       ]
      ]
     ],
@@ -8320,6 +8851,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
       ]
      ]
     ],
@@ -8466,6 +9006,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -8601,6 +9150,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
       ]
      ]
     ],
@@ -8747,6 +9305,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -8883,6 +9450,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
       ]
      ]
     ],
@@ -9061,6 +9637,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "msserial"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -9226,6 +9811,15 @@
      ]
     ],
     [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
+      ]
+     ]
+    ],
+    [
      "Video",
      [
       [
@@ -9385,6 +9979,15 @@
       [
        "time_sync",
        "local"
+      ]
+     ]
+    ],
+    [
+     "Input devices",
+     [
+      [
+       "mouse_type",
+       "ps2"
       ]
      ]
     ],

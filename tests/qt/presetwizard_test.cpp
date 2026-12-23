@@ -18,6 +18,7 @@
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>
+#include <QSet>
 #include <QTemporaryDir>
 
 #include <archive.h>
@@ -245,6 +246,87 @@ TEST(PresetLibrary, MastersAreCopiedNotUsed)
     ASSERT_TRUE(orig.open(QIODevice::ReadOnly));
     EXPECT_EQ(orig.readAll(), QByteArray("MBR"));
     EXPECT_TRUE(QFile::exists(QDir(dest).filePath(QStringLiteral("nvr/pc.nvr"))));
+}
+
+TEST(PresetLibrary, CmosCopiesAreWritable)
+{
+    QTemporaryDir tmp;
+    const QDir    src(tmp.filePath(QStringLiteral("res")));
+    ASSERT_TRUE(src.mkpath(QStringLiteral(".")));
+    {
+        QFile n(src.filePath(QStringLiteral("bx6.nvr")));
+        ASSERT_TRUE(n.open(QIODevice::WriteOnly));
+        n.write("cmos");
+    }
+    // Resources (and masters) are read-only; 86Box rewrites the CMOS when it exits.
+    QFile::setPermissions(src.filePath(QStringLiteral("bx6.nvr")), QFileDevice::ReadOwner);
+    const auto dest = tmp.filePath(QStringLiteral("vm"));
+    QString    err;
+    ASSERT_TRUE(PresetLibrary::copyNvr(src.path(), dest, &err)) << err.toStdString();
+    QFile copy(QDir(dest).filePath(QStringLiteral("nvr/bx6.nvr")));
+    EXPECT_TRUE(copy.open(QIODevice::ReadWrite));
+    // No CMOS for a preset is not an error: 86Box makes a blank one.
+    EXPECT_TRUE(PresetLibrary::copyNvr(tmp.filePath(QStringLiteral("missing")), dest, &err));
+    EXPECT_EQ(PresetLibrary::presetCmosDir(QStringLiteral("celeron-300a"), 504),
+              QStringLiteral(":/presets/nvr/celeron-300a/504"));
+}
+
+TEST(PresetLibrary, CopiesTheShippedCmosAndFlash)
+{
+    // From the compiled-in resources, as the Wizard does for a preset with a blank disk: the
+    // SE440BX-2 keeps its settings in both its CMOS and its flash.
+    QTemporaryDir tmp;
+    QString       err;
+    ASSERT_TRUE(PresetLibrary::copyNvr(PresetLibrary::presetCmosDir(QStringLiteral("gateway-g6-450"), 4000), tmp.path(), &err))
+        << err.toStdString();
+    const QDir nvr(tmp.filePath(QStringLiteral("nvr")));
+    EXPECT_TRUE(nvr.exists(QStringLiteral("se440bx2.nvr")));
+    EXPECT_TRUE(nvr.exists(QStringLiteral("se440bx2.bin")));
+    QFile bin(nvr.filePath(QStringLiteral("se440bx2.bin")));
+    EXPECT_TRUE(bin.open(QIODevice::ReadWrite));
+}
+
+TEST(PresetCatalog, ShippedCmosMatchesTheDiskSizes)
+{
+    // presets/nvr/<preset>/<MB>/ holds the CMOS set up for a blank disk of MB; the Wizard picks
+    // the folder by diskMbFor(), so a folder for any other size would never be used.
+    const auto c   = loadCatalog();
+    const QDir nvr = QDir(QFileInfo(QStringLiteral(PRESET_CATALOG)).absolutePath() + QStringLiteral("/nvr"));
+    if (!nvr.exists())
+        GTEST_SKIP() << "no presets/nvr folder";
+    int checked = 0;
+    for (const auto &id : nvr.entryList(QDir::Dirs | QDir::NoDotAndDotDot)) {
+        SCOPED_TRACE(id.toStdString());
+        const Preset *p = nullptr;
+        for (const auto *q : c.presets(QString(), PresetCatalog::Order::HighEndFirst))
+            if (q->id == id)
+                p = q;
+        ASSERT_NE(p, nullptr) << "CMOS for a preset that isn't in the catalog";
+        QSet<int> sizes { PresetCatalog::diskMbFor(*p, nullptr) };
+        for (const auto &os : p->os)
+            sizes.insert(PresetCatalog::diskMbFor(*p, c.os(os)));
+        for (const auto &mb : QDir(nvr.filePath(id)).entryList(QDir::Dirs | QDir::NoDotAndDotDot)) {
+            EXPECT_TRUE(sizes.contains(mb.toInt())) << mb.toStdString() << " MB is not a size the Wizard makes";
+            const auto files = QDir(nvr.filePath(id + QLatin1Char('/') + mb)).entryInfoList(QDir::Files);
+            ASSERT_FALSE(files.isEmpty());
+            for (const auto &f : files) {
+                const auto name = f.fileName().toStdString();
+                EXPECT_GE(f.size(), 16) << name;
+                if (f.fileName().endsWith(QLatin1String(".bin"))) {
+                    // Flash: only the blocks the BIOS keeps its settings in (the Intel data
+                    // blocks, 8 or 16 KB, or blank leading 64 KB blocks), never the BIOS itself,
+                    // which fills the rest of a 128 KB to 2 MB chip.
+                    EXPECT_TRUE(f.size() == 8192 || f.size() == 16384 || (f.size() % 65536 == 0 && f.size() <= 131072)) << name;
+                } else {
+                    // CMOS, extended NVRAM and EEPROMs: at most a few hundred bytes.
+                    EXPECT_TRUE(f.fileName().endsWith(QLatin1String(".nvr"))) << name;
+                    EXPECT_LE(f.size(), 4096) << name;
+                }
+            }
+            ++checked;
+        }
+    }
+    EXPECT_GT(checked, 0);
 }
 
 static void
