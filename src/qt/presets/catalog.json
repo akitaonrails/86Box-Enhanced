@@ -9649,10 +9649,10 @@
    "sources": [
     [
      "official",
-     "http://www.deltasoft.com/opengem.htm"
+     "https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/1.4/pkg-html/opengem.html"
     ]
    ],
-   "note": "Digital Research's GUI, bundled with the Amstrad PC1512. Released as open source (GPL). Source URL to be verified."
+   "note": "Digital Research's GUI, bundled with the Amstrad PC1512, in its open source (GPL) OpenGEM form. The pre-installed disk is FreeDOS with OpenGEM, started at boot, and a serial mouse on COM1."
   },
   {
    "id": "win-101",

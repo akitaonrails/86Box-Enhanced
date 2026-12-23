@@ -512,13 +512,15 @@ VMManagerPresetWizard::osChanged()
     QString html = QStringLiteral("<h2>%1 <small>(%2)</small></h2>").arg(os->name.toHtmlEscaped()).arg(os->year);
     if (!os->note.isEmpty())
         html += QStringLiteral("<p>%1</p>").arg(os->note.toHtmlEscaped());
+    const bool hasMaster = !library_.masterDir(p->id, os->id).isEmpty();
     if (os->requiresOs == QLatin1String("dos"))
-        html += tr("<p>Runs on top of DOS: install DOS on the machine first.</p>");
+        html += hasMaster ? tr("<p>Runs on top of DOS. The pre-installed disk has DOS on it already; to install it "
+                               "yourself, install DOS on the machine first.</p>")
+                          : tr("<p>Runs on top of DOS: install DOS on the machine first.</p>");
     if (os->serial)
         html += tr("<p>The installer asks for a product key.</p>");
     osText_->setText(html);
 
-    const bool hasMaster   = !library_.masterDir(p->id, os->id).isEmpty();
     const auto mediaReason = PresetCatalog::mediaReason(*p, *os);
     useMaster_->setVisible(true);
     useMedia_->setVisible(true);
