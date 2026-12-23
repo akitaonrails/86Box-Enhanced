@@ -316,7 +316,7 @@ catalyst_flash_create(const device_t *model, const flash_cfg_t *cfg)
         fp = nvr_fopen(dev->nvr_path, "rb");
         if (fp != NULL) {
             if (!dump_missing)
-                (void) !fread(dev->array, dev->size, 1, fp);
+                (void) !fread(dev->array, 1, dev->size, fp);
             fclose(fp);
         } else if (!dump_missing)
             dev->dirty = 1;
