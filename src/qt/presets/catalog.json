@@ -127,6 +127,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k8"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -251,6 +268,23 @@
       [
        "gfxcard",
        "internal"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k8"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -383,6 +417,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k8"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -511,6 +562,23 @@
       [
        "gfxcard",
        "cga"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k8"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -673,6 +741,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k8"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -797,6 +882,23 @@
       [
        "gfxcard",
        "hercules"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k8"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -1060,6 +1162,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k8"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Hard disks",
      [
       [
@@ -1202,6 +1321,23 @@
       [
        "sndcard",
        "adlib"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -1489,6 +1625,23 @@
       [
        "gfxcard",
        "ega"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -1828,6 +1981,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -1968,6 +2138,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k8"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -2093,6 +2280,23 @@
       [
        "gfxcard",
        "internal"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k8"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -2223,6 +2427,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k8"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Hard disks",
      [
       [
@@ -2340,6 +2561,23 @@
       [
        "gfxcard",
        "internal"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -2493,6 +2731,23 @@
       [
        "sndcard",
        "sbprov2"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -2795,6 +3050,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -2934,6 +3206,23 @@
       [
        "gfxcard",
        "internal"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -3086,6 +3375,23 @@
       [
        "sndcard",
        "sb2.0"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -3253,6 +3559,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -3391,6 +3714,23 @@
       [
        "gfxcard",
        "internal"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -3546,6 +3886,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -3684,6 +4041,23 @@
       [
        "gfxcard",
        "internal"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -3840,6 +4214,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -3986,6 +4377,23 @@
       [
        "sndcard",
        "sb16"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -4331,6 +4739,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -4475,6 +4900,23 @@
       [
        "sndcard",
        "azt2316a"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -4627,6 +5069,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -4761,6 +5220,23 @@
       [
        "gfxcard",
        "internal"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -4915,6 +5391,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -5058,6 +5551,23 @@
       [
        "sndcard",
        "sb16"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -5222,6 +5732,23 @@
       [
        "sndcard",
        "sbawe64_gold"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -5576,6 +6103,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -5724,6 +6268,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -5868,6 +6429,23 @@
       [
        "sndcard",
        "sbawe32"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -6024,6 +6602,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -6167,6 +6762,23 @@
       [
        "sndcard",
        "azt2316a"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -6318,6 +6930,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -6461,6 +7090,23 @@
       [
        "sndcard",
        "internal"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -6616,6 +7262,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -6759,6 +7422,23 @@
       [
        "sndcard",
        "internal"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -6932,6 +7612,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "internal"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -7081,6 +7778,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -7226,6 +7940,23 @@
       [
        "sndcard",
        "es1371"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -7382,6 +8113,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -7530,6 +8278,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -7674,6 +8439,23 @@
       [
        "sndcard",
        "internal"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -7828,6 +8610,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -7974,6 +8773,23 @@
       [
        "sndcard",
        "internal"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -8126,6 +8942,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -8272,6 +9105,23 @@
       [
        "sndcard",
        "ymf744"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -8594,6 +9444,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -8738,6 +9605,23 @@
       [
        "sndcard",
        "ymf744"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -8887,6 +9771,23 @@
       [
        "sndcard",
        "internal"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "internal"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -9042,6 +9943,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -9186,6 +10104,23 @@
       [
        "sndcard",
        "internal"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "internal"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -9337,6 +10272,23 @@
       [
        "sndcard",
        "internal"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -9660,6 +10612,23 @@
       [
        "gfxcard",
        "hercules"
+      ]
+     ]
+    ],
+    [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "ne2k"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
       ]
      ]
     ],
@@ -10028,6 +10997,23 @@
      ]
     ],
     [
+     "Network",
+     [
+      [
+       "net_01_card",
+       "pcnetpci"
+      ],
+      [
+       "net_01_net_type",
+       "slirp"
+      ],
+      [
+       "net_01_link",
+       "0"
+      ]
+     ]
+    ],
+    [
      "Storage controllers",
      [
       [
@@ -10105,6 +11091,7 @@
      "https://winworldpc.com/product/pc-dos/1x"
     ]
    ],
+   "no_master": "DOS 1.x has no hard disk support: it boots from its floppy",
    "note": "Single-sided 160 KB disks; no subdirectories or hard disk support."
   },
   {
@@ -10122,6 +11109,7 @@
      "https://winworldpc.com/product/pc-dos/1x"
     ]
    ],
+   "no_master": "DOS 1.x has no hard disk support: it boots from its floppy",
    "note": "Adds double-sided 320 KB disks."
   },
   {
@@ -10139,6 +11127,7 @@
      "https://winworldpc.com/product/pc-dos/2x"
     ]
    ],
+   "max_hdd_mb": 10,
    "note": "Launched with the XT: subdirectories and hard disk support."
   },
   {

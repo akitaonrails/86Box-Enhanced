@@ -73,69 +73,97 @@
         <file>nvr/386sx-family/500/dtk386.nvr</file>
         <file>nvr/486dx-isa/500/isa486.nvr</file>
         <file>nvr/abit-bp6-dual/4000/bp6.nvr</file>
+        <file>nvr/abit-bp6-dual/4000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/amstrad-pc1512/40/pc1512.nvr</file>
         <file>nvr/amstrad-pc1640/40/pc1640.nvr</file>
         <file>nvr/apollo-pro-133a/4000/cuv4xls.nvr</file>
+        <file>nvr/apollo-pro-133a/4000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
+        <file>nvr/beos-multimedia/2000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/beos-multimedia/2000/tx97.bin</file>
         <file>nvr/beos-multimedia/2000/tx97.nvr</file>
+        <file>nvr/best-2000-rig/4000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/best-2000-rig/4000/p3bf.nvr</file>
         <file>nvr/budget-500/4000/me99.nvr</file>
         <file>nvr/budget-500/4000/me99_apc.nvr</file>
+        <file>nvr/budget-500/4000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/budget-celeron-440zx/4000/bl440zx.bin</file>
         <file>nvr/budget-celeron-440zx/4000/bl440zx.nvr</file>
         <file>nvr/budget-dx4-100/500/486sp3c.bin</file>
         <file>nvr/budget-dx4-100/500/486sp3c.nvr</file>
+        <file>nvr/budget-dx4-100/500/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/celeron-300a/4000/bx6.nvr</file>
+        <file>nvr/celeron-300a/4000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/compaq-deskpro-386/500/deskpro386.nvr</file>
+        <file>nvr/compaq-presario-4500/2000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/compaq-presario-4500/2000/presario4500.nvr</file>
+        <file>nvr/compaq-presario-7100/500/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/compaq-presario-7100/500/pl4600c.nvr</file>
         <file>nvr/compaq-presario-k6-2/2000/compaqms.nvr</file>
         <file>nvr/compaq-presario-k6-2/2000/compaqms_apc.nvr</file>
+        <file>nvr/compaq-presario-k6-2/2000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/cyrix-6x86-budget/2000/ficva502.nvr</file>
+        <file>nvr/cyrix-6x86-budget/2000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
+        <file>nvr/cyrix-mediagx/2000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/cyrix-mediagx/2000/p5gxm.nvr</file>
         <file>nvr/cyrix-mediagx/2000/p5gxm_apc.nvr</file>
         <file>nvr/dell-333sl/500/dells333sl.nvr</file>
         <file>nvr/dell-dimension-xps/2000/dellhannibalp.bin</file>
         <file>nvr/dell-dimension-xps/2000/dellhannibalp.nvr</file>
+        <file>nvr/dell-dimension-xps/2000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/dell-optiplex-gx1/4000/optiplexgx1.bin</file>
         <file>nvr/dell-optiplex-gx1/4000/optiplexgx1.nvr</file>
         <file>nvr/doom-486dx2-66/500/vli486sv2g.nvr</file>
         <file>nvr/dual-celeron-win2000/4000/bp6.nvr</file>
+        <file>nvr/dual-celeron-win2000/4000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/gateway-g5/2000/gw2kte.bin</file>
         <file>nvr/gateway-g5/2000/gw2kte.nvr</file>
+        <file>nvr/gateway-g5/2000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
+        <file>nvr/gateway-g6-450/4000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/gateway-g6-450/4000/se440bx2.bin</file>
         <file>nvr/gateway-g6-450/4000/se440bx2.nvr</file>
         <file>nvr/gateway-p5-90/504/mach64_pci.nvr</file>
+        <file>nvr/gateway-p5-90/504/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/gateway-p5-90/504/plato.bin</file>
         <file>nvr/gateway-p5-90/504/plato.nvr</file>
         <file>nvr/gateway-p5-90/2000/mach64_pci.nvr</file>
+        <file>nvr/gateway-p5-90/2000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/gateway-p5-90/2000/plato.bin</file>
         <file>nvr/gateway-p5-90/2000/plato.nvr</file>
+        <file>nvr/glquake-p233/2000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/glquake-p233/2000/p55t2p4.bin</file>
         <file>nvr/glquake-p233/2000/p55t2p4.nvr</file>
+        <file>nvr/hp-pavilion-8500/4000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/hp-pavilion-8500/4000/pavilion85xx.nvr</file>
         <file>nvr/ibm-aptiva/2000/aptiva2187.nvr</file>
         <file>nvr/ibm-aptiva/2000/aptiva2187_apc.nvr</file>
+        <file>nvr/ibm-aptiva/2000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/ibm-pc-at/100/ibm5170_111585_alt.nvr</file>
         <file>nvr/ibm-ps1-2133/500/ps1_2133_65g9499.nvr</file>
         <file>nvr/k6-2-super7/2000/ficva503p.nvr</file>
+        <file>nvr/k6-2-super7/2000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/olivetti-m24/40/m24.nvr</file>
         <file>nvr/os2-warp3-workstation/500/greenb.nvr</file>
         <file>nvr/os2-warp452-workstation/2000/5sg100.nvr</file>
         <file>nvr/os2-warp452-workstation/2000/5sg100_apc.nvr</file>
+        <file>nvr/os2-warp452-workstation/2000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/packard-bell-legend/2000/azt2316a.nvr</file>
+        <file>nvr/packard-bell-legend/2000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/packard-bell-legend/2000/pb640.bin</file>
         <file>nvr/packard-bell-legend/2000/pb640.nvr</file>
         <file>nvr/packard-bell-multimedia/2000/azt2316a.nvr</file>
+        <file>nvr/packard-bell-multimedia/2000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/packard-bell-multimedia/2000/pb680.bin</file>
         <file>nvr/packard-bell-multimedia/2000/pb680.nvr</file>
         <file>nvr/packard-bell-pb300/500/pbl300sx.nvr</file>
         <file>nvr/pentium-133-win95/504/endeavor.bin</file>
         <file>nvr/pentium-133-win95/504/endeavor.nvr</file>
+        <file>nvr/pentium-133-win95/504/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/pentium-133-win95/2000/endeavor.bin</file>
         <file>nvr/pentium-133-win95/2000/endeavor.nvr</file>
+        <file>nvr/pentium-133-win95/2000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/pentium-ii-300-voodoo/4000/al440lx.bin</file>
         <file>nvr/pentium-ii-300-voodoo/4000/al440lx.nvr</file>
+        <file>nvr/pentium-ii-300-voodoo/4000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/pentium-pro-200/2000/nmc93cxx_eeprom_pcnetfast_1.nvr</file>
         <file>nvr/pentium-pro-200/2000/vs440fx.bin</file>
         <file>nvr/pentium-pro-200/2000/vs440fx.nvr</file>
@@ -143,6 +171,7 @@
         <file>nvr/pii-450-voodoo2-sli/4000/p2bls.nvr</file>
         <file>nvr/sierra-286/100/ami286.nvr</file>
         <file>nvr/sony-vaio-pcv-r/4000/p2bae.nvr</file>
+        <file>nvr/sony-vaio-pcv90/2000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/sony-vaio-pcv90/2000/pcv90.bin</file>
         <file>nvr/sony-vaio-pcv90/2000/pcv90.nvr</file>
         <file>nvr/tandy-1000-rsx/500/tandy1000rsx.nvr</file>
@@ -153,6 +182,7 @@
         <file>nvr/unix-workstation/2000/vs440fx.nvr</file>
         <file>nvr/unix-workstation/2000/vs440fx_apc.nvr</file>
         <file>nvr/via-cyrix-iii/4000/m790mr.nvr</file>
+        <file>nvr/via-cyrix-iii/4000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/virtual-pc-2007/4000/nmc93cxx_eeprom_dec_21140_tulip_migrate_1.nvr</file>
         <file>nvr/virtual-pc-2007/4000/vpc2007.bin</file>
         <file>nvr/virtual-pc-2007/4000/vpc2007.nvr</file>
