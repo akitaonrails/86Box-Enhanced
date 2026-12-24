@@ -248,6 +248,21 @@ TEST(PresetLibrary, MastersAreCopiedNotUsed)
     EXPECT_TRUE(QFile::exists(QDir(dest).filePath(QStringLiteral("nvr/pc.nvr"))));
 }
 
+TEST(PresetLibrary, MachineConfigDropsUuidAndBuildMedia)
+{
+    const auto cfg = PresetLibrary::machineConfig(QStringLiteral(
+        "[Hard disks]\nhdd_01_fn = disk.img\n"
+        "[Floppy and CD-ROM drives]\ncdrom_01_image_path = /nas/media/win98se/cd.iso\ncdrom_01_speed = 24\n"
+        "fdd_01_fn = /nas/media/boot.img\nfdd_01_image_history_01 = wp:///nas/media/boot.img\nfdd_01_type = 35_2hd\n"
+        "[General]\nuuid = 81245b08-6945-54ae-b825-f5ce4064ef72\nvid_renderer = qt_software\n"));
+    EXPECT_TRUE(cfg.contains(QStringLiteral("hdd_01_fn = disk.img")));
+    EXPECT_TRUE(cfg.contains(QStringLiteral("cdrom_01_speed = 24")));
+    EXPECT_TRUE(cfg.contains(QStringLiteral("fdd_01_type = 35_2hd")));
+    EXPECT_TRUE(cfg.contains(QStringLiteral("vid_renderer = qt_software")));
+    EXPECT_FALSE(cfg.contains(QStringLiteral("uuid")));
+    EXPECT_FALSE(cfg.contains(QStringLiteral("/nas/")));
+}
+
 TEST(PresetLibrary, CmosCopiesAreWritable)
 {
     QTemporaryDir tmp;

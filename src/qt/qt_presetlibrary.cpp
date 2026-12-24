@@ -20,6 +20,7 @@
 #include <QDirIterator>
 #include <QFile>
 #include <QFileInfo>
+#include <QRegularExpression>
 #include <QSaveFile>
 #include <QStandardPaths>
 
@@ -117,6 +118,21 @@ PresetLibrary::copySparse(const QString &from, const QString &to, QString *error
     return true;
 }
 
+QString
+PresetLibrary::machineConfig(const QString &masterConfig)
+{
+    // A new machine starts with empty drives and no media history from the master's build,
+    // and without the master's uuid: 86Box would stop to ask whether the VM was moved or copied.
+    static const QRegularExpression dropped(QStringLiteral(
+        "^(uuid|(fdd|cdrom|zip|mo)_\\d+_image_history_\\d+|fdd_\\d+_fn|cdrom_\\d+_image_path|zip_\\d+_fn|mo_\\d+_fn)\\s*="));
+    QStringList kept;
+    for (const auto &line : masterConfig.split(QLatin1Char('\n'))) {
+        if (!dropped.match(line).hasMatch())
+            kept << line;
+    }
+    return kept.join(QLatin1Char('\n'));
+}
+
 bool
 PresetLibrary::copyMaster(const QString &masterDir, const QString &destDir, QString *error)
 {
@@ -140,7 +156,8 @@ PresetLibrary::copyMaster(const QString &masterDir, const QString &destDir, QStr
         return false;
     }
     QSaveFile out(dst.filePath(QStringLiteral("86box.cfg")));
-    if (!out.open(QIODevice::WriteOnly) || out.write(cfg.readAll()) < 0 || !out.commit()) {
+    if (!out.open(QIODevice::WriteOnly) || out.write(machineConfig(QString::fromUtf8(cfg.readAll())).toUtf8()) < 0
+        || !out.commit()) {
         if (error)
             *error = tr("Can't write %1").arg(out.fileName());
         return false;

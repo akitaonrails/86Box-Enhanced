@@ -41,6 +41,8 @@ public:
     // Copy a master into an empty folder: the disk (sparse), the CMOS (nvr/) and the
     // configuration. The master itself is never written to. Returns false and sets error on failure.
     static bool copyMaster(const QString &masterDir, const QString &destDir, QString *error);
+    // A master's 86box.cfg for a new machine: without its uuid and the media it was built with.
+    static QString machineConfig(const QString &masterConfig);
     // Copy the files of an nvr folder into destDir/nvr, writable. A missing folder is not an error.
     static bool copyNvr(const QString &fromDir, const QString &destDir, QString *error);
     // The CMOS (and flash settings) shipped for a preset with a blank disk of diskMb, the BIOS
