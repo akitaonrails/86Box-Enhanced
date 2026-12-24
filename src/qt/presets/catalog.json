@@ -5739,11 +5739,11 @@
     300000000
    ],
    "ram_kb": 65536,
-   "video": "millennium_ii",
+   "video": "millennium",
    "voodoo": "diamond_monster_3d",
    "sound": "sbawe64_gold",
    "storage": "6.4 GB UDMA hard disk, 24× CD-ROM, 1.44 MB floppy",
-   "blurb": "Boot magazine's 1997 dream machine: the new Slot 1 Pentium II with a Matrox Millennium II and a Voodoo for 3D.",
+   "blurb": "Boot magazine's 1997 dream machine: the new Slot 1 Pentium II with a Matrox Millennium and a Voodoo for 3D.",
    "os": [
     "win95",
     "win98se",
@@ -5803,7 +5803,7 @@
      [
       [
        "gfxcard",
-       "millennium_ii"
+       "millennium"
       ],
       [
        "voodoo",
@@ -7610,7 +7610,7 @@
     450000000
    ],
    "ram_kb": 262144,
-   "video": "millennium_ii",
+   "video": "millennium",
    "voodoo": "voodoo_2",
    "voodoo_sli": true,
    "sound": "vortex2",
@@ -7675,7 +7675,7 @@
      [
       [
        "gfxcard",
-       "millennium_ii"
+       "millennium"
       ],
       [
        "voodoo",
