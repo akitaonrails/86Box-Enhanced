@@ -3936,7 +3936,7 @@
       ],
       [
        "cpu_use_dynarec",
-       "1"
+       "0"
       ],
       [
        "mem_size",
@@ -6594,7 +6594,7 @@
       ],
       [
        "cdrom_01_ide_channel",
-       "1:0"
+       "0:1"
       ],
       [
        "cdrom_01_speed",
