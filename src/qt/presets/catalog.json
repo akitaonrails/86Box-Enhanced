@@ -858,7 +858,7 @@
    "pop": 3,
    "year": 1986,
    "name": "Turbo XT clone",
-   "machine": "v20xt",
+   "machine": "amixt",
    "cpu": [
     "necv20",
     9545456
@@ -888,7 +888,7 @@
      [
       [
        "machine",
-       "v20xt"
+       "amixt"
       ],
       [
        "cpu_family",
@@ -4658,6 +4658,15 @@
       [
        "net_01_link",
        "0"
+      ]
+     ]
+    ],
+    [
+     "3Com EtherLink II #1",
+     [
+      [
+       "irq",
+       "2"
       ]
      ]
     ],
