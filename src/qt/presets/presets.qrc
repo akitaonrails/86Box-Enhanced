@@ -74,6 +74,7 @@
         <file>nvr/486dx-isa/500/isa486.nvr</file>
         <file>nvr/abit-bp6-dual/4000/bp6.nvr</file>
         <file>nvr/abit-bp6-dual/4000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
+        <file>nvr/amstrad-megapc/500/megapc.nvr</file>
         <file>nvr/amstrad-pc1512/40/pc1512.nvr</file>
         <file>nvr/amstrad-pc1640/40/pc1640.nvr</file>
         <file>nvr/apollo-pro-133a/4000/cuv4xls.nvr</file>
@@ -138,9 +139,17 @@
         <file>nvr/ibm-aptiva/2000/aptiva2187_apc.nvr</file>
         <file>nvr/ibm-aptiva/2000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
         <file>nvr/ibm-pc-at/100/ibm5170_111585_alt.nvr</file>
+        <file>nvr/ibm-ps1-2121/500/ibmps1_2121.nvr</file>
         <file>nvr/ibm-ps1-2133/500/ps1_2133_65g9499.nvr</file>
+        <file>nvr/ibm-ps2-model-30/20/ibmps2_m30_rev0.nvr</file>
+        <file>nvr/ibm-ps2-model-50/100/ibmps2_m50z.nvr</file>
+        <file>nvr/ibm-ps2-model-70-486/500/ibmps2_m70_type4.nvr</file>
+        <file>nvr/ibm-ps2-model-70-486/500/ibmps2_m70_type4_sec.nvr</file>
+        <file>nvr/ibm-ps2-model-80/500/ibmps2_m80_type3.nvr</file>
+        <file>nvr/ibm-ps2-model-80/500/ibmps2_m80_type3_sec.nvr</file>
         <file>nvr/k6-2-super7/2000/ficva503p.nvr</file>
         <file>nvr/k6-2-super7/2000/nmc93cxx_eeprom_pcnetpci_1.nvr</file>
+        <file>nvr/mindset/40/mindset.nvr</file>
         <file>nvr/olivetti-m24/40/m24.nvr</file>
         <file>nvr/os2-warp3-workstation/500/greenb.nvr</file>
         <file>nvr/os2-warp452-workstation/2000/5sg100.nvr</file>
@@ -176,6 +185,7 @@
         <file>nvr/sony-vaio-pcv90/2000/pcv90.nvr</file>
         <file>nvr/tandy-1000-rsx/500/tandy1000rsx.nvr</file>
         <file>nvr/tandy-sensation-2/500/sensation2.nvr</file>
+        <file>nvr/toshiba-t3100e/20/t3100e.nvr</file>
         <file>nvr/unix-workstation/2000/nmc93cxx_eeprom_aha2940_1.nvr</file>
         <file>nvr/unix-workstation/2000/nmc93cxx_eeprom_pcnetfast_1.nvr</file>
         <file>nvr/unix-workstation/2000/vs440fx.bin</file>

@@ -120,6 +120,12 @@ PresetCatalog::load(const QByteArray &json, QString *error)
         p.isamemKb  = o.value("isamem_kb").toInt();
         p.cpuTier   = o.value("cpu_tier").toInt();
         p.diskMb    = o.value("disk_mb").toInt(500);
+        const auto chs = o.value("disk_chs").toArray();
+        if (chs.size() == 3) {
+            p.fixedGeometry.cylinders = chs.at(0).toInt();
+            p.fixedGeometry.heads     = chs.at(1).toInt();
+            p.fixedGeometry.sectors   = chs.at(2).toInt();
+        }
         p.cdrom     = o.value("cdrom").toBool();
         for (const auto &f : o.value("fdd").toArray())
             p.fdd << (f.isString() ? f.toString() : QString());
@@ -277,9 +283,17 @@ PresetCatalog::geometryFor(int sizeMb)
     return g;
 }
 
+PresetGeometry
+PresetCatalog::geometryFor(const Preset &p, int sizeMb)
+{
+    return p.fixedGeometry.cylinders > 0 ? p.fixedGeometry : geometryFor(sizeMb);
+}
+
 int
 PresetCatalog::diskMbFor(const Preset &p, const PresetOs *os)
 {
+    if (p.fixedGeometry.cylinders > 0)
+        return p.diskMb; // its one size (the catalog's disk_mb)
     if (os && os->maxHddMb > 0)
         return std::min(p.diskMb, os->maxHddMb);
     return p.diskMb;
@@ -288,7 +302,7 @@ PresetCatalog::diskMbFor(const Preset &p, const PresetOs *os)
 QString
 PresetCatalog::configText(const Preset &p, const QString &diskFile, const Media &media, int diskMb)
 {
-    const auto geometry = geometryFor(diskMb > 0 ? diskMb : p.diskMb);
+    const auto geometry = geometryFor(p, diskMb > 0 ? diskMb : p.diskMb);
     QString    out;
     for (const auto &section : p.config) {
         out += QStringLiteral("[%1]\n").arg(section.first);

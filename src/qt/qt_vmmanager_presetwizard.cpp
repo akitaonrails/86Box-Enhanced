@@ -791,7 +791,7 @@ VMManagerPresetWizard::create()
                 media.cdrom = found.cds.first();
         }
         const int  mb   = PresetCatalog::diskMbFor(*p, os);
-        const auto geo  = PresetCatalog::geometryFor(mb);
+        const auto geo  = PresetCatalog::geometryFor(*p, mb);
         QFile      disk(dir.filePath(QStringLiteral("disk.img")));
         // A sparse raw image of exactly cylinders x heads x sectors.
         ok = disk.open(QIODevice::WriteOnly) && disk.resize(static_cast<qint64>(geo.cylinders) * geo.heads * geo.sectors * 512);

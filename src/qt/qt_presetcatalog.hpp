@@ -58,6 +58,12 @@ struct PresetOs {
     QStringList         videoOnly;  // video cards it supports, if limited
 };
 
+struct PresetGeometry {
+    int cylinders = 0;
+    int heads     = 16;
+    int sectors   = 63;
+};
+
 using PresetConfigSection = QPair<QString, QList<QPair<QString, QString>>>;
 
 struct Preset {
@@ -80,6 +86,9 @@ struct Preset {
     int         isamemKb = 0;
     int         cpuTier  = 0;
     int         diskMb   = 0;
+    // The one geometry its disk controller or BIOS takes (an IBM XTA interface, the Toshiba
+    // T3100e's drive table), whatever the size; cylinders 0 when any will do.
+    PresetGeometry fixedGeometry;
     bool        cdrom    = false;
     QStringList fdd; // drive types for A: and B:, "" for none
     QStringList os;  // operating systems offered, best first
@@ -95,12 +104,6 @@ struct PresetRoms {
     QString url;
     QString sha256;
     QString version;
-};
-
-struct PresetGeometry {
-    int cylinders = 0;
-    int heads     = 16;
-    int sectors   = 63;
 };
 
 class PresetCatalog {
@@ -128,6 +131,8 @@ public:
     static bool    driveReads(const QString &drive, const QString &media);
 
     static PresetGeometry geometryFor(int sizeMb);
+    // The preset's fixed geometry if it has one, else geometryFor(sizeMb).
+    static PresetGeometry geometryFor(const Preset &preset, int sizeMb);
 
     struct Media {
         QString floppy; // image or .m3u playlist for A:

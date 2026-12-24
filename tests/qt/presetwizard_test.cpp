@@ -191,6 +191,16 @@ TEST(PresetCatalog, ConfigText)
     big.diskMb   = 2000;
     EXPECT_EQ(PresetCatalog::diskMbFor(big, &os2), 504);
     EXPECT_EQ(PresetCatalog::diskMbFor(big, nullptr), 2000);
+
+    // An XTA disk keeps its drive type's geometry (the catalog's disk_chs) at any size.
+    auto xta                    = p;
+    xta.diskMb                  = 20;
+    xta.fixedGeometry.cylinders = 615;
+    xta.fixedGeometry.heads     = 4;
+    xta.fixedGeometry.sectors   = 17;
+    EXPECT_EQ(PresetCatalog::diskMbFor(xta, &os2), 20);
+    EXPECT_TRUE(PresetCatalog::configText(xta, QStringLiteral("disk.img"), m, 100)
+                    .contains(QLatin1String("hdd_01_parameters = 17, 4, 615, 0, ide\n")));
 }
 
 TEST(PresetLibrary, SparseCopyKeepsTheData)
@@ -333,9 +343,11 @@ TEST(PresetCatalog, ShippedCmosMatchesTheDiskSizes)
                     // which fills the rest of a 128 KB to 2 MB chip.
                     EXPECT_TRUE(f.size() == 8192 || f.size() == 16384 || (f.size() % 65536 == 0 && f.size() <= 131072)) << name;
                 } else {
-                    // CMOS, extended NVRAM and EEPROMs: at most a few hundred bytes.
+                    // CMOS, extended NVRAM and EEPROMs: at most a few hundred bytes, but the
+                    // PS/2 Models 70 and 80 keep their setup in an 8 KB secondary NVRAM
+                    // (src/nvr_ps2.c, <machine>_sec.nvr).
                     EXPECT_TRUE(f.fileName().endsWith(QLatin1String(".nvr"))) << name;
-                    EXPECT_LE(f.size(), 4096) << name;
+                    EXPECT_LE(f.size(), 8192) << name;
                 }
             }
             ++checked;
