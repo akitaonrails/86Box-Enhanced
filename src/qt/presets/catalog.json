@@ -8128,10 +8128,10 @@
     350000000
    ],
    "ram_kb": 65536,
-   "video": "voodoo_banshee_agp",
+   "video": "voodoo3_2k_agp",
    "sound": "sbawe64_gold",
    "storage": "10 GB UDMA hard disk, 32× CD-ROM, 1.44 MB floppy",
-   "blurb": "AMD's 3DNow! comeback and the do-it-yourself favourite, paired with a Voodoo Banshee.",
+   "blurb": "AMD's 3DNow! comeback and the do-it-yourself favourite, with 3dfx's Voodoo3 2000.",
    "os": [
     "win98se",
     "winme",
@@ -8193,7 +8193,7 @@
      [
       [
        "gfxcard",
-       "voodoo_banshee_agp"
+       "voodoo3_2k_agp"
       ]
      ]
     ],
