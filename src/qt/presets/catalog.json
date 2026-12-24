@@ -4059,6 +4059,10 @@
   },
   {
    "id": "amstrad-megapc",
+   "fdd": [
+    "35_2hd",
+    "none"
+   ],
    "era": "1989",
    "tier": 5,
    "pop": 5,
@@ -4080,10 +4084,6 @@
    ],
    "cpu_tier": 2,
    "disk_mb": 500,
-   "fdd": [
-    "35_2hd",
-    "525_2hd"
-   ],
    "cdrom": true,
    "art": "art/amstrad-megapc.jpg",
    "config": [
@@ -4194,7 +4194,7 @@
       ],
       [
        "fdd_02_type",
-       "525_2hd"
+       "none"
       ],
       [
        "fdd_02_turbo",
