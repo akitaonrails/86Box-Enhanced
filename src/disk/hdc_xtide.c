@@ -251,6 +251,29 @@ xtide_init(const device_t *info)
     return xtide;
 }
 
+/* Point an XUB 2.x ROM's RAMVARS at a fixed segment (ROMVARS.wRamVars, word 42h) instead
+   of the 1 KB it otherwise takes from the top of conventional memory, as XTIDECFG would.
+   Windows/386 2.x runs its VM with 0:413h cut to 256 KB and a blank page at the top of
+   640 KB, so the stock ROM loops forever looking for its variables on the first INT 13h
+   reflected into it; 0030h (the lite-mode spot) stays visible there. The 8 KB image's
+   checksum is fixed so the option ROM scan still accepts it. Images without the XUB 2.x
+   signature (a different ROMVARS layout) are left alone. */
+static void
+xtide_set_ramvars_segment(xtide_t *xtide, uint16_t seg)
+{
+    uint8_t *rom = xtide->bios_rom.rom;
+    uint8_t  sum = 0;
+
+    if ((rom == NULL) || (rom[0] != 0x55) || (rom[1] != 0xaa) || memcmp(&rom[6], "XUB2", 4))
+        return;
+
+    rom[0x42] = seg & 0xff;
+    rom[0x43] = seg >> 8;
+    for (int i = 0; i < 0x1fff; i++)
+        sum += rom[i];
+    rom[0x1fff] = -sum;
+}
+
 static void *
 xtide_at_init(const device_t *info)
 {
@@ -259,6 +282,9 @@ xtide_at_init(const device_t *info)
     rom_init(&xtide->bios_rom,
              device_get_bios_file(info, device_get_config_bios("bios"), 0),
              0xc8000, 0x2000, 0x1fff, 0, MEM_MAPPING_EXTERNAL);
+
+    if (device_get_config_int("ramvars"))
+        xtide_set_ramvars_segment(xtide, 0x0030);
 
     if (info->local == 1)
         device_add(&ide_isa_2ch_device);
@@ -704,6 +730,17 @@ static const device_config_t xtide_at_config[] = {
             },
             { .files_no = 0 }
         },
+    },
+    {
+        .name           = "ramvars",
+        .description    = "Variables in low memory (0030h)",
+        .type           = CONFIG_BINARY,
+        .default_string = NULL,
+        .default_int    = 0,
+        .file_filter    = NULL,
+        .spinner        = { 0 },
+        .selection      = { { 0 } },
+        .bios           = { { 0 } }
     },
     { .name = "", .description = "", .type = CONFIG_END }
 };
