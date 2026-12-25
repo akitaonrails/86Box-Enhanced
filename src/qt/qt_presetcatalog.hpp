@@ -129,6 +129,9 @@ public:
     // still be used.
     static QString mediaReason(const Preset &preset, const PresetOs &os);
     static bool    driveReads(const QString &drive, const QString &media);
+    static QString floppyName(const QString &type); // "35_2hd" -> 3.5" 1.44 MB
+    // The new machine's drives, from its configuration ("4 GB IDE hard disk, CD-ROM, ...").
+    static QString storageText(const Preset &preset);
 
     static PresetGeometry geometryFor(int sizeMb);
     // The preset's fixed geometry if it has one, else geometryFor(sizeMb).

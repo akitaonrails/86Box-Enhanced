@@ -41,7 +41,7 @@
   "url": "https://github.com/86Box/roms/archive/cf24343a01526ca08f499fba351380bfa48e1bb2.tar.gz",
   "sha256": "2a06ab387b4afa4cc07a8373d5f337b4101eda18fde91fea4a8d9bca1150cfea",
   "version": "master cf24343a01526ca08f499fba351380bfa48e1bb2 (2026-12-22)",
-  "note": "The v6.0 release lacks ROMs this 86Box needs (e.g. bp6, fic4386vcv, Voodoo AGP), so a master commit is pinned."
+  "note": "The v6.0 release lacks ROMs this 86Box needs (e.g. bp6, fic4386vcv, Voodoo AGP), so a master commit is pinned. Files in roms-extra/ (ROMs no public set carries, e.g. the Roland MT-32's, added by hand) are copied in after every unpack."
  },
  "presets": [
   {
@@ -11653,7 +11653,7 @@
   },
   {
    "id": "winxp",
-   "name": "Windows XP Professional SP3",
+   "name": "Windows XP Professional",
    "year": 2001,
    "family": "Windows NT",
    "cpu": 5,

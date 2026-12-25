@@ -171,6 +171,21 @@ TEST(PresetCatalog, GeometryMatchesTheBuilder)
     EXPECT_EQ(PresetCatalog::geometryFor(100000).cylinders, 16383);
 }
 
+TEST(PresetCatalog, StorageTextDescribesTheNewMachine)
+{
+    PresetCatalog catalog;
+    QFile         f(QStringLiteral(":/presets/catalog.json"));
+    ASSERT_TRUE(f.open(QIODevice::ReadOnly));
+    ASSERT_TRUE(catalog.load(f.readAll()));
+    // The drives the Wizard writes, not the original PC's (an XT's 20 MB, a P2B-LS's 17 GB).
+    EXPECT_EQ(PresetCatalog::storageText(*catalog.preset(QStringLiteral("ibm-pc-xt"))),
+              QStringLiteral("40 MB IDE hard disk, 5.25\" 360 KB + 3.5\" 720 KB floppies"));
+    EXPECT_EQ(PresetCatalog::storageText(*catalog.preset(QStringLiteral("pii-450-voodoo2-sli"))),
+              QStringLiteral("4 GB IDE hard disk, CD-ROM, 3.5\" 1.44 MB + 5.25\" 1.2 MB floppies"));
+    EXPECT_EQ(PresetCatalog::storageText(*catalog.preset(QStringLiteral("ibm-ps2-model-50"))),
+              QStringLiteral("100 MB ESDI hard disk, CD-ROM, 3.5\" 1.44 MB + 3.5\" 1.44 MB floppies"));
+}
+
 TEST(PresetCatalog, ConfigText)
 {
     const auto           p = xt();

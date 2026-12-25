@@ -261,16 +261,54 @@ PresetCatalog::mediaReason(const Preset &p, const PresetOs &os)
         if (!d.isEmpty() && driveReads(d, floppy))
             return {};
     }
+    return tr("Its install disks are %1, which this machine's drives can't read.").arg(floppyName(floppy));
+}
+
+QString
+PresetCatalog::floppyName(const QString &type)
+{
     static const QPair<const char *, const char *> names[] = {
         { "525_1dd", "5.25\" 160/180 KB" }, { "525_2dd", "5.25\" 360 KB" }, { "525_2hd", "5.25\" 1.2 MB" },
-        { "35_2dd", "3.5\" 720 KB" },       { "35_2hd", "3.5\" 1.44 MB" },
+        { "525_qd", "5.25\" 720 KB" },      { "35_1dd", "3.5\" 360 KB" },   { "35_2dd", "3.5\" 720 KB" },
+        { "35_2hd", "3.5\" 1.44 MB" },      { "35_2ed", "3.5\" 2.88 MB" },
     };
-    QString name = floppy;
     for (const auto &n : names) {
-        if (floppy == QLatin1String(n.first))
-            name = QString::fromLatin1(n.second);
+        if (type == QLatin1String(n.first))
+            return QString::fromLatin1(n.second);
     }
-    return tr("Its install disks are %1, which this machine's drives can't read.").arg(name);
+    return type;
+}
+
+QString
+PresetCatalog::storageText(const Preset &p)
+{
+    // What the new machine gets, from its configuration: the Wizard's disk size and the
+    // drives it writes, which can differ from the original PC's (the preset's "storage").
+    QString bus;
+    for (const auto &section : p.config) {
+        for (const auto &kv : section.second) {
+            if (kv.first == QLatin1String("hdd_01_parameters"))
+                bus = kv.second.section(QStringLiteral(", "), 4, 4).toUpper();
+        }
+    }
+    QStringList parts;
+    if (const int mb = p.diskMb; mb > 0) {
+        const auto size = mb >= 1000 ? QStringLiteral("%1 GB").arg(QString::number(mb / 1000.0, 'g', 3))
+                                     : QStringLiteral("%1 MB").arg(mb);
+        parts << (bus.isEmpty() ? tr("%1 hard disk").arg(size) : tr("%1 %2 hard disk").arg(size, bus));
+    }
+    if (p.cdrom)
+        parts << tr("CD-ROM");
+    QStringList floppies;
+    for (const auto &d : p.fdd) {
+        if (!d.isEmpty())
+            floppies << floppyName(d);
+    }
+    if (floppies.size() == 1)
+        parts << tr("%1 floppy").arg(floppies.first());
+    else if (!floppies.isEmpty())
+        parts << tr("%1 floppies").arg(floppies.join(QStringLiteral(" + ")));
+    return parts.join(QStringLiteral(", "));
 }
 
 PresetGeometry

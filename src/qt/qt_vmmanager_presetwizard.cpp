@@ -72,7 +72,7 @@ VMManagerPresetWizard::loadCatalog(PresetCatalog &catalog, QString *error)
 
 // Where a user reads how to set the library and ROMs up (the "Keeping the library on another disk
 // or a NAS" section and the ones around it).
-static const char *SETUP_GUIDE_URL = "https://github.com/akitaonrails/86Box-Enhanced/blob/master/src/qt/presets/README.md#the-library";
+static const char *SETUP_GUIDE_URL = "https://github.com/akitaonrails/86Box-Enhanced/blob/master/docs/preset-library.md#1-where-86box-keeps-things";
 
 static QString
 configuredLibrary()
@@ -357,7 +357,7 @@ VMManagerPresetWizard::presetChanged()
     row(tr("Memory"), memText(p->totalRamKb()));
     row(tr("Video"), cardName(p->video, true));
     row(tr("Sound"), cardName(p->sound, false));
-    row(tr("Storage"), p->storage);
+    row(tr("Storage"), PresetCatalog::storageText(*p));
     specs += QStringLiteral("</table>");
     presetText_->setText(QStringLiteral("<h2>%1 <small>(%2)</small></h2><p>%3</p>%4")
                              .arg(p->name.toHtmlEscaped())
@@ -651,7 +651,7 @@ VMManagerPresetWizard::osChanged()
                                "yourself, install DOS on the machine first.</p>")
                           : tr("<p>Runs on top of DOS: install DOS on the machine first.</p>");
     if (os->serial)
-        html += tr("<p>The installer asks for a product key.</p>");
+        html += tr("<p>Installing it from its disks asks for a product key.</p>");
     osText_->setText(html);
 
     const auto mediaReason = PresetCatalog::mediaReason(*p, *os);
