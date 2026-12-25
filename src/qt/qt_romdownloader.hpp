@@ -33,8 +33,10 @@ public:
     RomDownloader(const QUrl &url, const QString &sha256, const QString &version, QObject *parent = nullptr);
     ~RomDownloader() override;
 
-    // <data dir>/86Box/roms: one of the folders 86Box searches (plat_init_rom_paths()).
+    // <data dir>/86Box/roms: one of the folders 86Box searches (plat_init_rom_paths()). In
+    // portable mode, <portable dir>/roms, which 86Box searches as the executable's roms folder.
     static QString userRomDir();
+    static void    setPortableDir(const QString &dir);
     // The version recorded by the last download into dir, or "".
     static QString installedVersion(const QString &dir);
 

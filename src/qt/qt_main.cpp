@@ -98,6 +98,8 @@ extern "C" {
 #include "qt_vmmanager_config.hpp"
 #include "qt_vmmanager_mainwindow.hpp"
 #include "qt_vmmanager_presetwizard.hpp"
+#include "qt_presetlibrary.hpp"
+#include "qt_romdownloader.hpp"
 
 #include "qt_osd.hpp"
 
@@ -549,6 +551,13 @@ main(int argc, char *argv[])
 
     if (!pc_init(argc, argv)) {
         return 0;
+    }
+
+    // Portable mode keeps everything next to the executable: the preset library and the ROMs
+    // the Wizard downloads go there too.
+    if (portable_mode) {
+        PresetLibrary::setPortableDir(QString::fromUtf8(exe_path));
+        RomDownloader::setPortableDir(QString::fromUtf8(exe_path));
     }
 
     qt_video_input_init();

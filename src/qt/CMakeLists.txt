@@ -494,6 +494,10 @@ if(LibArchive_ROOT)
 endif()
 pkg_check_modules(LIBARCHIVE REQUIRED IMPORTED_TARGET libarchive)
 target_link_libraries(ui PRIVATE PkgConfig::LIBARCHIVE)
+if(WIN32 AND STATIC_BUILD)
+    # MSYS2's static libarchive, as src/utils links it: without this its headers declare dllimports.
+    target_compile_definitions(ui PRIVATE LIBARCHIVE_STATIC)
+endif()
 
 target_link_libraries(ui PRIVATE
     Qt${QT_MAJOR}::Widgets

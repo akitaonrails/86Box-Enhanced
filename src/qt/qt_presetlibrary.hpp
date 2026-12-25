@@ -29,8 +29,11 @@ class PresetLibrary {
 public:
     explicit PresetLibrary(const QString &root = QString());
 
-    // $INFINITEPC_ROOT if set, else <data dir>/86Box/library.
+    // $INFINITEPC_ROOT if set, else <portable dir>/library in portable mode, else
+    // <data dir>/86Box/library (~/.local/share on Linux, %LOCALAPPDATA% on Windows).
     static QString defaultRoot();
+    // Portable mode (86box_global.cfg next to the executable) keeps the library there too.
+    static void setPortableDir(const QString &dir);
     const QString &root() const { return root_; }
 
     // The master for a preset and OS, or "" if there is none (86box.cfg and disk.img present).

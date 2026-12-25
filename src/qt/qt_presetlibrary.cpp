@@ -42,12 +42,27 @@ PresetLibrary::PresetLibrary(const QString &root)
 {
 }
 
+static QString &
+portableDir()
+{
+    static QString dir;
+    return dir;
+}
+
+void
+PresetLibrary::setPortableDir(const QString &dir)
+{
+    portableDir() = dir;
+}
+
 QString
 PresetLibrary::defaultRoot()
 {
     const auto env = qEnvironmentVariable("INFINITEPC_ROOT");
     if (!env.isEmpty())
         return QDir::cleanPath(env);
+    if (!portableDir().isEmpty())
+        return QDir(portableDir()).filePath(QStringLiteral("library"));
     return QDir(QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation)).filePath(QStringLiteral("86Box/library"));
 }
 

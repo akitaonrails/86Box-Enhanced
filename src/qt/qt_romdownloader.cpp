@@ -40,9 +40,24 @@ RomDownloader::~RomDownloader()
     cancel();
 }
 
+static QString &
+portableDir()
+{
+    static QString dir;
+    return dir;
+}
+
+void
+RomDownloader::setPortableDir(const QString &dir)
+{
+    portableDir() = dir;
+}
+
 QString
 RomDownloader::userRomDir()
 {
+    if (!portableDir().isEmpty())
+        return QDir(portableDir()).filePath(QStringLiteral("roms"));
     return QDir(QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation)).filePath(QStringLiteral("86Box/roms"));
 }
 
