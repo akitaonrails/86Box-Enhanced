@@ -6189,7 +6189,6 @@
     "win95",
     "win98se",
     "winnt-40",
-    "beos",
     "linux-90s"
    ],
    "cpu_tier": 5,
@@ -11861,7 +11860,10 @@
      "https://winworldpc.com/product/beos"
     ]
    ],
-   "note": "Avoid Matrox video. Personal Edition was free."
+   "avoid_video": [
+    "millennium"
+   ],
+   "note": "No Matrox video: on 86Box's Millennium BeOS shows only greys, from the installer on. Personal Edition was free."
   },
   {
    "id": "linux-90s",
