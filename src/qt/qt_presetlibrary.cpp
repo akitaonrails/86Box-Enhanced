@@ -14,7 +14,6 @@
  */
 #include "qt_presetlibrary.hpp"
 
-#include <QCollator>
 #include <QCoreApplication>
 #include <QDir>
 #include <QDirIterator>
@@ -237,6 +236,46 @@ PresetLibrary::isArchive(const QString &path)
     return ext.contains(QFileInfo(path).suffix().toLower());
 }
 
+// Natural order, so "Disk 2" comes before "Disk 10". QCollator's numeric mode isn't used: it
+// depends on the platform and the locale (ignored under C.UTF-8 on Linux).
+static bool
+naturalLess(const QString &a, const QString &b)
+{
+    qsizetype i = 0;
+    qsizetype j = 0;
+    while (i < a.size() && j < b.size()) {
+        if (a[i].isDigit() && b[j].isDigit()) {
+            const auto ni = i;
+            const auto nj = j;
+            while (i < a.size() && a[i].isDigit())
+                i++;
+            while (j < b.size() && b[j].isDigit())
+                j++;
+            // Compare the numbers by value: without leading zeros, longer is larger.
+            auto x = QStringView(a).mid(ni, i - ni);
+            auto y = QStringView(b).mid(nj, j - nj);
+            while (x.size() > 1 && x.front() == u'0')
+                x = x.mid(1);
+            while (y.size() > 1 && y.front() == u'0')
+                y = y.mid(1);
+            if (x.size() != y.size())
+                return x.size() < y.size();
+            if (const int c = x.compare(y); c != 0)
+                return c < 0;
+            continue;
+        }
+        const auto ca = a[i].toCaseFolded();
+        const auto cb = b[j].toCaseFolded();
+        if (ca != cb)
+            return ca < cb;
+        i++;
+        j++;
+    }
+    if ((a.size() - i) != (b.size() - j))
+        return (a.size() - i) < (b.size() - j);
+    return a < b;
+}
+
 PresetLibrary::Found
 PresetLibrary::findMediaIn(const QString &dir)
 {
@@ -249,13 +288,8 @@ PresetLibrary::findMediaIn(const QString &dir)
         else if (isCdImage(path))
             found.cds << path;
     }
-    // Natural order, so "Disk 2" comes before "Disk 10".
-    QCollator collator;
-    collator.setNumericMode(true);
-    collator.setCaseSensitivity(Qt::CaseInsensitive);
-    const auto cmp = [&collator](const QString &a, const QString &b) { return collator.compare(a, b) < 0; };
-    std::sort(found.floppies.begin(), found.floppies.end(), cmp);
-    std::sort(found.cds.begin(), found.cds.end(), cmp);
+    std::sort(found.floppies.begin(), found.floppies.end(), naturalLess);
+    std::sort(found.cds.begin(), found.cds.end(), naturalLess);
     return found;
 }
 
