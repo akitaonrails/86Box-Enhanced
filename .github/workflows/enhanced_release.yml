@@ -216,7 +216,8 @@ jobs:
           install -d -m 700 ~/.ssh
           printf '%s\n' "$AUR_KEY" > ~/.ssh/aur && chmod 600 ~/.ssh/aur
           ssh-keyscan -t ed25519 aur.archlinux.org >> ~/.ssh/known_hosts
-          export GIT_SSH_COMMAND="ssh -i ~/.ssh/aur"
+          # The container's $HOME isn't root's home in /etc/passwd, where ssh looks by default.
+          export GIT_SSH_COMMAND="ssh -i $HOME/.ssh/aur -o IdentitiesOnly=yes -o UserKnownHostsFile=$HOME/.ssh/known_hosts"
           git config --global user.name "86Box-Enhanced release"
           git config --global user.email "noreply@github.com"
           for name in 86box-enhanced 86box-enhanced-git; do
