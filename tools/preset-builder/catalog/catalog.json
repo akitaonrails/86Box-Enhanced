@@ -1,0 +1,2393 @@
+{
+ "version": 1,
+ "eras": [
+  {
+   "id": "1981",
+   "range": "1981–1984",
+   "title": "The original PC"
+  },
+  {
+   "id": "1984",
+   "range": "1984–1988",
+   "title": "The AT, the 286 and the first 386"
+  },
+  {
+   "id": "1989",
+   "range": "1989–1992",
+   "title": "386, 486 and Windows 3"
+  },
+  {
+   "id": "1993",
+   "range": "1993–1995",
+   "title": "Doom, VESA Local Bus and Windows 95"
+  },
+  {
+   "id": "1996",
+   "range": "1996–1997",
+   "title": "Pentium MMX and the first 3D cards"
+  },
+  {
+   "id": "1998",
+   "range": "1998–1999",
+   "title": "Pentium II, Voodoo2 and Windows 98"
+  },
+  {
+   "id": "2000",
+   "range": "2000–2001",
+   "title": "Windows 2000, ME and XP"
+  }
+ ],
+ "presets": [
+  {
+   "id": "ibm-pc-xt",
+   "era": "1981",
+   "tier": 1,
+   "pop": 2,
+   "year": 1983,
+   "name": "IBM Personal Computer XT",
+   "machine": "ibmxt86",
+   "cpu": [
+    "8088",
+    4772728
+   ],
+   "ram_kb": 640,
+   "video": "cga",
+   "sound": null,
+   "storage": "XT-IDE 20 MB hard disk, 5.25\" 360 KB + 3.5\" 720 KB floppies",
+   "hdc": "xtide_rev2",
+   "blurb": "The PC grows up: eight slots and IBM's first hard disk made it the business standard of the 1980s.",
+   "os": [
+    "pcdos-200",
+    "pcdos-330",
+    "msdos-330",
+    "msdos-500",
+    "win-101",
+    "freedos"
+   ]
+  },
+  {
+   "id": "olivetti-m24",
+   "era": "1981",
+   "tier": 1,
+   "pop": 3,
+   "year": 1984,
+   "name": "Olivetti M24 / AT&T 6300",
+   "machine": "m24",
+   "cpu": [
+    "8086",
+    8000000
+   ],
+   "ram_kb": 640,
+   "video": "internal",
+   "sound": null,
+   "storage": "5.25\" 360 KB floppies, 20 MB hard disk",
+   "hdc": "xtide_rev2",
+   "blurb": "A faster 8086 with crisp 640×400 graphics; Europe's favourite business PC, sold in the US by AT&T.",
+   "os": [
+    "msdos-330",
+    "win-101",
+    "freedos"
+   ]
+  },
+  {
+   "id": "compaq-portable",
+   "era": "1981",
+   "tier": 2,
+   "pop": 2,
+   "year": 1983,
+   "name": "Compaq Portable",
+   "machine": "portable",
+   "cpu": [
+    "8088",
+    4772728
+   ],
+   "ram_kb": 640,
+   "video": "compaq_cga",
+   "sound": null,
+   "hdc": "xtide_rev2",
+   "storage": "XT-IDE hard disk; Two 5.25\" 360 KB floppies",
+   "blurb": "The first truly 100% IBM-compatible clone, in a 28-pound suitcase. It founded Compaq and the clone industry.",
+   "os": [
+    "pcdos-200",
+    "msdos-330",
+    "freedos"
+   ]
+  },
+  {
+   "id": "ibm-pc-5150",
+   "era": "1981",
+   "tier": 3,
+   "pop": 1,
+   "year": 1981,
+   "name": "IBM Personal Computer 5150",
+   "machine": "ibmpc82",
+   "cpu": [
+    "8088",
+    4772728
+   ],
+   "ram_kb": 256,
+   "video": "cga",
+   "sound": null,
+   "storage": "Two 5.25\" 360 KB floppies; XT-IDE 20 MB hard disk added",
+   "hdc": "xtide_rev2",
+   "isamem": "genericxt",
+   "isamem_kb": 384,
+   "blurb": "The machine that started it all. Every PC since descends from this beige box and its open design.",
+   "os": [
+    "pcdos-100",
+    "pcdos-110",
+    "pcdos-200",
+    "msdos-330",
+    "freedos"
+   ]
+  },
+  {
+   "id": "tandy-1000",
+   "era": "1981",
+   "tier": 3,
+   "pop": 2,
+   "year": 1985,
+   "name": "Tandy 1000 SX",
+   "machine": "tandy1000sx",
+   "cpu": [
+    "8088",
+    7159092
+   ],
+   "ram_kb": 640,
+   "video": "internal",
+   "sound": "internal",
+   "hdc": "xtide_rev2",
+   "storage": "XT-IDE hard disk; Two 5.25\" 360 KB floppies",
+   "blurb": "America's best-selling home PC. Its 16-colour graphics and 3-voice sound made Sierra adventures shine.",
+   "os": [
+    "msdos-330",
+    "freedos"
+   ]
+  },
+  {
+   "id": "turbo-xt",
+   "era": "1981",
+   "tier": 4,
+   "pop": 3,
+   "year": 1986,
+   "name": "Turbo XT clone",
+   "machine": "amixt",
+   "cpu": [
+    "necv20",
+    9545456
+   ],
+   "ram_kb": 640,
+   "video": "hercules",
+   "sound": null,
+   "storage": "XT-IDE 20 MB hard disk, 5.25\" 360 KB floppy",
+   "hdc": "xtide_rev2",
+   "blurb": "What most people really bought: a no-name XT with a 10 MHz NEC V20, a turbo button and amber Hercules graphics.",
+   "os": [
+    "msdos-330",
+    "msdos-500",
+    "freedos"
+   ]
+  },
+  {
+   "id": "ibm-pcjr",
+   "fdd": [
+    "525_2dd",
+    ""
+   ],
+   "era": "1981",
+   "tier": 5,
+   "pop": 4,
+   "year": 1984,
+   "name": "IBM PCjr",
+   "machine": "ibmpcjr",
+   "cpu": [
+    "8088",
+    4772728
+   ],
+   "ram_kb": 128,
+   "video": "internal",
+   "sound": "internal",
+   "storage": "5.25\" 360 KB floppy, cartridge slots",
+   "blurb": "IBM's famous home-computer flop, yet its 16-colour, 3-voice design became the standard Tandy cloned.",
+   "os": [
+    "pcdos-200"
+   ]
+  },
+  {
+   "id": "mindset",
+   "era": "1981",
+   "tier": 5,
+   "pop": 5,
+   "year": 1984,
+   "name": "Mindset Personal Computer",
+   "machine": "mindset",
+   "cpu": [
+    "80186",
+    6000000
+   ],
+   "ram_kb": 256,
+   "video": "internal",
+   "sound": "internal",
+   "storage": "5.25\" 360 KB floppies",
+   "blurb": "An obscure 80186 graphics workstation from ex-Atari engineers, with custom video years ahead of its time.",
+   "os": [
+    "msdos-330"
+   ]
+  },
+  {
+   "id": "compaq-deskpro-386",
+   "era": "1984",
+   "tier": 1,
+   "pop": 2,
+   "year": 1986,
+   "name": "Compaq Deskpro 386",
+   "machine": "deskpro386",
+   "cpu": [
+    "i386dx_deskpro386",
+    16000000
+   ],
+   "ram_kb": 4096,
+   "video": "vga",
+   "sound": "adlib",
+   "storage": "40 MB hard disk (XT-IDE AT), 5.25\" 1.2 MB + 3.5\" 1.44 MB floppies",
+   "hdc": "xtide_at",
+   "blurb": "The first 386 PC, beating IBM to it. Compaq took over leadership of the PC platform overnight.",
+   "os": [
+    "msdos-330",
+    "msdos-500",
+    "win-386",
+    "win-30",
+    "freedos"
+   ]
+  },
+  {
+   "id": "ibm-ps2-model-80",
+   "fdd": [
+    "35_2hd",
+    "35_2hd"
+   ],
+   "era": "1984",
+   "tier": 1,
+   "pop": 3,
+   "year": 1987,
+   "name": "IBM PS/2 Model 80",
+   "machine": "ibmps2_m80_type3",
+   "cpu": [
+    "i386dx",
+    33333333
+   ],
+   "ram_kb": 4096,
+   "video": "internal",
+   "sound": null,
+   "storage": "Micro Channel ESDI hard disk, two 3.5\" 1.44 MB floppies",
+   "hdc": "esdi_mca",
+   "blurb": "IBM's Micro Channel flagship and the reference machine for OS/2 1.x.",
+   "os": [
+    "os2-13",
+    "pcdos-330",
+    "msdos-500",
+    "win-30"
+   ],
+   "tuned": [
+    "os2-13"
+   ]
+  },
+  {
+   "id": "ibm-pc-at",
+   "era": "1984",
+   "tier": 2,
+   "pop": 1,
+   "year": 1984,
+   "name": "IBM Personal Computer AT",
+   "machine": "ibmat",
+   "cpu": [
+    "286",
+    8000000
+   ],
+   "ram_kb": 512,
+   "video": "ega",
+   "sound": null,
+   "storage": "XT-IDE 30 MB hard disk, 5.25\" 1.2 MB floppy",
+   "hdc": "xtide_at",
+   "isamem": "ibmat",
+   "isamem_kb": 640,
+   "blurb": "The 286 standard. Its 16-bit 'AT bus' became ISA, the slot every PC used for the next 15 years.",
+   "os": [
+    "pcdos-330",
+    "msdos-330",
+    "msdos-500",
+    "win-203",
+    "win-30",
+    "freedos"
+   ]
+  },
+  {
+   "id": "ibm-ps2-model-50",
+   "fdd": [
+    "35_2hd",
+    "35_2hd"
+   ],
+   "era": "1984",
+   "tier": 2,
+   "pop": 3,
+   "year": 1987,
+   "name": "IBM PS/2 Model 50",
+   "machine": "ibmps2_m50",
+   "cpu": [
+    "286",
+    10000000
+   ],
+   "ram_kb": 2048,
+   "video": "internal",
+   "sound": null,
+   "storage": "ESDI hard disk, two 3.5\" 1.44 MB floppies",
+   "blurb": "Debuted VGA and the 1.44 MB floppy, two standards that outlived IBM's own Micro Channel bus.",
+   "os": [
+    "pcdos-330",
+    "msdos-500",
+    "win-30",
+    "os2-13"
+   ]
+  },
+  {
+   "id": "sierra-286",
+   "era": "1984",
+   "tier": 3,
+   "pop": 2,
+   "year": 1988,
+   "name": "286 AT clone with MT-32",
+   "machine": "ami286",
+   "cpu": [
+    "286",
+    16000000
+   ],
+   "ram_kb": 1024,
+   "video": "tvga8900:tvga8900d",
+   "sound": "adlib",
+   "midi": "mt32",
+   "storage": "40 MB IDE hard disk, 5.25\" 1.2 MB + 3.5\" 1.44 MB floppies",
+   "hdc": "ide_isa",
+   "blurb": "The classic Taiwanese 286-16 clone, dressed up like a Sierra fan's rig with AdLib and a Roland MT-32.",
+   "os": [
+    "msdos-330",
+    "msdos-500",
+    "win-203",
+    "win-30",
+    "freedos"
+   ]
+  },
+  {
+   "id": "amstrad-pc1512",
+   "era": "1984",
+   "tier": 4,
+   "pop": 2,
+   "year": 1986,
+   "name": "Amstrad PC1512",
+   "machine": "pc1512",
+   "cpu": [
+    "8086",
+    8000000
+   ],
+   "ram_kb": 640,
+   "video": "internal",
+   "sound": null,
+   "storage": "Two 5.25\" 360 KB floppies; XT-IDE 20 MB hard disk added",
+   "hdc": "xtide_rev2",
+   "blurb": "Europe's home PC, sold for £399 with GEM and a mouse. It put a PC in millions of British homes.",
+   "os": [
+    "msdos-330",
+    "gem",
+    "freedos"
+   ]
+  },
+  {
+   "id": "amstrad-pc1640",
+   "era": "1984",
+   "tier": 4,
+   "pop": 3,
+   "year": 1987,
+   "name": "Amstrad PC1640",
+   "machine": "pc1640",
+   "cpu": [
+    "8086",
+    8000000
+   ],
+   "ram_kb": 640,
+   "video": "internal",
+   "sound": null,
+   "hdc": "xtide_rev2",
+   "storage": "XT-IDE hard disk; 20 MB hard disk, 5.25\" 360 KB floppy",
+   "blurb": "The EGA follow-up to the PC1512 and a UK best seller through the late 1980s.",
+   "os": [
+    "msdos-330",
+    "gem",
+    "win-203",
+    "freedos"
+   ]
+  },
+  {
+   "id": "ibm-ps2-model-30",
+   "era": "1984",
+   "tier": 5,
+   "pop": 3,
+   "year": 1987,
+   "name": "IBM PS/2 Model 30",
+   "machine": "ibmps2_m30",
+   "cpu": [
+    "8086",
+    8000000
+   ],
+   "ram_kb": 640,
+   "video": "internal",
+   "sound": null,
+   "storage": "20 MB hard disk, 3.5\" 720 KB floppy",
+   "blurb": "The budget PS/2, with IBM's MCGA graphics and the new 3.5-inch floppies.",
+   "os": [
+    "pcdos-330",
+    "msdos-330"
+   ]
+  },
+  {
+   "id": "toshiba-t3100e",
+   "fdd": [
+    "35_2hd",
+    ""
+   ],
+   "era": "1984",
+   "tier": 5,
+   "pop": 5,
+   "year": 1987,
+   "name": "Toshiba T3100e",
+   "machine": "t3100e",
+   "cpu": [
+    "286",
+    12000000
+   ],
+   "ram_kb": 1024,
+   "video": "internal",
+   "sound": null,
+   "storage": "20 MB hard disk, 3.5\" 1.44 MB floppy",
+   "blurb": "A 286 laptop with an orange gas-plasma screen, the executive's portable of 1987.",
+   "os": [
+    "msdos-330",
+    "win-203"
+   ]
+  },
+  {
+   "id": "486dx-isa",
+   "era": "1989",
+   "tier": 1,
+   "pop": 3,
+   "year": 1990,
+   "name": "486DX-33 dream machine",
+   "machine": "isa486",
+   "cpu": [
+    "i486dx",
+    33333333
+   ],
+   "ram_kb": 8192,
+   "video": "et4000ax",
+   "sound": "sbprov2",
+   "midi": "mt32",
+   "storage": "240 MB IDE hard disk, 1.44 MB + 1.2 MB floppies",
+   "hdc": "ide_isa",
+   "blurb": "The top of 1990–92: a 486 with a fast Tseng ET4000 card and Sound Blaster Pro, made for Wing Commander II.",
+   "os": [
+    "msdos-500",
+    "msdos-622",
+    "win-30",
+    "win-31",
+    "os2-21",
+    "freedos"
+   ]
+  },
+  {
+   "id": "ibm-ps2-model-70-486",
+   "fdd": [
+    "35_2hd",
+    "35_2hd"
+   ],
+   "era": "1989",
+   "tier": 1,
+   "pop": 4,
+   "year": 1990,
+   "name": "IBM PS/2 Model 70 486",
+   "machine": "ibmps2_m70_type4",
+   "cpu": [
+    "i486dx",
+    25000000
+   ],
+   "ram_kb": 8192,
+   "video": "internal",
+   "sound": null,
+   "storage": "Micro Channel ESDI hard disk, two 3.5\" 1.44 MB floppies",
+   "blurb": "IBM's corporate 486 on Micro Channel, the natural home of OS/2 2.0 and 2.1.",
+   "os": [
+    "os2-21",
+    "msdos-500",
+    "win-30",
+    "win-31"
+   ],
+   "tuned": [
+    "os2-21"
+   ]
+  },
+  {
+   "id": "386dx-40",
+   "era": "1989",
+   "tier": 2,
+   "pop": 2,
+   "year": 1991,
+   "name": "AMD 386DX-40 clone",
+   "machine": "ami495",
+   "cpu": [
+    "am386dx",
+    40000000
+   ],
+   "ram_kb": 4096,
+   "video": "et4000ax",
+   "sound": "sbprov2",
+   "storage": "120 MB IDE hard disk, 1.44 MB + 1.2 MB floppies",
+   "hdc": "ide_isa",
+   "blurb": "The gamer's sweet spot of the early '90s: AMD's 40 MHz 386 ran almost every DOS game at a bargain price.",
+   "os": [
+    "msdos-500",
+    "msdos-622",
+    "win-30",
+    "win-31",
+    "freedos"
+   ]
+  },
+  {
+   "id": "ibm-ps1-2121",
+   "era": "1989",
+   "tier": 3,
+   "pop": 3,
+   "year": 1991,
+   "name": "IBM PS/1 Model 2121",
+   "machine": "ibmps1_2121",
+   "cpu": [
+    "i386sx",
+    20000000
+   ],
+   "ram_kb": 2048,
+   "video": "internal",
+   "sound": null,
+   "storage": "80 MB hard disk, 3.5\" 1.44 MB floppy",
+   "blurb": "IBM's retail home PC, sold in department stores with Prodigy online service and DOS in ROM.",
+   "os": [
+    "msdos-500",
+    "win-30",
+    "win-31"
+   ]
+  },
+  {
+   "id": "packard-bell-pb300",
+   "era": "1989",
+   "tier": 3,
+   "pop": 2,
+   "year": 1991,
+   "name": "Packard Bell PB300",
+   "machine": "pbl300sx",
+   "cpu": [
+    "i386sx",
+    16000000
+   ],
+   "ram_kb": 2048,
+   "video": "internal",
+   "sound": "sb2.0",
+   "storage": "80 MB hard disk, 3.5\" 1.44 MB floppy",
+   "blurb": "The PC from Sears and Walmart. Packard Bell became America's #1 home PC brand selling these.",
+   "os": [
+    "msdos-500",
+    "win-30",
+    "win-31"
+   ]
+  },
+  {
+   "id": "386sx-family",
+   "era": "1989",
+   "tier": 4,
+   "pop": 2,
+   "year": 1990,
+   "name": "386SX-16 family PC",
+   "machine": "dtk386",
+   "cpu": [
+    "i386sx",
+    16000000
+   ],
+   "ram_kb": 2048,
+   "video": "tvga8900:tvga8900d",
+   "sound": "sb2.0",
+   "storage": "40 MB IDE hard disk, 3.5\" 1.44 MB floppy",
+   "hdc": "ide_isa",
+   "blurb": "The mass-market entry ticket to Windows 3.0: a modest 386SX with Trident VGA and a Sound Blaster.",
+   "os": [
+    "msdos-500",
+    "win-30",
+    "win-31",
+    "freedos"
+   ]
+  },
+  {
+   "id": "dell-333sl",
+   "era": "1989",
+   "tier": 4,
+   "pop": 4,
+   "year": 1991,
+   "name": "Dell System 333s/L",
+   "machine": "dells333sl",
+   "cpu": [
+    "i386sx",
+    33333333
+   ],
+   "ram_kb": 4096,
+   "video": "internal",
+   "sound": null,
+   "storage": "120 MB hard disk, 3.5\" 1.44 MB floppy",
+   "blurb": "Dell's direct-sale desktop from the years when mail order was beating retail on price.",
+   "os": [
+    "msdos-500",
+    "win-31"
+   ]
+  },
+  {
+   "id": "tandy-1000-rsx",
+   "era": "1989",
+   "tier": 4,
+   "pop": 4,
+   "year": 1991,
+   "name": "Tandy 1000 RSX",
+   "machine": "tandy1000rsx",
+   "cpu": [
+    "i386sx",
+    25000000
+   ],
+   "ram_kb": 2048,
+   "video": "internal",
+   "sound": "internal",
+   "storage": "3.5\" 1.44 MB floppy, 52 MB hard disk",
+   "blurb": "The last of Tandy's home line: a 386SX with SVGA and Tandy sound, sold at Radio Shack.",
+   "os": [
+    "msdos-500",
+    "win-31"
+   ]
+  },
+  {
+   "id": "amstrad-megapc",
+   "fdd": [
+    "35_2hd",
+    ""
+   ],
+   "era": "1989",
+   "tier": 5,
+   "pop": 5,
+   "year": 1993,
+   "name": "Amstrad MegaPC",
+   "machine": "megapc",
+   "cpu": [
+    "i386sx",
+    25000000
+   ],
+   "ram_kb": 4096,
+   "video": "internal",
+   "sound": null,
+   "storage": "3.5\" 1.44 MB floppy, 80 MB hard disk",
+   "blurb": "A UK oddity: a 386SX PC with a Sega Mega Drive built into the case (the console half isn't emulated).",
+   "os": [
+    "msdos-500",
+    "win-31"
+   ]
+  },
+  {
+   "id": "pentium-133-win95",
+   "era": "1993",
+   "tier": 1,
+   "pop": 2,
+   "year": 1995,
+   "name": "Pentium 133 Windows 95 PC",
+   "machine": "endeavor",
+   "cpu": [
+    "pentium_p54c",
+    133333333
+   ],
+   "ram_kb": 32768,
+   "video": "internal",
+   "sound": "sbawe32",
+   "storage": "1.2 GB IDE hard disk, 4× CD-ROM, 1.44 MB floppy",
+   "blurb": "The machine Windows 95 launched on: Intel's Triton board with onboard S3 Trio64V+, EDO RAM and an AWE32.",
+   "os": [
+    "msdos-622",
+    "win-311",
+    "win95",
+    "winnt-351",
+    "winnt-40",
+    "os2-warp3",
+    "freedos"
+   ]
+  },
+  {
+   "id": "gateway-p5-90",
+   "era": "1993",
+   "tier": 1,
+   "pop": 3,
+   "year": 1994,
+   "name": "Gateway 2000 P5-90",
+   "machine": "plato",
+   "cpu": [
+    "pentium_p54c",
+    90000000
+   ],
+   "ram_kb": 16384,
+   "video": "mach64gx_pci",
+   "sound": "sb16",
+   "storage": "540 MB IDE hard disk, 2× CD-ROM, 1.44 MB floppy",
+   "blurb": "The $3,999 mail-order Pentium in the cow-spotted box, built on Intel's Premiere/PCI II board.",
+   "os": [
+    "msdos-622",
+    "win-311",
+    "win95",
+    "winnt-351",
+    "os2-warp3"
+   ]
+  },
+  {
+   "id": "os2-warp3-workstation",
+   "era": "1993",
+   "tier": 2,
+   "pop": 4,
+   "year": 1994,
+   "name": "OS/2 Warp 3 workstation",
+   "machine": "greenb",
+   "cpu": [
+    "i486dx2",
+    66666666
+   ],
+   "ram_kb": 32768,
+   "video": "s3_vision864_vlb",
+   "sound": "sbawe32",
+   "storage": "Adaptec AHA-1542CF SCSI: 500 MB disk + CD-ROM",
+   "scsi": "aha154xcf",
+   "net": "3c503",
+   "blurb": "A 486DX2-66 VLB build set up the way three separate guides got Warp 3 running.",
+   "os": [
+    "os2-warp3",
+    "msdos-622",
+    "win-311"
+   ],
+   "tuned": [
+    "os2-warp3"
+   ]
+  },
+  {
+   "id": "doom-486dx2-66",
+   "era": "1993",
+   "tier": 2,
+   "pop": 1,
+   "year": 1993,
+   "name": "486DX2-66 VLB Doom machine",
+   "machine": "vli486sv2g",
+   "cpu": [
+    "i486dx2",
+    66666666
+   ],
+   "ram_kb": 16384,
+   "video": "et4000w32p_migrated_vlb:et4000w32p_revc_vlb",
+   "sound": "sb16",
+   "midi": "soundcanvas",
+   "storage": "500 MB IDE hard disk, 2× CD-ROM, 1.44 MB + 1.2 MB floppies",
+   "hdc": "ide_vlb_2ch",
+   "blurb": "THE machine of 1993: a DX2-66 with a VESA Local Bus card, Sound Blaster 16 and a Roland Sound Canvas. Doom at full speed.",
+   "os": [
+    "msdos-622",
+    "win-31",
+    "win-311",
+    "win95",
+    "os2-warp3",
+    "freedos"
+   ]
+  },
+  {
+   "id": "packard-bell-legend",
+   "era": "1993",
+   "tier": 3,
+   "pop": 1,
+   "year": 1995,
+   "name": "Packard Bell Legend",
+   "machine": "pb640",
+   "cpu": [
+    "pentium_p54c",
+    75000000
+   ],
+   "ram_kb": 8192,
+   "video": "internal",
+   "sound": "azt2316a",
+   "storage": "850 MB IDE hard disk, 4× CD-ROM, 1.44 MB floppy",
+   "blurb": "The #1 family PC in America, sold at every electronics store with Navigator and an Aztech sound card.",
+   "os": [
+    "msdos-622",
+    "win-311",
+    "win95"
+   ]
+  },
+  {
+   "id": "compaq-presario-7100",
+   "era": "1993",
+   "tier": 3,
+   "pop": 2,
+   "year": 1994,
+   "name": "Compaq Presario 7100",
+   "machine": "pl4600c",
+   "cpu": [
+    "i486dx2",
+    66666666
+   ],
+   "ram_kb": 8192,
+   "video": "internal",
+   "sound": "sb16",
+   "storage": "420 MB IDE hard disk, 2× CD-ROM, 1.44 MB floppy",
+   "blurb": "Compaq's retail comeback: the all-in-one-looking multimedia 486 for the family room.",
+   "os": [
+    "msdos-622",
+    "win-311",
+    "win95"
+   ]
+  },
+  {
+   "id": "ibm-ps1-2133",
+   "era": "1993",
+   "tier": 4,
+   "pop": 3,
+   "year": 1993,
+   "name": "IBM PS/1 Model 2133",
+   "machine": "ibmps1_2133",
+   "cpu": [
+    "i486sx",
+    25000000
+   ],
+   "ram_kb": 4096,
+   "video": "internal",
+   "sound": null,
+   "storage": "170 MB hard disk, 3.5\" 1.44 MB floppy",
+   "blurb": "IBM's mainstream 486 home PC, the last of the PS/1 line.",
+   "os": [
+    "msdos-622",
+    "win-31"
+   ]
+  },
+  {
+   "id": "budget-dx4-100",
+   "era": "1993",
+   "tier": 4,
+   "pop": 3,
+   "year": 1995,
+   "name": "AMD 486DX4-100 budget PCI box",
+   "machine": "486sp3c",
+   "cpu": [
+    "am486dx4",
+    100000000
+   ],
+   "ram_kb": 8192,
+   "video": "s3_trio64_pci",
+   "sound": "sb16",
+   "storage": "540 MB IDE hard disk, 4× CD-ROM, 1.44 MB floppy",
+   "blurb": "The cheap Doom box of 1995: a fast 486 on a PCI board, for people who couldn't stretch to a Pentium.",
+   "os": [
+    "msdos-622",
+    "win-311",
+    "win95",
+    "os2-warp3",
+    "freedos"
+   ]
+  },
+  {
+   "id": "tandy-sensation-2",
+   "era": "1993",
+   "tier": 5,
+   "pop": 5,
+   "year": 1994,
+   "name": "Tandy Sensation! II",
+   "machine": "sensation2",
+   "cpu": [
+    "i486dx2",
+    66666666
+   ],
+   "ram_kb": 8192,
+   "video": "internal",
+   "sound": "sb16",
+   "storage": "420 MB hard disk, 2× CD-ROM, 1.44 MB floppy",
+   "blurb": "An obscure Radio Shack multimedia PC with built-in voice-mail and fax, from Tandy's final PC years.",
+   "os": [
+    "msdos-622",
+    "win-31"
+   ]
+  },
+  {
+   "id": "pentium-ii-300-voodoo",
+   "era": "1996",
+   "tier": 1,
+   "pop": 3,
+   "year": 1997,
+   "name": "Pentium II 300 + Voodoo dream machine",
+   "machine": "al440lx",
+   "cpu": [
+    "pentium2_klamath",
+    300000000
+   ],
+   "ram_kb": 65536,
+   "video": "millennium_ii",
+   "voodoo": "diamond_monster_3d",
+   "sound": "sbawe64_gold",
+   "storage": "6.4 GB UDMA hard disk, 24× CD-ROM, 1.44 MB floppy",
+   "blurb": "Boot magazine's 1997 dream machine: the new Slot 1 Pentium II with a Matrox Millennium II and a Voodoo for 3D.",
+   "os": [
+    "win95",
+    "win98se",
+    "winnt-40",
+    "win2000",
+    "linux-90s"
+   ]
+  },
+  {
+   "id": "pentium-pro-200",
+   "era": "1996",
+   "tier": 1,
+   "pop": 4,
+   "year": 1996,
+   "name": "Pentium Pro 200 workstation",
+   "machine": "vs440fx",
+   "cpu": [
+    "pentiumpro",
+    200000000
+   ],
+   "ram_kb": 131072,
+   "video": "s3_vision964_pci:stealth64v_pci",
+   "sound": "sb16_pnp",
+   "storage": "2 GB IDE hard disk, 8× CD-ROM, 1.44 MB floppy",
+   "net": "pcnetfast",
+   "blurb": "The fastest 32-bit CPU of 1996 on Intel's VS440FX, and the best-tested home for OS/2 Warp 4, NT 4 and NeXTSTEP.",
+   "os": [
+    "os2-warp4",
+    "winnt-40",
+    "nextstep-33",
+    "win95",
+    "linux-90s"
+   ],
+   "untested": [
+    "openstep-42"
+   ],
+   "tuned": [
+    "os2-warp4",
+    "winnt-40",
+    "nextstep-33"
+   ]
+  },
+  {
+   "id": "glquake-p233",
+   "era": "1996",
+   "tier": 2,
+   "pop": 2,
+   "year": 1997,
+   "name": "Pentium MMX 233 + Voodoo gaming PC",
+   "machine": "p55t2p4",
+   "cpu": [
+    "pentium_p55c",
+    233333333
+   ],
+   "ram_kb": 65536,
+   "video": "millennium",
+   "voodoo": "diamond_monster_3d",
+   "sound": "sbawe64_gold",
+   "storage": "4 GB UDMA hard disk, 24× CD-ROM, 1.44 MB floppy",
+   "blurb": "The GLQuake and Tomb Raider machine: ASUS's legendary P55T2P4, a Matrox Millennium and a Diamond Monster 3D.",
+   "os": [
+    "msdos-622",
+    "win95",
+    "win98se",
+    "winnt-40",
+    "linux-90s"
+   ]
+  },
+  {
+   "id": "gateway-g5",
+   "era": "1996",
+   "tier": 2,
+   "pop": 2,
+   "year": 1996,
+   "name": "Gateway 2000 G5-200",
+   "machine": "gw2kte",
+   "cpu": [
+    "pentium_p55c",
+    200000000
+   ],
+   "ram_kb": 32768,
+   "video": "s3_trio64vplus_pci",
+   "sound": "sb16",
+   "storage": "2.5 GB IDE hard disk, 8× CD-ROM, 1.44 MB floppy",
+   "blurb": "Gateway's best-selling direct-mail family and power PC, shipped in the famous cow-spotted boxes.",
+   "os": [
+    "win95",
+    "win98se",
+    "winnt-40"
+   ]
+  },
+  {
+   "id": "dell-dimension-xps",
+   "era": "1996",
+   "tier": 2,
+   "pop": 3,
+   "year": 1997,
+   "name": "Dell Dimension XPS P200s",
+   "machine": "dellhannibalp",
+   "cpu": [
+    "pentium_p55c",
+    200000000
+   ],
+   "ram_kb": 32768,
+   "video": "s3_trio64vplus_pci",
+   "sound": "sbawe32",
+   "storage": "3 GB IDE hard disk, 8× CD-ROM, 1.44 MB floppy",
+   "blurb": "Dell's enthusiast-grade direct line, the start of the XPS name.",
+   "os": [
+    "win95",
+    "win98se",
+    "winnt-40"
+   ]
+  },
+  {
+   "id": "beos-multimedia",
+   "era": "1996",
+   "tier": 3,
+   "pop": 5,
+   "year": 1998,
+   "name": "BeOS multimedia PC",
+   "machine": "tx97",
+   "cpu": [
+    "pentium_p55c",
+    200000000
+   ],
+   "ram_kb": 65536,
+   "video": "virge_dx_pci",
+   "sound": "sb16_pnp",
+   "storage": "4 GB IDE hard disk, 24× CD-ROM, 1.44 MB floppy",
+   "blurb": "A Pentium MMX tuned for Be's media OS: S3 ViRGE video and a Plug-and-Play Sound Blaster, as BeOS expects.",
+   "os": [
+    "beos",
+    "win95",
+    "win98se",
+    "linux-90s"
+   ],
+   "tuned": [
+    "beos"
+   ]
+  },
+  {
+   "id": "packard-bell-multimedia",
+   "era": "1996",
+   "tier": 3,
+   "pop": 1,
+   "year": 1996,
+   "name": "Packard Bell Multimedia",
+   "machine": "pb680",
+   "cpu": [
+    "pentium_p54c",
+    166666666
+   ],
+   "ram_kb": 16384,
+   "video": "internal",
+   "sound": "azt2316a",
+   "storage": "1.6 GB IDE hard disk, 8× CD-ROM, 1.44 MB floppy",
+   "blurb": "Still America's #1 home PC in 1996, the one in countless living rooms running Windows 95.",
+   "os": [
+    "win95",
+    "win98se"
+   ]
+  },
+  {
+   "id": "compaq-presario-4500",
+   "era": "1996",
+   "tier": 3,
+   "pop": 1,
+   "year": 1997,
+   "name": "Compaq Presario 4500",
+   "machine": "presario4500",
+   "cpu": [
+    "pentium_p55c",
+    200000000
+   ],
+   "ram_kb": 32768,
+   "video": "internal",
+   "sound": "internal",
+   "storage": "2.5 GB IDE hard disk, 16× CD-ROM, 1.44 MB floppy",
+   "blurb": "The family PC that let Compaq overtake Packard Bell as America's top home brand.",
+   "os": [
+    "win95",
+    "win98se"
+   ]
+  },
+  {
+   "id": "sony-vaio-pcv90",
+   "era": "1996",
+   "tier": 3,
+   "pop": 4,
+   "year": 1997,
+   "name": "Sony VAIO PCV-90",
+   "machine": "pcv90",
+   "cpu": [
+    "pentium_p54c",
+    200000000
+   ],
+   "ram_kb": 32768,
+   "video": "internal",
+   "sound": "internal",
+   "storage": "2.5 GB IDE hard disk, 8× CD-ROM, 1.44 MB floppy",
+   "blurb": "Sony's design-led debut in PCs, with an ATI Rage II and audio on the board.",
+   "os": [
+    "win95",
+    "win98se"
+   ]
+  },
+  {
+   "id": "cyrix-6x86-budget",
+   "era": "1996",
+   "tier": 4,
+   "pop": 3,
+   "year": 1996,
+   "name": "Cyrix 6x86 budget PC",
+   "machine": "ficva502",
+   "cpu": [
+    "cx6x86",
+    150000000
+   ],
+   "ram_kb": 16384,
+   "video": "virge_pci",
+   "sound": "sb16",
+   "storage": "1.2 GB IDE hard disk, 8× CD-ROM, 1.44 MB floppy",
+   "blurb": "The cheap 'Pentium-class' PC: a Cyrix P166+ with an S3 ViRGE, the bargain-bin choice of 1996.",
+   "os": [
+    "msdos-622",
+    "win95",
+    "win98se"
+   ],
+   "avoid": [
+    "linux-90s"
+   ]
+  },
+  {
+   "id": "cyrix-mediagx",
+   "era": "1996",
+   "tier": 5,
+   "pop": 4,
+   "year": 1997,
+   "name": "Cyrix MediaGX PC",
+   "machine": "p5gxm",
+   "cpu": [
+    "mediagxm",
+    200000000
+   ],
+   "ram_kb": 32768,
+   "video": "internal",
+   "sound": "internal",
+   "storage": "2 GB IDE hard disk, 16× CD-ROM, 1.44 MB floppy",
+   "blurb": "The first 'PC on a chip', with graphics and sound built into the CPU. It powered the first sub-$1,000 Compaqs.",
+   "os": [
+    "win95",
+    "win98se"
+   ]
+  },
+  {
+   "id": "pii-450-voodoo2-sli",
+   "era": "1998",
+   "tier": 1,
+   "pop": 2,
+   "year": 1999,
+   "name": "Pentium II 450 + Voodoo2 SLI",
+   "machine": "p2bls",
+   "cpu": [
+    "pentium2_deschutes",
+    450000000
+   ],
+   "ram_kb": 262144,
+   "video": "millennium_ii",
+   "voodoo": "voodoo_2",
+   "voodoo_sli": true,
+   "sound": "vortex2",
+   "storage": "17 GB UDMA hard disk, DVD-ROM, 1.44 MB floppy",
+   "blurb": "The ultimate late-'90s rig: two Voodoo2 cards in SLI for Quake II and Unreal, an ASUS P2B-LS and Aureal 3D sound.",
+   "os": [
+    "win98se",
+    "winme",
+    "winnt-40",
+    "win2000",
+    "linux-90s"
+   ]
+  },
+  {
+   "id": "gateway-g6-450",
+   "era": "1998",
+   "tier": 1,
+   "pop": 2,
+   "year": 1999,
+   "name": "Gateway G6-450",
+   "machine": "se440bx2",
+   "cpu": [
+    "pentium2_deschutes",
+    450000000
+   ],
+   "ram_kb": 131072,
+   "video": "voodoo3_3k_agp",
+   "sound": "es1371",
+   "storage": "13 GB UDMA hard disk, DVD-ROM, 1.44 MB floppy",
+   "blurb": "The top direct-mail seller of 1999 on Intel's SE440BX-2 board, with an Ensoniq AudioPCI.",
+   "os": [
+    "win98se",
+    "winme",
+    "win2000",
+    "winxp"
+   ]
+  },
+  {
+   "id": "celeron-300a",
+   "era": "1998",
+   "tier": 2,
+   "pop": 2,
+   "year": 1998,
+   "name": "Celeron 300A overclocker",
+   "machine": "bx6",
+   "cpu": [
+    "celeron_covington",
+    300000000
+   ],
+   "ram_kb": 131072,
+   "video": "voodoo3_2k_agp",
+   "sound": "es1371",
+   "storage": "8 GB UDMA hard disk, 32× CD-ROM, 1.44 MB floppy",
+   "blurb": "The legendary value build: an ABIT BX6 board and a cheap Celeron that hobbyists pushed to Pentium II speeds.",
+   "os": [
+    "win98se",
+    "winme",
+    "win2000",
+    "linux-90s"
+   ]
+  },
+  {
+   "id": "k6-2-super7",
+   "era": "1998",
+   "tier": 2,
+   "pop": 2,
+   "year": 1998,
+   "name": "AMD K6-2 Super Socket 7 gamer",
+   "machine": "ficva503p",
+   "cpu": [
+    "k6_2",
+    350000000
+   ],
+   "ram_kb": 65536,
+   "video": "voodoo3_2k_agp",
+   "sound": "sbawe64_gold",
+   "storage": "10 GB UDMA hard disk, 32× CD-ROM, 1.44 MB floppy",
+   "blurb": "AMD's 3DNow! comeback and the do-it-yourself favourite, with 3dfx's Voodoo3 2000.",
+   "os": [
+    "win98se",
+    "winme",
+    "win2000",
+    "linux-90s"
+   ],
+   "avoid": [
+    "win95"
+   ]
+  },
+  {
+   "id": "hp-pavilion-8500",
+   "era": "1998",
+   "tier": 3,
+   "pop": 2,
+   "year": 1999,
+   "name": "HP Pavilion 8500",
+   "machine": "pavilion85xx",
+   "cpu": [
+    "pentium2_deschutes",
+    400000000
+   ],
+   "ram_kb": 65536,
+   "video": "voodoo3_2k_agp",
+   "sound": "es1371",
+   "storage": "10 GB UDMA hard disk, DVD-ROM, 1.44 MB floppy",
+   "blurb": "HP's strong-selling family PC. Its onboard NVIDIA chip isn't emulated, so a Voodoo3 stands in.",
+   "os": [
+    "win98se",
+    "winme",
+    "win2000"
+   ]
+  },
+  {
+   "id": "sony-vaio-pcv-r",
+   "era": "1998",
+   "tier": 3,
+   "pop": 4,
+   "year": 1999,
+   "name": "Sony VAIO PCV-R",
+   "machine": "p2bae",
+   "cpu": [
+    "pentium2_deschutes",
+    450000000
+   ],
+   "ram_kb": 131072,
+   "video": "voodoo3_2k_agp",
+   "sound": "internal",
+   "storage": "13 GB UDMA hard disk, DVD-ROM, 1.44 MB floppy",
+   "blurb": "Sony's slim purple-and-silver multimedia tower, with Aureal Vortex 2 sound on the board.",
+   "os": [
+    "win98se",
+    "winme",
+    "win2000"
+   ]
+  },
+  {
+   "id": "compaq-presario-k6-2",
+   "era": "1998",
+   "tier": 4,
+   "pop": 1,
+   "year": 1998,
+   "name": "Compaq Presario 5000 (K6-2)",
+   "machine": "compaqms",
+   "cpu": [
+    "k6_2",
+    333333333
+   ],
+   "ram_kb": 65536,
+   "video": "internal",
+   "sound": "internal",
+   "storage": "6 GB UDMA hard disk, 32× CD-ROM, 1.44 MB floppy",
+   "blurb": "The sub-$1,000 PC that made Compaq #1 in retail: AMD inside, graphics and sound on the board.",
+   "os": [
+    "win98se",
+    "winme"
+   ],
+   "avoid": [
+    "win95"
+   ]
+  },
+  {
+   "id": "ibm-aptiva",
+   "era": "1998",
+   "tier": 4,
+   "pop": 3,
+   "year": 1998,
+   "name": "IBM Aptiva E-series",
+   "machine": "aptiva2187",
+   "cpu": [
+    "k6_2",
+    300000000
+   ],
+   "ram_kb": 65536,
+   "video": "internal",
+   "sound": "internal",
+   "storage": "6 GB UDMA hard disk, 32× CD-ROM, 1.44 MB floppy",
+   "blurb": "IBM's budget home PC of the K6-2 era.",
+   "os": [
+    "win98se",
+    "winme"
+   ],
+   "avoid": [
+    "win95"
+   ]
+  },
+  {
+   "id": "budget-500",
+   "era": "1998",
+   "tier": 5,
+   "pop": 2,
+   "year": 1999,
+   "name": "Sub-$500 budget PC",
+   "machine": "me99",
+   "cpu": [
+    "celeron_mendocino",
+    366666666
+   ],
+   "ram_kb": 65536,
+   "video": "internal",
+   "sound": "internal",
+   "storage": "6 GB UDMA hard disk, 40× CD-ROM, 1.44 MB floppy",
+   "blurb": "The eMachines-class $499 box that broke the price barrier, with shared-memory graphics on the board.",
+   "os": [
+    "win98se",
+    "winme",
+    "win2000"
+   ]
+  },
+  {
+   "id": "abit-bp6-dual",
+   "era": "1998",
+   "tier": 5,
+   "pop": 5,
+   "year": 1999,
+   "name": "ABIT BP6 dual Celeron",
+   "machine": "bp6",
+   "cpu": [
+    "celeron_mendocino",
+    433333333
+   ],
+   "ram_kb": 262144,
+   "video": "voodoo3_3k_agp",
+   "sound": "ymf744",
+   "storage": "13 GB UDMA hard disk, 40× CD-ROM, 1.44 MB floppy",
+   "blurb": "The cheap two-processor board that every NT, Linux and BeOS enthusiast wanted in 1999.",
+   "os": [
+    "winnt-40",
+    "win2000",
+    "beos",
+    "linux-90s",
+    "win98se"
+   ]
+  },
+  {
+   "id": "xp-celeron-533",
+   "era": "2000",
+   "tier": 1,
+   "pop": 2,
+   "year": 2001,
+   "name": "Windows XP-ready Celeron 533",
+   "machine": "cubx",
+   "cpu": [
+    "celeron_mendocino",
+    533333333
+   ],
+   "ram_kb": 262144,
+   "video": "voodoo3_3k_agp",
+   "sound": "es1371",
+   "storage": "20 GB UDMA hard disk, DVD-ROM, 1.44 MB floppy",
+   "net": "pcnetfast",
+   "blurb": "The fastest XP-capable combination 86Box offers: ASUS's BX board with ATA/66, a Voodoo3 and an AudioPCI.",
+   "os": [
+    "winxp",
+    "win2000",
+    "winme",
+    "win98se"
+   ],
+   "tuned": [
+    "winxp"
+   ]
+  },
+  {
+   "id": "best-2000-rig",
+   "era": "2000",
+   "tier": 1,
+   "pop": 3,
+   "year": 2000,
+   "name": "Best of 2000 gaming rig",
+   "machine": "p3bf",
+   "cpu": [
+    "pentium2_deschutes",
+    450000000
+   ],
+   "ram_kb": 262144,
+   "video": "voodoo3_3500_agp",
+   "sound": "vortex2",
+   "storage": "30 GB UDMA hard disk, DVD-ROM, CD-RW, 1.44 MB floppy",
+   "blurb": "The highest tier 86Box can emulate for the era: a Voodoo3 3500 TV and Aureal 3D on ASUS's P3B-F.",
+   "os": [
+    "win98se",
+    "winme",
+    "win2000"
+   ]
+  },
+  {
+   "id": "dual-celeron-win2000",
+   "era": "2000",
+   "tier": 2,
+   "pop": 4,
+   "year": 2000,
+   "name": "Dual Celeron Windows 2000 workstation",
+   "machine": "bp6",
+   "cpu": [
+    "celeron_mendocino",
+    533333333
+   ],
+   "ram_kb": 262144,
+   "video": "voodoo3_3k_agp",
+   "sound": "ymf744",
+   "storage": "20 GB UDMA hard disk, DVD-ROM, 1.44 MB floppy",
+   "blurb": "Two Celerons on the ABIT BP6 running Windows 2000, the SMP cult classic.",
+   "os": [
+    "win2000",
+    "winnt-40",
+    "linux-90s"
+   ]
+  },
+  {
+   "id": "dell-optiplex-gx1",
+   "era": "2000",
+   "tier": 3,
+   "pop": 1,
+   "year": 1999,
+   "name": "Dell OptiPlex GX1",
+   "machine": "optiplexgx1",
+   "cpu": [
+    "pentium2_deschutes",
+    450000000
+   ],
+   "ram_kb": 131072,
+   "video": "internal",
+   "sound": "internal",
+   "storage": "10 GB UDMA hard disk, 32× CD-ROM, 1.44 MB floppy",
+   "blurb": "The office PC of the millennium: corporate fleets ran Windows NT 4 and 2000 on thousands of these.",
+   "os": [
+    "win2000",
+    "winnt-40",
+    "win98se",
+    "winxp"
+   ]
+  },
+  {
+   "id": "apollo-pro-133a",
+   "era": "2000",
+   "tier": 3,
+   "pop": 3,
+   "year": 2000,
+   "name": "VIA Apollo Pro 133A desktop",
+   "machine": "cuv4xls",
+   "cpu": [
+    "celeron_mendocino",
+    533333333
+   ],
+   "ram_kb": 131072,
+   "video": "savage4_agp",
+   "sound": "internal",
+   "storage": "20 GB UDMA hard disk, 48× CD-ROM, 1.44 MB floppy",
+   "blurb": "VIA chipsets won a big share while Intel stumbled with RDRAM; this was the mainstream Socket 370 PC of 2000.",
+   "os": [
+    "win98se",
+    "winme",
+    "win2000"
+   ],
+   "avoid": [
+    "winxp"
+   ]
+  },
+  {
+   "id": "budget-celeron-440zx",
+   "era": "2000",
+   "tier": 4,
+   "pop": 2,
+   "year": 2000,
+   "name": "Budget Celeron family PC",
+   "machine": "bl440zx",
+   "cpu": [
+    "celeron_mendocino",
+    466666666
+   ],
+   "ram_kb": 65536,
+   "video": "internal",
+   "sound": "internal",
+   "storage": "15 GB UDMA hard disk, 48× CD-ROM, 1.44 MB floppy",
+   "blurb": "The retail family PC of 2000 in miniature: Intel's 440ZX board with graphics and sound built in.",
+   "os": [
+    "win98se",
+    "winme",
+    "win2000"
+   ]
+  },
+  {
+   "id": "via-cyrix-iii",
+   "era": "2000",
+   "tier": 5,
+   "pop": 5,
+   "year": 2001,
+   "name": "VIA Cyrix III low-power PC",
+   "machine": "m790mr",
+   "cpu": [
+    "c3_samuel",
+    600000000
+   ],
+   "ram_kb": 131072,
+   "video": "savage4_agp",
+   "sound": "internal",
+   "storage": "10 GB UDMA hard disk, 48× CD-ROM, 1.44 MB floppy",
+   "blurb": "The obscure low-power x86 that became the VIA C3, on a PC Chips board, at the bottom of the 2001 market.",
+   "os": [
+    "win98se",
+    "winme",
+    "win2000"
+   ],
+   "avoid": [
+    "winxp"
+   ]
+  },
+  {
+   "id": "virtual-pc-2007",
+   "era": "2000",
+   "tier": 5,
+   "pop": 4,
+   "year": 2007,
+   "name": "Microsoft Virtual PC 2007",
+   "machine": "vpc2007",
+   "cpu": [
+    "pentium2_deschutes",
+    450000000
+   ],
+   "ram_kb": 262144,
+   "video": "s3_trio32_pci",
+   "sound": "sb16",
+   "net": "dec_21140_tulip_migrate:dec_21140_tulip_vpc",
+   "storage": "20 GB hard disk, CD-ROM, 1.44 MB floppy",
+   "blurb": "Not a real PC but Microsoft's own virtual machine hardware: the target that Windows XP Mode images were made for.",
+   "os": [
+    "winxp",
+    "win2000",
+    "win98se"
+   ]
+  },
+  {
+   "id": "ibm-pc-at-xenix",
+   "era": "1984",
+   "tier": 5,
+   "pop": 5,
+   "year": 1985,
+   "name": "IBM PC AT for Xenix",
+   "machine": "ibmat",
+   "cpu": [
+    "286",
+    8000000
+   ],
+   "ram_kb": 512,
+   "video": "hercules",
+   "sound": null,
+   "storage": "XT-IDE 30 MB hard disk, 5.25\" 1.2 MB floppy",
+   "hdc": "xtide_at",
+   "isamem": "ibmat",
+   "isamem_kb": 1024,
+   "blurb": "Microsoft's own Unix on IBM's 286, with the monochrome Hercules display Xenix needs.",
+   "os": [
+    "xenix",
+    "msdos-330"
+   ],
+   "tuned": [
+    "xenix"
+   ]
+  },
+  {
+   "id": "unix-workstation",
+   "era": "1996",
+   "tier": 1,
+   "pop": 5,
+   "year": 1997,
+   "name": "Pentium Pro SCSI Unix workstation",
+   "machine": "vs440fx",
+   "cpu": [
+    "pentiumpro",
+    200000000
+   ],
+   "ram_kb": 131072,
+   "video": "s3_trio64_pci",
+   "sound": "sb16",
+   "storage": "Adaptec AHA-2940 SCSI: 4 GB disk + CD-ROM, 1.44 MB floppy",
+   "scsi": "aha2940",
+   "net": "pcnetfast",
+   "blurb": "A SCSI-only Pentium Pro for the Unixes of the late '90s: Solaris 7 refuses IDE, and the BSDs and Linux love it.",
+   "os": [
+    "solaris",
+    "linux-90s",
+    "freebsd-90s",
+    "winnt-40"
+   ],
+   "tuned": [
+    "solaris"
+   ],
+   "untested": [
+    "openstep-42"
+   ]
+  },
+  {
+   "id": "os2-warp452-workstation",
+   "era": "1998",
+   "tier": 4,
+   "pop": 5,
+   "year": 1999,
+   "name": "OS/2 Warp 4.52 workstation",
+   "machine": "5sg100",
+   "cpu": [
+    "pentium_p55c",
+    166666666
+   ],
+   "ram_kb": 131072,
+   "video": "cl_gd5434_pci",
+   "sound": "sb16_pnp",
+   "storage": "2 GB IDE hard disk (HPFS), CD-ROM, 1.44 MB floppy",
+   "blurb": "The last IBM OS/2, on a Gigabyte board with Cirrus video, as tested by the OS/2 community in 86Box.",
+   "os": [
+    "os2-warp452",
+    "os2-warp4",
+    "win98se"
+   ],
+   "tuned": [
+    "os2-warp452"
+   ]
+  }
+ ],
+ "systems": [
+  {
+   "id": "pcdos-100",
+   "name": "IBM PC DOS 1.00",
+   "year": 1981,
+   "family": "DOS",
+   "cpu": 0,
+   "ram": 64,
+   "media": "525_1dd",
+   "disks": 1,
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/pc-dos/1x"
+    ]
+   ],
+   "no_master": "DOS 1.x has no hard disk support: it boots from its floppy",
+   "note": "Single-sided 160 KB disks; no subdirectories or hard disk support."
+  },
+  {
+   "id": "pcdos-110",
+   "name": "IBM PC DOS 1.10",
+   "year": 1982,
+   "family": "DOS",
+   "cpu": 0,
+   "ram": 64,
+   "media": "525_2dd",
+   "disks": 1,
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/pc-dos/1x"
+    ]
+   ],
+   "no_master": "DOS 1.x has no hard disk support: it boots from its floppy",
+   "note": "Adds double-sided 320 KB disks."
+  },
+  {
+   "id": "pcdos-200",
+   "name": "IBM PC DOS 2.00",
+   "year": 1983,
+   "family": "DOS",
+   "cpu": 0,
+   "ram": 128,
+   "media": "525_2dd",
+   "disks": 2,
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/pc-dos/2x"
+    ]
+   ],
+   "max_hdd_mb": 10,
+   "note": "Launched with the XT: subdirectories and hard disk support."
+  },
+  {
+   "id": "pcdos-330",
+   "name": "IBM PC DOS 3.30",
+   "year": 1987,
+   "family": "DOS",
+   "cpu": 0,
+   "ram": 256,
+   "media": "35_2dd",
+   "disks": 2,
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/pc-dos/3x"
+    ]
+   ]
+  },
+  {
+   "id": "msdos-330",
+   "name": "MS-DOS 3.30",
+   "year": 1987,
+   "family": "DOS",
+   "cpu": 0,
+   "ram": 256,
+   "media": "525_2dd",
+   "disks": 2,
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/ms-dos/3x"
+    ]
+   ]
+  },
+  {
+   "id": "msdos-500",
+   "name": "MS-DOS 5.00",
+   "year": 1991,
+   "family": "DOS",
+   "cpu": 0,
+   "ram": 512,
+   "media": "35_2dd",
+   "disks": 3,
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/ms-dos/50"
+    ]
+   ],
+   "note": "First DOS with a full-screen installer, EDIT and QBasic; loads itself into high memory."
+  },
+  {
+   "id": "msdos-622",
+   "name": "MS-DOS 6.22",
+   "year": 1994,
+   "family": "DOS",
+   "cpu": 0,
+   "ram": 512,
+   "media": "35_2hd",
+   "disks": 3,
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/ms-dos/622"
+    ]
+   ],
+   "note": "The final standalone MS-DOS and the usual base for Windows 3.1."
+  },
+  {
+   "id": "pcdos-2000",
+   "name": "IBM PC DOS 2000",
+   "year": 1998,
+   "family": "DOS",
+   "cpu": 0,
+   "ram": 512,
+   "media": "35_2hd",
+   "disks": 4,
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/pc-dos/2000"
+    ]
+   ]
+  },
+  {
+   "id": "drdos-70",
+   "name": "Novell DOS 7 / DR-DOS 7",
+   "year": 1994,
+   "family": "DOS",
+   "cpu": 0,
+   "ram": 512,
+   "media": "35_2hd",
+   "disks": 5,
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/dr-dos"
+    ]
+   ],
+   "note": "Digital Research's rival DOS, with multitasking and networking built in."
+  },
+  {
+   "id": "freedos",
+   "name": "FreeDOS 1.4",
+   "year": 2025,
+   "family": "DOS",
+   "cpu": 0,
+   "ram": 640,
+   "media": "35_2dd",
+   "disks": 1,
+   "sources": [
+    [
+     "official",
+     "https://download.freedos.org/1.4/"
+    ]
+   ],
+   "note": "Free and open source. The only DOS the wizard can download for you directly."
+  },
+  {
+   "id": "gem",
+   "name": "GEM Desktop (FreeGEM)",
+   "year": 1985,
+   "family": "Other",
+   "cpu": 0,
+   "ram": 512,
+   "media": "35_2dd",
+   "disks": 1,
+   "requires_os": "dos",
+   "sources": [
+    [
+     "official",
+     "https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/1.4/pkg-html/opengem.html"
+    ]
+   ],
+   "note": "Digital Research's GUI, bundled with the Amstrad PC1512, in its open source (GPL) OpenGEM form. The pre-installed disk is FreeDOS with OpenGEM, started at boot, and a serial mouse on COM1."
+  },
+  {
+   "id": "win-101",
+   "name": "Windows 1.01",
+   "year": 1985,
+   "family": "Windows",
+   "cpu": 0,
+   "ram": 256,
+   "media": "525_2dd",
+   "disks": 4,
+   "requires_os": "dos",
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/windows-10/101"
+    ]
+   ]
+  },
+  {
+   "id": "win-203",
+   "name": "Windows 2.03",
+   "year": 1987,
+   "family": "Windows",
+   "cpu": 0,
+   "ram": 512,
+   "media": "35_2dd",
+   "disks": 5,
+   "requires_os": "dos",
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/windows-20/20"
+    ]
+   ],
+   "note": "Overlapping windows arrive."
+  },
+  {
+   "id": "win-386",
+   "name": "Windows/386 2.11",
+   "year": 1989,
+   "family": "Windows",
+   "cpu": 2,
+   "ram": 1024,
+   "media": "35_2dd",
+   "disks": 5,
+   "requires_os": "dos",
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/windows-20/windows-386"
+    ]
+   ],
+   "note": "Pre-emptive DOS boxes on the 386."
+  },
+  {
+   "id": "win-30",
+   "name": "Windows 3.0a",
+   "year": 1990,
+   "family": "Windows",
+   "cpu": 0,
+   "ram": 640,
+   "media": "35_2dd",
+   "disks": 7,
+   "requires_os": "dos",
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/windows-3/30"
+    ]
+   ],
+   "note": "The first hit Windows: Program Manager and real, standard and 386 enhanced modes."
+  },
+  {
+   "id": "win-31",
+   "name": "Windows 3.1",
+   "year": 1992,
+   "family": "Windows",
+   "cpu": 1,
+   "ram": 1024,
+   "media": "35_2hd",
+   "disks": 6,
+   "requires_os": "dos",
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/windows-3/31"
+    ]
+   ],
+   "note": "Install MS-DOS 6.22 first."
+  },
+  {
+   "id": "win-311",
+   "name": "Windows for Workgroups 3.11",
+   "year": 1993,
+   "family": "Windows",
+   "cpu": 2,
+   "ram": 3072,
+   "media": "35_2hd",
+   "disks": 8,
+   "requires_os": "dos",
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/windows-3/wfw-311"
+    ]
+   ],
+   "note": "Networking and 32-bit disk access; needs a 386."
+  },
+  {
+   "id": "win95",
+   "name": "Windows 95 OSR2",
+   "year": 1996,
+   "family": "Windows",
+   "cpu": 2,
+   "ram": 8192,
+   "media": "cd",
+   "boot": "floppy",
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/windows-95/osr-2"
+    ],
+    [
+     "winworld-bootdisk",
+     "https://winworldpc.com/product/microsoft-windows-boot-disk/95-osr2x"
+    ]
+   ],
+   "max_ram": 491520,
+   "avoid_cpu": [
+    "k6_2>=350"
+   ],
+   "serial": true,
+   "note": "The CD isn't bootable: the wizard mounts the boot floppy as well. Partition with FDISK, then run SETUP from the CD."
+  },
+  {
+   "id": "win98se",
+   "name": "Windows 98 Second Edition",
+   "year": 1999,
+   "family": "Windows",
+   "cpu": 3,
+   "ram": 16384,
+   "media": "cd",
+   "boot": "cd",
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/windows-98/98-second-edition"
+    ]
+   ],
+   "max_ram": 524288,
+   "serial": true
+  },
+  {
+   "id": "winme",
+   "name": "Windows Millennium Edition",
+   "year": 2000,
+   "family": "Windows",
+   "cpu": 4,
+   "ram": 32768,
+   "media": "cd",
+   "boot": "cd",
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/windows-me/final"
+    ]
+   ],
+   "max_ram": 524288,
+   "serial": true
+  },
+  {
+   "id": "winnt-351",
+   "name": "Windows NT 3.51 Workstation",
+   "year": 1995,
+   "family": "Windows NT",
+   "cpu": 2,
+   "ram": 12288,
+   "media": "cd",
+   "boot": "floppy",
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/windows-nt-3x"
+    ]
+   ]
+  },
+  {
+   "id": "winnt-40",
+   "name": "Windows NT 4.0 Workstation",
+   "year": 1996,
+   "family": "Windows NT",
+   "cpu": 3,
+   "ram": 16384,
+   "media": "cd",
+   "boot": "cd",
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/windows-nt-40/40"
+    ]
+   ],
+   "note": "Apply Service Pack 6a afterwards (WinWorld lists the patches)."
+  },
+  {
+   "id": "win2000",
+   "name": "Windows 2000 Professional",
+   "year": 2000,
+   "family": "Windows NT",
+   "cpu": 4,
+   "ram": 65536,
+   "media": "cd",
+   "boot": "cd",
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/windows-nt-2000/final"
+    ]
+   ],
+   "serial": true,
+   "note": "On some boards with buggy ACPI, press F7 at Setup's F6 prompt."
+  },
+  {
+   "id": "winxp",
+   "name": "Windows XP Professional SP3",
+   "year": 2001,
+   "family": "Windows NT",
+   "cpu": 5,
+   "ram": 131072,
+   "media": "cd",
+   "boot": "cd",
+   "sources": [
+    [
+     "byo-iso",
+     "Your own XP CD image, checked against the SHA-1 of genuine Microsoft discs"
+    ],
+    [
+     "official",
+     "https://download.microsoft.com/download/6/3/6/636E5B38-EA04-4F25-A059-CA6EDF773F79/POSready2009_CD.iso"
+    ],
+    [
+     "byo-xpmode",
+     "Your own WindowsXPMode_en-us.exe (licensed to Windows 7 Pro/Enterprise/Ultimate owners)"
+    ]
+   ],
+   "avoid_machine": [
+    "cuv4xls",
+    "ms6318",
+    "m790mr",
+    "6via90ap",
+    "p3v4x"
+   ],
+   "note": "WinWorld doesn't host XP. Microsoft still hosts the POSReady 2009 evaluation, an XP SP3-based edition that runs for 120 days. XP is slow in 86Box even at 533 MHz; expect a long first boot."
+  },
+  {
+   "id": "os2-13",
+   "name": "IBM OS/2 1.30",
+   "year": 1991,
+   "family": "OS/2",
+   "cpu": 1,
+   "ram": 2048,
+   "media": "35_2hd",
+   "disks": 8,
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/os-2-1x"
+    ]
+   ],
+   "max_cpu": 3,
+   "note": "Use 1.30.2. Crashes on CPUs newer than a 486 unless patched."
+  },
+  {
+   "id": "os2-21",
+   "name": "IBM OS/2 2.1",
+   "year": 1993,
+   "family": "OS/2",
+   "cpu": 2,
+   "ram": 4096,
+   "media": "35_2hd",
+   "disks": 20,
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/os-2-20"
+    ]
+   ],
+   "max_hdd_mb": 504,
+   "note": "Avoid ATI Mach32 and EISA AHA-1740A. Keep the boot disk at 504 MB or less."
+  },
+  {
+   "id": "os2-warp3",
+   "name": "IBM OS/2 Warp 3",
+   "year": 1994,
+   "family": "OS/2",
+   "cpu": 2,
+   "ram": 8192,
+   "media": "cd",
+   "boot": "floppy",
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/os-2-3x/os-2-30"
+    ]
+   ],
+   "max_hdd_mb": 504,
+   "note": "Install at plain VGA, pick 'S3 864' by hand, use 800×600 in 65K colours. Avoid XDF floppy images."
+  },
+  {
+   "id": "os2-warp4",
+   "name": "IBM OS/2 Warp 4",
+   "year": 1996,
+   "family": "OS/2",
+   "cpu": 3,
+   "ram": 16384,
+   "media": "cd",
+   "boot": "floppy",
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/os-2-warp-4/os-2-warp-40"
+    ]
+   ],
+   "max_hdd_mb": 2048,
+   "note": "Install at VGA; apply FixPak 5 or later before switching to GENGRADD. PCnet networking and DHCP are built in."
+  },
+  {
+   "id": "os2-warp452",
+   "name": "IBM OS/2 Warp 4.52",
+   "year": 2001,
+   "family": "OS/2",
+   "cpu": 4,
+   "ram": 65536,
+   "media": "cd",
+   "boot": "cd",
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/os-2-warp-4/os-2-warp-452"
+    ]
+   ],
+   "max_hdd_mb": 2048
+  },
+  {
+   "id": "xenix",
+   "name": "Microsoft/SCO Xenix",
+   "year": 1985,
+   "family": "Unix",
+   "cpu": 1,
+   "ram": 1024,
+   "media": "525_2hd",
+   "disks": 9,
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/xenix"
+    ]
+   ],
+   "video_only": [
+    "mda",
+    "hercules"
+   ],
+   "note": "Xenix 1.0 hangs with EGA; needs MDA or Hercules video. No current preset qualifies."
+  },
+  {
+   "id": "nextstep-33",
+   "name": "NeXTSTEP 3.3 for Intel",
+   "year": 1995,
+   "family": "Unix",
+   "cpu": 3,
+   "ram": 16384,
+   "media": "cd",
+   "boot": "floppy",
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/nextstep"
+    ]
+   ],
+   "note": "Use the 'Diamond Stealth 64 PCI' display driver."
+  },
+  {
+   "id": "openstep-42",
+   "name": "OPENSTEP 4.2",
+   "year": 1997,
+   "family": "Unix",
+   "cpu": 4,
+   "ram": 24576,
+   "media": "cd",
+   "boot": "floppy",
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/nextstep"
+    ]
+   ],
+   "note": "Reported working with a Matrox Millennium; not yet tested with an S3 card."
+  },
+  {
+   "id": "solaris",
+   "name": "Solaris 7 for x86",
+   "year": 1998,
+   "family": "Unix",
+   "cpu": 4,
+   "ram": 32768,
+   "media": "cd",
+   "boot": "floppy",
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/sun-solaris"
+    ]
+   ],
+   "needs_scsi": true,
+   "note": "Panics on any IDE controller: needs a SCSI disk (Adaptec AHA-2940). No current preset qualifies."
+  },
+  {
+   "id": "beos",
+   "name": "BeOS R5 Personal Edition",
+   "year": 2000,
+   "family": "Other",
+   "cpu": 4,
+   "ram": 32768,
+   "media": "cd",
+   "boot": "cd",
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/beos"
+    ]
+   ],
+   "avoid_video": [
+    "millennium"
+   ],
+   "note": "No Matrox video: on 86Box's Millennium BeOS shows only greys, from the installer on. Personal Edition was free."
+  },
+  {
+   "id": "linux-90s",
+   "name": "Red Hat Linux 5.2 / Slackware 3.x",
+   "year": 1998,
+   "family": "Unix",
+   "cpu": 2,
+   "ram": 8192,
+   "media": "cd",
+   "boot": "floppy",
+   "sources": [
+    [
+     "winworld",
+     "https://winworldpc.com/product/red-hat-linux"
+    ],
+    [
+     "official",
+     "https://mirrors.slackware.com/slackware/slackware-3.x/"
+    ]
+   ],
+   "avoid_cpu": [
+    "cx6x86mx",
+    "mii"
+   ],
+   "note": "Hangs at 'Booting the kernel' on Cyrix 6x86MX/MII CPUs in 86Box."
+  },
+  {
+   "id": "freebsd-90s",
+   "name": "FreeBSD 2.x–4.x",
+   "year": 1997,
+   "family": "Unix",
+   "cpu": 2,
+   "ram": 8192,
+   "media": "cd",
+   "boot": "floppy",
+   "sources": [
+    [
+     "official",
+     "http://ftp-archive.freebsd.org/pub/FreeBSD-Archive/old-releases/i386/"
+    ]
+   ]
+  }
+ ]
+}

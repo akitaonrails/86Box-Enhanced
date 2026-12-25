@@ -1,0 +1,4401 @@
+[
+ {
+  "package": "CPU_PKG_8088",
+  "manufacturer": "Intel",
+  "name": "8088",
+  "internal_name": "8088",
+  "types": [
+   "CPU_8088"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "4.77",
+    "type": "CPU_8088",
+    "rspeed": 4772728,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "7.16",
+    "type": "CPU_8088",
+    "rspeed": 7159092,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "8",
+    "type": "CPU_8088",
+    "rspeed": 8000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "10",
+    "type": "CPU_8088",
+    "rspeed": 10000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "12",
+    "type": "CPU_8088",
+    "rspeed": 12000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "16",
+    "type": "CPU_8088",
+    "rspeed": 16000000,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_80C88",
+  "manufacturer": "Intel",
+  "name": "80C88",
+  "internal_name": "80c88",
+  "types": [
+   "CPU_80C88"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "4.77",
+    "type": "CPU_80C88",
+    "rspeed": 4772728,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_8088_EUROPC",
+  "manufacturer": "Intel",
+  "name": "8088",
+  "internal_name": "8088_europc",
+  "types": [
+   "CPU_8088"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "4.77",
+    "type": "CPU_8088",
+    "rspeed": 4772728,
+    "multi": "1",
+    "flags": "CPU_ALTERNATE_XTAL"
+   },
+   {
+    "name": "7.16",
+    "type": "CPU_8088",
+    "rspeed": 7159092,
+    "multi": "1",
+    "flags": "CPU_ALTERNATE_XTAL"
+   },
+   {
+    "name": "9.54",
+    "type": "CPU_8088",
+    "rspeed": 9545456,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_8088_VTECH",
+  "manufacturer": "Intel",
+  "name": "8088",
+  "internal_name": "8088_vtech",
+  "types": [
+   "CPU_8088"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "4.77",
+    "type": "CPU_8088",
+    "rspeed": 4772728,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "10",
+    "type": "CPU_8088",
+    "rspeed": 10000000,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_8086",
+  "manufacturer": "Intel",
+  "name": "8086",
+  "internal_name": "8086",
+  "types": [
+   "CPU_8086"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "7.16",
+    "type": "CPU_8086",
+    "rspeed": 7159092,
+    "multi": "1",
+    "flags": "CPU_ALTERNATE_XTAL"
+   },
+   {
+    "name": "8",
+    "type": "CPU_8086",
+    "rspeed": 8000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "9.54",
+    "type": "CPU_8086",
+    "rspeed": 9545456,
+    "multi": "1",
+    "flags": "CPU_ALTERNATE_XTAL"
+   },
+   {
+    "name": "10",
+    "type": "CPU_8086",
+    "rspeed": 10000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "12",
+    "type": "CPU_8086",
+    "rspeed": 12000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "16",
+    "type": "CPU_8086",
+    "rspeed": 16000000,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_8086_MAZOVIA",
+  "manufacturer": "KRIM",
+  "name": "K1810VM86",
+  "internal_name": "8086_mazovia",
+  "types": [
+   "CPU_8086_MAZOVIA"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "4.77",
+    "type": "CPU_8086_MAZOVIA",
+    "rspeed": 4772728,
+    "multi": "1",
+    "flags": "CPU_ALTERNATE_XTAL"
+   },
+   {
+    "name": "4.92",
+    "type": "CPU_8086_MAZOVIA",
+    "rspeed": 4915200,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_8086_VTECH",
+  "manufacturer": "Intel",
+  "name": "8086",
+  "internal_name": "8086_vtech",
+  "types": [
+   "CPU_8086"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "4.77",
+    "type": "CPU_8086",
+    "rspeed": 4772728,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "10",
+    "type": "CPU_8086",
+    "rspeed": 10000000,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_188",
+  "manufacturer": "Intel",
+  "name": "80188",
+  "internal_name": "80188",
+  "types": [
+   "CPU_188"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "6",
+    "type": "CPU_188",
+    "rspeed": 6000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "7.16",
+    "type": "CPU_188",
+    "rspeed": 7159092,
+    "multi": "1",
+    "flags": "CPU_ALTERNATE_XTAL"
+   },
+   {
+    "name": "8",
+    "type": "CPU_188",
+    "rspeed": 8000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "9.54",
+    "type": "CPU_188",
+    "rspeed": 9545456,
+    "multi": "1",
+    "flags": "CPU_ALTERNATE_XTAL"
+   },
+   {
+    "name": "10",
+    "type": "CPU_188",
+    "rspeed": 10000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "12",
+    "type": "CPU_188",
+    "rspeed": 12000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "16",
+    "type": "CPU_188",
+    "rspeed": 16000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "20",
+    "type": "CPU_188",
+    "rspeed": 20000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "25",
+    "type": "CPU_188",
+    "rspeed": 25000000,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_8088",
+  "manufacturer": "NEC",
+  "name": "V20",
+  "internal_name": "necv20",
+  "types": [
+   "CPU_V20"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "4.77",
+    "type": "CPU_V20",
+    "rspeed": 4772728,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "7.16",
+    "type": "CPU_V20",
+    "rspeed": 7159092,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "8",
+    "type": "CPU_V20",
+    "rspeed": 8000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "10",
+    "type": "CPU_V20",
+    "rspeed": 10000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "12",
+    "type": "CPU_V20",
+    "rspeed": 12000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "16",
+    "type": "CPU_V20",
+    "rspeed": 16000000,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_186",
+  "manufacturer": "Intel",
+  "name": "80186",
+  "internal_name": "80186",
+  "types": [
+   "CPU_186"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "6",
+    "type": "CPU_186",
+    "rspeed": 6000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "7.16",
+    "type": "CPU_186",
+    "rspeed": 7159092,
+    "multi": "1",
+    "flags": "CPU_ALTERNATE_XTAL"
+   },
+   {
+    "name": "8",
+    "type": "CPU_186",
+    "rspeed": 8000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "9.54",
+    "type": "CPU_186",
+    "rspeed": 9545456,
+    "multi": "1",
+    "flags": "CPU_ALTERNATE_XTAL"
+   },
+   {
+    "name": "10",
+    "type": "CPU_186",
+    "rspeed": 10000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "12",
+    "type": "CPU_186",
+    "rspeed": 12000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "16",
+    "type": "CPU_186",
+    "rspeed": 16000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "20",
+    "type": "CPU_186",
+    "rspeed": 20000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "25",
+    "type": "CPU_186",
+    "rspeed": 25000000,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_8086",
+  "manufacturer": "NEC",
+  "name": "V30",
+  "internal_name": "necv30",
+  "types": [
+   "CPU_V30"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "7.16",
+    "type": "CPU_V30",
+    "rspeed": 7159092,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "8",
+    "type": "CPU_V30",
+    "rspeed": 8000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "9.54",
+    "type": "CPU_V30",
+    "rspeed": 9545456,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "10",
+    "type": "CPU_V30",
+    "rspeed": 10000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "12",
+    "type": "CPU_V30",
+    "rspeed": 12000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "16",
+    "type": "CPU_V30",
+    "rspeed": 16000000,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_286",
+  "manufacturer": "Intel",
+  "name": "80286",
+  "internal_name": "286",
+  "types": [
+   "CPU_286"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "6",
+    "type": "CPU_286",
+    "rspeed": 6000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "8",
+    "type": "CPU_286",
+    "rspeed": 8000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "10",
+    "type": "CPU_286",
+    "rspeed": 10000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "12",
+    "type": "CPU_286",
+    "rspeed": 12500000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "16",
+    "type": "CPU_286",
+    "rspeed": 16000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "20",
+    "type": "CPU_286",
+    "rspeed": 20000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "25",
+    "type": "CPU_286",
+    "rspeed": 25000000,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_386SX",
+  "manufacturer": "Intel",
+  "name": "i386SX",
+  "internal_name": "i386sx",
+  "types": [
+   "CPU_386SX"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "16",
+    "type": "CPU_386SX",
+    "rspeed": 16000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "20",
+    "type": "CPU_386SX",
+    "rspeed": 20000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "25",
+    "type": "CPU_386SX",
+    "rspeed": 25000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "33",
+    "type": "CPU_386SX",
+    "rspeed": 33333333,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "40",
+    "type": "CPU_386SX",
+    "rspeed": 40000000,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_386SX",
+  "manufacturer": "AMD",
+  "name": "Am386SX",
+  "internal_name": "am386sx",
+  "types": [
+   "CPU_386SX"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "16",
+    "type": "CPU_386SX",
+    "rspeed": 16000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "20",
+    "type": "CPU_386SX",
+    "rspeed": 20000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "25",
+    "type": "CPU_386SX",
+    "rspeed": 25000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "33",
+    "type": "CPU_386SX",
+    "rspeed": 33333333,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "40",
+    "type": "CPU_386SX",
+    "rspeed": 40000000,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_386DX",
+  "manufacturer": "Intel",
+  "name": "i386DX",
+  "internal_name": "i386dx",
+  "types": [
+   "CPU_386DX"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "16",
+    "type": "CPU_386DX",
+    "rspeed": 16000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "20",
+    "type": "CPU_386DX",
+    "rspeed": 20000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "25",
+    "type": "CPU_386DX",
+    "rspeed": 25000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "33",
+    "type": "CPU_386DX",
+    "rspeed": 33333333,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "40",
+    "type": "CPU_386DX",
+    "rspeed": 40000000,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_386DX_DESKPRO386",
+  "manufacturer": "Intel",
+  "name": "i386DX",
+  "internal_name": "i386dx_deskpro386",
+  "types": [
+   "CPU_386DX"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "16",
+    "type": "CPU_386DX",
+    "rspeed": 16000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "20",
+    "type": "CPU_386DX",
+    "rspeed": 20000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "25",
+    "type": "CPU_386DX",
+    "rspeed": 25000000,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_386DX_DESKPRO386",
+  "manufacturer": "Cyrix",
+  "name": "Cx486DLC",
+  "internal_name": "cx486dlc_deskpro386",
+  "types": [
+   "CPU_486DLC"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "25",
+    "type": "CPU_486DLC",
+    "rspeed": 25000000,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_386DX_DESKPRO386",
+  "manufacturer": "Cyrix",
+  "name": "Cx486DRx2",
+  "internal_name": "cx486drx2_deskpro386",
+  "types": [
+   "CPU_486DLC"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "32",
+    "type": "CPU_486DLC",
+    "rspeed": 32000000,
+    "multi": "2",
+    "flags": "0"
+   },
+   {
+    "name": "40",
+    "type": "CPU_486DLC",
+    "rspeed": 40000000,
+    "multi": "2",
+    "flags": "0"
+   },
+   {
+    "name": "50",
+    "type": "CPU_486DLC",
+    "rspeed": 50000000,
+    "multi": "2",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_386DX",
+  "manufacturer": "Intel",
+  "name": "RapidCAD",
+  "internal_name": "rapidcad",
+  "types": [
+   "CPU_RAPIDCAD"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "25",
+    "type": "CPU_RAPIDCAD",
+    "rspeed": 25000000,
+    "multi": "1",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "33",
+    "type": "CPU_RAPIDCAD",
+    "rspeed": 33333333,
+    "multi": "1",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "40",
+    "type": "CPU_RAPIDCAD",
+    "rspeed": 40000000,
+    "multi": "1",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_386DX",
+  "manufacturer": "AMD",
+  "name": "Am386DX",
+  "internal_name": "am386dx",
+  "types": [
+   "CPU_386DX"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "25",
+    "type": "CPU_386DX",
+    "rspeed": 25000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "33",
+    "type": "CPU_386DX",
+    "rspeed": 33333333,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "40",
+    "type": "CPU_386DX",
+    "rspeed": 40000000,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_M6117",
+  "manufacturer": "ALi",
+  "name": "M6117",
+  "internal_name": "m6117",
+  "types": [
+   "CPU_386SX"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "33",
+    "type": "CPU_386SX",
+    "rspeed": 33333333,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "40",
+    "type": "CPU_386SX",
+    "rspeed": 40000000,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_386EX",
+  "manufacturer": "Intel",
+  "name": "386EX",
+  "internal_name": "i386ex",
+  "types": [
+   "CPU_386SX"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "25",
+    "type": "CPU_386SX",
+    "rspeed": 25000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "33",
+    "type": "CPU_386SX",
+    "rspeed": 33333333,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_386SLC_IBM",
+  "manufacturer": "IBM",
+  "name": "386SLC",
+  "internal_name": "ibm386slc",
+  "types": [
+   "CPU_IBM386SLC"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "16",
+    "type": "CPU_IBM386SLC",
+    "rspeed": 16000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "20",
+    "type": "CPU_IBM386SLC",
+    "rspeed": 20000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "25",
+    "type": "CPU_IBM386SLC",
+    "rspeed": 25000000,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_386SX",
+  "manufacturer": "Cyrix",
+  "name": "Cx486SLC",
+  "internal_name": "cx486slc",
+  "types": [
+   "CPU_486SLC"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "20",
+    "type": "CPU_486SLC",
+    "rspeed": 20000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "25",
+    "type": "CPU_486SLC",
+    "rspeed": 25000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "33",
+    "type": "CPU_486SLC",
+    "rspeed": 33333333,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_386SX",
+  "manufacturer": "Cyrix",
+  "name": "Cx486SRx2",
+  "internal_name": "cx486srx2",
+  "types": [
+   "CPU_486SLC"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "32",
+    "type": "CPU_486SLC",
+    "rspeed": 32000000,
+    "multi": "2",
+    "flags": "0"
+   },
+   {
+    "name": "40",
+    "type": "CPU_486SLC",
+    "rspeed": 40000000,
+    "multi": "2",
+    "flags": "0"
+   },
+   {
+    "name": "50",
+    "type": "CPU_486SLC",
+    "rspeed": 50000000,
+    "multi": "2",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_486SLC_IBM",
+  "manufacturer": "IBM",
+  "name": "486SLC",
+  "internal_name": "ibm486slc",
+  "types": [
+   "CPU_IBM486SLC"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "33",
+    "type": "CPU_IBM486SLC",
+    "rspeed": 33333333,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_486SLC_IBM",
+  "manufacturer": "IBM",
+  "name": "486SLC2",
+  "internal_name": "ibm486slc2",
+  "types": [
+   "CPU_IBM486SLC"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "40",
+    "type": "CPU_IBM486SLC",
+    "rspeed": 40000000,
+    "multi": "2",
+    "flags": "0"
+   },
+   {
+    "name": "50",
+    "type": "CPU_IBM486SLC",
+    "rspeed": 50000000,
+    "multi": "2",
+    "flags": "0"
+   },
+   {
+    "name": "66",
+    "type": "CPU_IBM486SLC",
+    "rspeed": 66666666,
+    "multi": "2",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_486SLC_IBM",
+  "manufacturer": "IBM",
+  "name": "486SLC3",
+  "internal_name": "ibm486slc3",
+  "types": [
+   "CPU_IBM486SLC"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "60",
+    "type": "CPU_IBM486SLC",
+    "rspeed": 60000000,
+    "multi": "3",
+    "flags": "0"
+   },
+   {
+    "name": "75",
+    "type": "CPU_IBM486SLC",
+    "rspeed": 75000000,
+    "multi": "3",
+    "flags": "0"
+   },
+   {
+    "name": "100",
+    "type": "CPU_IBM486SLC",
+    "rspeed": 100000000,
+    "multi": "3",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_486BL",
+  "manufacturer": "IBM",
+  "name": "486BL2",
+  "internal_name": "ibm486bl2",
+  "types": [
+   "CPU_IBM486BL"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "50",
+    "type": "CPU_IBM486BL",
+    "rspeed": 50000000,
+    "multi": "2",
+    "flags": "0"
+   },
+   {
+    "name": "66",
+    "type": "CPU_IBM486BL",
+    "rspeed": 66666666,
+    "multi": "2",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_486BL",
+  "manufacturer": "IBM",
+  "name": "486BL3",
+  "internal_name": "ibm486bl3",
+  "types": [
+   "CPU_IBM486BL"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "75",
+    "type": "CPU_IBM486BL",
+    "rspeed": 75000000,
+    "multi": "3",
+    "flags": "0"
+   },
+   {
+    "name": "83.5",
+    "type": "CPU_IBM486BL",
+    "rspeed": 83500000,
+    "multi": "3",
+    "flags": "0"
+   },
+   {
+    "name": "100",
+    "type": "CPU_IBM486BL",
+    "rspeed": 100000000,
+    "multi": "3",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_386DX",
+  "manufacturer": "Cyrix",
+  "name": "Cx486DLC",
+  "internal_name": "cx486dlc",
+  "types": [
+   "CPU_486DLC"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "25",
+    "type": "CPU_486DLC",
+    "rspeed": 25000000,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "33",
+    "type": "CPU_486DLC",
+    "rspeed": 33333333,
+    "multi": "1",
+    "flags": "0"
+   },
+   {
+    "name": "40",
+    "type": "CPU_486DLC",
+    "rspeed": 40000000,
+    "multi": "1",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_386DX",
+  "manufacturer": "Cyrix",
+  "name": "Cx486DRx2",
+  "internal_name": "cx486drx2",
+  "types": [
+   "CPU_486DLC"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "32",
+    "type": "CPU_486DLC",
+    "rspeed": 32000000,
+    "multi": "2",
+    "flags": "0"
+   },
+   {
+    "name": "40",
+    "type": "CPU_486DLC",
+    "rspeed": 40000000,
+    "multi": "2",
+    "flags": "0"
+   },
+   {
+    "name": "50",
+    "type": "CPU_486DLC",
+    "rspeed": 50000000,
+    "multi": "2",
+    "flags": "0"
+   },
+   {
+    "name": "66",
+    "type": "CPU_486DLC",
+    "rspeed": 66666666,
+    "multi": "2",
+    "flags": "0"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET1",
+  "manufacturer": "Intel",
+  "name": "i486SX",
+  "internal_name": "i486sx",
+  "types": [
+   "CPU_i486SX"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "16",
+    "type": "CPU_i486SX",
+    "rspeed": 16000000,
+    "multi": "1",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "20",
+    "type": "CPU_i486SX",
+    "rspeed": 20000000,
+    "multi": "1",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "25",
+    "type": "CPU_i486SX",
+    "rspeed": 25000000,
+    "multi": "1",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "33",
+    "type": "CPU_i486SX",
+    "rspeed": 33333333,
+    "multi": "1",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET1",
+  "manufacturer": "Intel",
+  "name": "i486SX-S",
+  "internal_name": "i486sx_slenh",
+  "types": [
+   "CPU_i486SX_SLENH"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "25",
+    "type": "CPU_i486SX_SLENH",
+    "rspeed": 25000000,
+    "multi": "1",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "33",
+    "type": "CPU_i486SX_SLENH",
+    "rspeed": 33333333,
+    "multi": "1",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET1",
+  "manufacturer": "Intel",
+  "name": "i486SX2",
+  "internal_name": "i486sx2",
+  "types": [
+   "CPU_i486SX_SLENH"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "50",
+    "type": "CPU_i486SX_SLENH",
+    "rspeed": 50000000,
+    "multi": "2",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "66 (Q0569)",
+    "type": "CPU_i486SX_SLENH",
+    "rspeed": 66666666,
+    "multi": "2",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET1",
+  "manufacturer": "Intel",
+  "name": "i486DX",
+  "internal_name": "i486dx",
+  "types": [
+   "CPU_i486DX"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "25",
+    "type": "CPU_i486DX",
+    "rspeed": 25000000,
+    "multi": "1",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "33",
+    "type": "CPU_i486DX",
+    "rspeed": 33333333,
+    "multi": "1",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "50",
+    "type": "CPU_i486DX",
+    "rspeed": 50000000,
+    "multi": "1",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET1",
+  "manufacturer": "Intel",
+  "name": "i486DX-S",
+  "internal_name": "i486dx_slenh",
+  "types": [
+   "CPU_i486DX_SLENH"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "33",
+    "type": "CPU_i486DX_SLENH",
+    "rspeed": 33333333,
+    "multi": "1",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "50",
+    "type": "CPU_i486DX_SLENH",
+    "rspeed": 50000000,
+    "multi": "1",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET1",
+  "manufacturer": "Intel",
+  "name": "i486DX2",
+  "internal_name": "i486dx2",
+  "types": [
+   "CPU_i486DX"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "40",
+    "type": "CPU_i486DX",
+    "rspeed": 40000000,
+    "multi": "2",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "50",
+    "type": "CPU_i486DX",
+    "rspeed": 50000000,
+    "multi": "2",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "66",
+    "type": "CPU_i486DX",
+    "rspeed": 66666666,
+    "multi": "2",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET1",
+  "manufacturer": "Intel",
+  "name": "i486DX2-S",
+  "internal_name": "i486dx2_slenh",
+  "types": [
+   "CPU_i486DX_SLENH"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "40",
+    "type": "CPU_i486DX_SLENH",
+    "rspeed": 40000000,
+    "multi": "2",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "50",
+    "type": "CPU_i486DX_SLENH",
+    "rspeed": 50000000,
+    "multi": "2",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "66",
+    "type": "CPU_i486DX_SLENH",
+    "rspeed": 66666666,
+    "multi": "2",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET1 | CPU_PKG_SOCKET3_PC330",
+  "manufacturer": "Intel",
+  "name": "i486DX2 WB",
+  "internal_name": "i486dx2_pc330",
+  "types": [
+   "CPU_i486DX_SLENH"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "50",
+    "type": "CPU_i486DX_SLENH",
+    "rspeed": 50000000,
+    "multi": "2",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "66",
+    "type": "CPU_i486DX_SLENH",
+    "rspeed": 66666666,
+    "multi": "2",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET1 | CPU_PKG_SOCKET3_PC330",
+  "manufacturer": "Intel",
+  "name": "iDX4",
+  "internal_name": "idx4",
+  "types": [
+   "CPU_i486DX_SLENH"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "75",
+    "type": "CPU_i486DX_SLENH",
+    "rspeed": 75000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "100",
+    "type": "CPU_i486DX_SLENH",
+    "rspeed": 100000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET3 | CPU_PKG_SOCKET3_PC330",
+  "manufacturer": "Intel",
+  "name": "Pentium OverDrive (P24T)",
+  "internal_name": "pentium_p24t",
+  "types": [
+   "CPU_P24T"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "63",
+    "type": "CPU_P24T",
+    "rspeed": 62500000,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "83",
+    "type": "CPU_P24T",
+    "rspeed": 83333333,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET1",
+  "manufacturer": "AMD",
+  "name": "Am486SX",
+  "internal_name": "am486sx",
+  "types": [
+   "CPU_Am486SX"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "33",
+    "type": "CPU_Am486SX",
+    "rspeed": 33333333,
+    "multi": "1",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "40",
+    "type": "CPU_Am486SX",
+    "rspeed": 40000000,
+    "multi": "1",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET1",
+  "manufacturer": "AMD",
+  "name": "Am486SX2",
+  "internal_name": "am486sx2",
+  "types": [
+   "CPU_Am486SX"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "50",
+    "type": "CPU_Am486SX",
+    "rspeed": 50000000,
+    "multi": "2",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "66",
+    "type": "CPU_Am486SX",
+    "rspeed": 66666666,
+    "multi": "2",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET1",
+  "manufacturer": "AMD",
+  "name": "Am486DX",
+  "internal_name": "am486dx",
+  "types": [
+   "CPU_Am486DX"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "33",
+    "type": "CPU_Am486DX",
+    "rspeed": 33333333,
+    "multi": "1",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "40",
+    "type": "CPU_Am486DX",
+    "rspeed": 40000000,
+    "multi": "1",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET1",
+  "manufacturer": "AMD",
+  "name": "Am486DX2",
+  "internal_name": "am486dx2",
+  "types": [
+   "CPU_Am486DX"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "50",
+    "type": "CPU_Am486DX",
+    "rspeed": 50000000,
+    "multi": "2",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "66",
+    "type": "CPU_Am486DX",
+    "rspeed": 66666666,
+    "multi": "2",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "80",
+    "type": "CPU_Am486DX",
+    "rspeed": 80000000,
+    "multi": "2",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET1",
+  "manufacturer": "AMD",
+  "name": "Am486DXL",
+  "internal_name": "am486dxl",
+  "types": [
+   "CPU_Am486DXL"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "33",
+    "type": "CPU_Am486DXL",
+    "rspeed": 33333333,
+    "multi": "1",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "40",
+    "type": "CPU_Am486DXL",
+    "rspeed": 40000000,
+    "multi": "1",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET1",
+  "manufacturer": "AMD",
+  "name": "Am486DXL2",
+  "internal_name": "am486dxl2",
+  "types": [
+   "CPU_Am486DXL"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "50",
+    "type": "CPU_Am486DXL",
+    "rspeed": 50000000,
+    "multi": "2",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "66",
+    "type": "CPU_Am486DXL",
+    "rspeed": 66666666,
+    "multi": "2",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "80",
+    "type": "CPU_Am486DXL",
+    "rspeed": 80000000,
+    "multi": "2",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET3",
+  "manufacturer": "AMD",
+  "name": "Am486DX4",
+  "internal_name": "am486dx4",
+  "types": [
+   "CPU_Am486DX"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "75",
+    "type": "CPU_Am486DX",
+    "rspeed": 75000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "90",
+    "type": "CPU_Am486DX",
+    "rspeed": 90000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "100",
+    "type": "CPU_Am486DX",
+    "rspeed": 100000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "120",
+    "type": "CPU_Am486DX",
+    "rspeed": 120000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET3",
+  "manufacturer": "AMD",
+  "name": "Am486DX2 (Enhanced)",
+  "internal_name": "am486dx2_slenh",
+  "types": [
+   "CPU_ENH_Am486DX"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "66",
+    "type": "CPU_ENH_Am486DX",
+    "rspeed": 66666666,
+    "multi": "2",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "80",
+    "type": "CPU_ENH_Am486DX",
+    "rspeed": 80000000,
+    "multi": "2",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET3",
+  "manufacturer": "AMD",
+  "name": "Am486DX4 (Enhanced)",
+  "internal_name": "am486dx4_slenh",
+  "types": [
+   "CPU_ENH_Am486DX"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "75",
+    "type": "CPU_ENH_Am486DX",
+    "rspeed": 75000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "100",
+    "type": "CPU_ENH_Am486DX",
+    "rspeed": 100000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "120",
+    "type": "CPU_ENH_Am486DX",
+    "rspeed": 120000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET3",
+  "manufacturer": "AMD",
+  "name": "Am5x86",
+  "internal_name": "am5x86",
+  "types": [
+   "CPU_ENH_Am486DX"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "133 (P75)",
+    "type": "CPU_ENH_Am486DX",
+    "rspeed": 133333333,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "150 (P75+)",
+    "type": "CPU_ENH_Am486DX",
+    "rspeed": 150000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "160 (P90)",
+    "type": "CPU_ENH_Am486DX",
+    "rspeed": 160000000,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_OVERCLOCK"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET1",
+  "manufacturer": "Cyrix",
+  "name": "Cx486S",
+  "internal_name": "cx486s",
+  "types": [
+   "CPU_Cx486S"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "25",
+    "type": "CPU_Cx486S",
+    "rspeed": 25000000,
+    "multi": "1.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "33",
+    "type": "CPU_Cx486S",
+    "rspeed": 33333333,
+    "multi": "1.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "40",
+    "type": "CPU_Cx486S",
+    "rspeed": 40000000,
+    "multi": "1.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET1",
+  "manufacturer": "Cyrix",
+  "name": "Cx486DX",
+  "internal_name": "cx486dx",
+  "types": [
+   "CPU_Cx486DX"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "33",
+    "type": "CPU_Cx486DX",
+    "rspeed": 33333333,
+    "multi": "1.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "40",
+    "type": "CPU_Cx486DX",
+    "rspeed": 40000000,
+    "multi": "1.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET1",
+  "manufacturer": "Cyrix",
+  "name": "Cx486DX2",
+  "internal_name": "cx486dx2",
+  "types": [
+   "CPU_Cx486DX"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "50",
+    "type": "CPU_Cx486DX",
+    "rspeed": 50000000,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "66",
+    "type": "CPU_Cx486DX",
+    "rspeed": 66666666,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "80",
+    "type": "CPU_Cx486DX",
+    "rspeed": 80000000,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET3",
+  "manufacturer": "Cyrix",
+  "name": "Cx486DX4",
+  "internal_name": "cx486dx4",
+  "types": [
+   "CPU_Cx486DX"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "75",
+    "type": "CPU_Cx486DX",
+    "rspeed": 75000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "100",
+    "type": "CPU_Cx486DX",
+    "rspeed": 100000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET3",
+  "manufacturer": "Cyrix",
+  "name": "Cx5x86",
+  "internal_name": "cx5x86",
+  "types": [
+   "CPU_Cx5x86"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "80",
+    "type": "CPU_Cx5x86",
+    "rspeed": 80000000,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "100",
+    "type": "CPU_Cx5x86",
+    "rspeed": 100000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "120",
+    "type": "CPU_Cx5x86",
+    "rspeed": 120000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "133",
+    "type": "CPU_Cx5x86",
+    "rspeed": 133333333,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_STPC",
+  "manufacturer": "ST",
+  "name": "STPC-DX",
+  "internal_name": "stpc_dx",
+  "types": [
+   "CPU_STPC"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "66",
+    "type": "CPU_STPC",
+    "rspeed": 66666666,
+    "multi": "1.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "75",
+    "type": "CPU_STPC",
+    "rspeed": 75000000,
+    "multi": "1.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_STPC",
+  "manufacturer": "ST",
+  "name": "STPC-DX2",
+  "internal_name": "stpc_dx2",
+  "types": [
+   "CPU_STPC"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "133",
+    "type": "CPU_STPC",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET4",
+  "manufacturer": "Intel",
+  "name": "Pentium (P5)",
+  "internal_name": "pentium_p5",
+  "types": [
+   "CPU_PENTIUM"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "50 (Q0399)",
+    "type": "CPU_PENTIUM",
+    "rspeed": 50000000,
+    "multi": "1",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_SAMPLE"
+   },
+   {
+    "name": "60",
+    "type": "CPU_PENTIUM",
+    "rspeed": 60000000,
+    "multi": "1",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "66",
+    "type": "CPU_PENTIUM",
+    "rspeed": 66666666,
+    "multi": "1",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET4",
+  "manufacturer": "Intel",
+  "name": "Pentium OverDrive (P54C 5V)",
+  "internal_name": "pentium_p54c_od5v",
+  "types": [
+   "CPU_PENTIUM"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "100",
+    "type": "CPU_PENTIUM",
+    "rspeed": 100000000,
+    "multi": "2",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "120",
+    "type": "CPU_PENTIUM",
+    "rspeed": 120000000,
+    "multi": "2",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "133",
+    "type": "CPU_PENTIUM",
+    "rspeed": 133333333,
+    "multi": "2",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET5_7",
+  "manufacturer": "Intel",
+  "name": "Pentium (P54C)",
+  "internal_name": "pentium_p54c",
+  "types": [
+   "CPU_PENTIUM"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "75",
+    "type": "CPU_PENTIUM",
+    "rspeed": 75000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "90",
+    "type": "CPU_PENTIUM",
+    "rspeed": 90000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "100/50",
+    "type": "CPU_PENTIUM",
+    "rspeed": 100000000,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "100/66",
+    "type": "CPU_PENTIUM",
+    "rspeed": 100000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "120",
+    "type": "CPU_PENTIUM",
+    "rspeed": 120000000,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "133",
+    "type": "CPU_PENTIUM",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "150",
+    "type": "CPU_PENTIUM",
+    "rspeed": 150000000,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "166",
+    "type": "CPU_PENTIUM",
+    "rspeed": 166666666,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "200",
+    "type": "CPU_PENTIUM",
+    "rspeed": 200000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET5_7",
+  "manufacturer": "Intel",
+  "name": "Pentium MMX",
+  "internal_name": "pentium_p55c",
+  "types": [
+   "CPU_PENTIUMMMX"
+  ],
+  "features": "MMX",
+  "speeds": [
+   {
+    "name": "166",
+    "type": "CPU_PENTIUMMMX",
+    "rspeed": 166666666,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "200",
+    "type": "CPU_PENTIUMMMX",
+    "rspeed": 200000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "233",
+    "type": "CPU_PENTIUMMMX",
+    "rspeed": 233333333,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET5_7",
+  "manufacturer": "Intel",
+  "name": "Mobile Pentium MMX",
+  "internal_name": "pentium_tillamook",
+  "types": [
+   "CPU_PENTIUMMMX"
+  ],
+  "features": "MMX",
+  "speeds": [
+   {
+    "name": "120",
+    "type": "CPU_PENTIUMMMX",
+    "rspeed": 120000000,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "133",
+    "type": "CPU_PENTIUMMMX",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "150",
+    "type": "CPU_PENTIUMMMX",
+    "rspeed": 150000000,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "166",
+    "type": "CPU_PENTIUMMMX",
+    "rspeed": 166666666,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "200",
+    "type": "CPU_PENTIUMMMX",
+    "rspeed": 200000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "233",
+    "type": "CPU_PENTIUMMMX",
+    "rspeed": 233333333,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "266",
+    "type": "CPU_PENTIUMMMX",
+    "rspeed": 266666666,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "300",
+    "type": "CPU_PENTIUMMMX",
+    "rspeed": 300000000,
+    "multi": "4.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "400",
+    "type": "CPU_PENTIUMMMX",
+    "rspeed": 400000000,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_OVERCLOCK"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET5_7",
+  "manufacturer": "Intel",
+  "name": "Pentium OverDrive (P54C 3.3V)",
+  "internal_name": "pentium_p54c_od3v",
+  "types": [
+   "CPU_PENTIUM"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "125",
+    "type": "CPU_PENTIUM",
+    "rspeed": 125000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "150",
+    "type": "CPU_PENTIUM",
+    "rspeed": 150000000,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "166",
+    "type": "CPU_PENTIUM",
+    "rspeed": 166666666,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET5_7",
+  "manufacturer": "Intel",
+  "name": "Pentium OverDrive MMX",
+  "internal_name": "pentium_p55c_od",
+  "types": [
+   "CPU_PENTIUMMMX"
+  ],
+  "features": "MMX",
+  "speeds": [
+   {
+    "name": "75",
+    "type": "CPU_PENTIUMMMX",
+    "rspeed": 75000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "125",
+    "type": "CPU_PENTIUMMMX",
+    "rspeed": 125000000,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "150",
+    "type": "CPU_PENTIUMMMX",
+    "rspeed": 150000000,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "166",
+    "type": "CPU_PENTIUMMMX",
+    "rspeed": 166000000,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "180",
+    "type": "CPU_PENTIUMMMX",
+    "rspeed": 180000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "200",
+    "type": "CPU_PENTIUMMMX",
+    "rspeed": 200000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET5_7",
+  "manufacturer": "IDT",
+  "name": "WinChip",
+  "internal_name": "winchip",
+  "types": [
+   "CPU_WINCHIP"
+  ],
+  "features": "MMX",
+  "speeds": [
+   {
+    "name": "75",
+    "type": "CPU_WINCHIP",
+    "rspeed": 75000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "90",
+    "type": "CPU_WINCHIP",
+    "rspeed": 90000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "100",
+    "type": "CPU_WINCHIP",
+    "rspeed": 100000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "120",
+    "type": "CPU_WINCHIP",
+    "rspeed": 120000000,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "133",
+    "type": "CPU_WINCHIP",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "150",
+    "type": "CPU_WINCHIP",
+    "rspeed": 150000000,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "166",
+    "type": "CPU_WINCHIP",
+    "rspeed": 166666666,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "180",
+    "type": "CPU_WINCHIP",
+    "rspeed": 180000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "200",
+    "type": "CPU_WINCHIP",
+    "rspeed": 200000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "225",
+    "type": "CPU_WINCHIP",
+    "rspeed": 225000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "240",
+    "type": "CPU_WINCHIP",
+    "rspeed": 240000000,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET5_7",
+  "manufacturer": "IDT",
+  "name": "WinChip 2",
+  "internal_name": "winchip2",
+  "types": [
+   "CPU_WINCHIP2"
+  ],
+  "features": "3DNow! MMX",
+  "speeds": [
+   {
+    "name": "75",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 75000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "90",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 90000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "100",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 100000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "120",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 120000000,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "133",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "150",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 150000000,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "166",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 166666666,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "180",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 180000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "200",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 200000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "225",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 225000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "240",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 240000000,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "250",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 250000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET5_7",
+  "manufacturer": "IDT",
+  "name": "WinChip 2A",
+  "internal_name": "winchip2a",
+  "types": [
+   "CPU_WINCHIP2"
+  ],
+  "features": "3DNow! MMX",
+  "speeds": [
+   {
+    "name": "75",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 75000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "90",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 90000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "100",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 100000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "120",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 120000000,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "133",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "150",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 150000000,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "166",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 166666666,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "180",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 180000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "200",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 200000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "233",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 233333333,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "266",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 233333333,
+    "multi": "7.0/3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   },
+   {
+    "name": "300",
+    "type": "CPU_WINCHIP2",
+    "rspeed": 250000000,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET5_7",
+  "manufacturer": "AMD",
+  "name": "K5 (Model 0)",
+  "internal_name": "k5_ssa5",
+  "types": [
+   "CPU_K5"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "75 (PR75)",
+    "type": "CPU_K5",
+    "rspeed": 75000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "90 (PR90)",
+    "type": "CPU_K5",
+    "rspeed": 90000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "100 (PR100)",
+    "type": "CPU_K5",
+    "rspeed": 100000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET5_7",
+  "manufacturer": "AMD",
+  "name": "K5 (Model 1/2/3)",
+  "internal_name": "k5_5k86",
+  "types": [
+   "CPU_5K86"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "90 (PR120)",
+    "type": "CPU_5K86",
+    "rspeed": 90000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "100 (PR133)",
+    "type": "CPU_5K86",
+    "rspeed": 100000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "105 (PR150)",
+    "type": "CPU_5K86",
+    "rspeed": 105000000,
+    "multi": "1.75",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "116.7 (PR166)",
+    "type": "CPU_5K86",
+    "rspeed": 116666666,
+    "multi": "1.75",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "133 (PR200)",
+    "type": "CPU_5K86",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET5_7",
+  "manufacturer": "AMD",
+  "name": "K6 (Model 6)",
+  "internal_name": "k6_m6",
+  "types": [
+   "CPU_K6"
+  ],
+  "features": "MMX",
+  "speeds": [
+   {
+    "name": "66",
+    "type": "CPU_K6",
+    "rspeed": 66666666,
+    "multi": "1.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "100",
+    "type": "CPU_K6",
+    "rspeed": 100000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "133",
+    "type": "CPU_K6",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "166",
+    "type": "CPU_K6",
+    "rspeed": 166666666,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "200",
+    "type": "CPU_K6",
+    "rspeed": 200000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "233",
+    "type": "CPU_K6",
+    "rspeed": 233333333,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET5_7",
+  "manufacturer": "AMD",
+  "name": "K6 (Model 7)",
+  "internal_name": "k6_m7",
+  "types": [
+   "CPU_K6"
+  ],
+  "features": "MMX",
+  "speeds": [
+   {
+    "name": "100",
+    "type": "CPU_K6",
+    "rspeed": 100000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "133",
+    "type": "CPU_K6",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "166",
+    "type": "CPU_K6",
+    "rspeed": 166666666,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "200",
+    "type": "CPU_K6",
+    "rspeed": 200000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "233",
+    "type": "CPU_K6",
+    "rspeed": 233333333,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "266",
+    "type": "CPU_K6",
+    "rspeed": 266666666,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "300",
+    "type": "CPU_K6",
+    "rspeed": 300000000,
+    "multi": "4.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET5_7",
+  "manufacturer": "AMD",
+  "name": "K6-2",
+  "internal_name": "k6_2",
+  "types": [
+   "CPU_K6_2",
+   "CPU_K6_2C"
+  ],
+  "features": "3DNow! MMX",
+  "speeds": [
+   {
+    "name": "100",
+    "type": "CPU_K6_2",
+    "rspeed": 100000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "133",
+    "type": "CPU_K6_2",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "166",
+    "type": "CPU_K6_2",
+    "rspeed": 166666666,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "200",
+    "type": "CPU_K6_2",
+    "rspeed": 200000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "233",
+    "type": "CPU_K6_2",
+    "rspeed": 233333333,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "250",
+    "type": "CPU_K6_2",
+    "rspeed": 250000000,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "266",
+    "type": "CPU_K6_2",
+    "rspeed": 266666666,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "300",
+    "type": "CPU_K6_2",
+    "rspeed": 300000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "333/66",
+    "type": "CPU_K6_2",
+    "rspeed": 333333333,
+    "multi": "5.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "333/95",
+    "type": "CPU_K6_2",
+    "rspeed": 332500000,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "350",
+    "type": "CPU_K6_2C",
+    "rspeed": 350000000,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "366",
+    "type": "CPU_K6_2C",
+    "rspeed": 366666666,
+    "multi": "5.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "380",
+    "type": "CPU_K6_2C",
+    "rspeed": 380000000,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "400/66",
+    "type": "CPU_K6_2C",
+    "rspeed": 400000000,
+    "multi": "6.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "400/100",
+    "type": "CPU_K6_2C",
+    "rspeed": 400000000,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "450",
+    "type": "CPU_K6_2C",
+    "rspeed": 450000000,
+    "multi": "4.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "475",
+    "type": "CPU_K6_2C",
+    "rspeed": 475000000,
+    "multi": "5.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "500",
+    "type": "CPU_K6_2C",
+    "rspeed": 500000000,
+    "multi": "5.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "533",
+    "type": "CPU_K6_2C",
+    "rspeed": 533333333,
+    "multi": "5.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "550",
+    "type": "CPU_K6_2C",
+    "rspeed": 550000000,
+    "multi": "5.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "600",
+    "type": "CPU_K6_2C",
+    "rspeed": 600000000,
+    "multi": "6.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_OVERCLOCK"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET5_7",
+  "manufacturer": "AMD",
+  "name": "K6-2+",
+  "internal_name": "k6_2p",
+  "types": [
+   "CPU_K6_2P"
+  ],
+  "features": "3DNow! MMX",
+  "speeds": [
+   {
+    "name": "100",
+    "type": "CPU_K6_2P",
+    "rspeed": 100000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "133",
+    "type": "CPU_K6_2P",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "166",
+    "type": "CPU_K6_2P",
+    "rspeed": 166666666,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "200",
+    "type": "CPU_K6_2P",
+    "rspeed": 200000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "233",
+    "type": "CPU_K6_2P",
+    "rspeed": 233333333,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "266",
+    "type": "CPU_K6_2P",
+    "rspeed": 266666666,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "300",
+    "type": "CPU_K6_2P",
+    "rspeed": 300000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "333",
+    "type": "CPU_K6_2P",
+    "rspeed": 332500000,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "350",
+    "type": "CPU_K6_2P",
+    "rspeed": 350000000,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "366",
+    "type": "CPU_K6_2P",
+    "rspeed": 366666666,
+    "multi": "5.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "380",
+    "type": "CPU_K6_2P",
+    "rspeed": 380000000,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "400/66",
+    "type": "CPU_K6_2P",
+    "rspeed": 400000000,
+    "multi": "6.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "400/100",
+    "type": "CPU_K6_2P",
+    "rspeed": 400000000,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "450",
+    "type": "CPU_K6_2P",
+    "rspeed": 450000000,
+    "multi": "4.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "475",
+    "type": "CPU_K6_2P",
+    "rspeed": 475000000,
+    "multi": "5.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "500",
+    "type": "CPU_K6_2P",
+    "rspeed": 500000000,
+    "multi": "5.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "533",
+    "type": "CPU_K6_2P",
+    "rspeed": 533333333,
+    "multi": "5.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "550",
+    "type": "CPU_K6_2P",
+    "rspeed": 550000000,
+    "multi": "5.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "570",
+    "type": "CPU_K6_2P",
+    "rspeed": 570000000,
+    "multi": "6.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET5_7",
+  "manufacturer": "AMD",
+  "name": "K6-III",
+  "internal_name": "k6_3",
+  "types": [
+   "CPU_K6_3"
+  ],
+  "features": "3DNow! MMX",
+  "speeds": [
+   {
+    "name": "100",
+    "type": "CPU_K6_3",
+    "rspeed": 100000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "133",
+    "type": "CPU_K6_3",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "166",
+    "type": "CPU_K6_3",
+    "rspeed": 166666666,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "200",
+    "type": "CPU_K6_3",
+    "rspeed": 200000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "233",
+    "type": "CPU_K6_3",
+    "rspeed": 233333333,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "266",
+    "type": "CPU_K6_3",
+    "rspeed": 266666666,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "300",
+    "type": "CPU_K6_3",
+    "rspeed": 300000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "333",
+    "type": "CPU_K6_3",
+    "rspeed": 332500000,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "350",
+    "type": "CPU_K6_3",
+    "rspeed": 350000000,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "366",
+    "type": "CPU_K6_3",
+    "rspeed": 366666666,
+    "multi": "5.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "380",
+    "type": "CPU_K6_3",
+    "rspeed": 380000000,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "400",
+    "type": "CPU_K6_3",
+    "rspeed": 400000000,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "450",
+    "type": "CPU_K6_3",
+    "rspeed": 450000000,
+    "multi": "4.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET5_7",
+  "manufacturer": "AMD",
+  "name": "K6-III+",
+  "internal_name": "k6_3p",
+  "types": [
+   "CPU_K6_3P"
+  ],
+  "features": "3DNow! MMX",
+  "speeds": [
+   {
+    "name": "100",
+    "type": "CPU_K6_3P",
+    "rspeed": 100000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "133",
+    "type": "CPU_K6_3P",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "166",
+    "type": "CPU_K6_3P",
+    "rspeed": 166666666,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "200",
+    "type": "CPU_K6_3P",
+    "rspeed": 200000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "233",
+    "type": "CPU_K6_3P",
+    "rspeed": 233333333,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "266",
+    "type": "CPU_K6_3P",
+    "rspeed": 266666666,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "300",
+    "type": "CPU_K6_3P",
+    "rspeed": 300000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "333",
+    "type": "CPU_K6_3P",
+    "rspeed": 332500000,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "350",
+    "type": "CPU_K6_3P",
+    "rspeed": 350000000,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "366",
+    "type": "CPU_K6_3P",
+    "rspeed": 366666666,
+    "multi": "5.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "380",
+    "type": "CPU_K6_3P",
+    "rspeed": 380000000,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "400",
+    "type": "CPU_K6_3P",
+    "rspeed": 400000000,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "450",
+    "type": "CPU_K6_3P",
+    "rspeed": 450000000,
+    "multi": "4.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "475",
+    "type": "CPU_K6_3P",
+    "rspeed": 475000000,
+    "multi": "5.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "500",
+    "type": "CPU_K6_3P",
+    "rspeed": 500000000,
+    "multi": "5.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "550",
+    "type": "CPU_K6_3P",
+    "rspeed": 550000000,
+    "multi": "5.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET5_7",
+  "manufacturer": "Cyrix",
+  "name": "Cx6x86",
+  "internal_name": "cx6x86",
+  "types": [
+   "CPU_Cx6x86"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "80 (PR90+)",
+    "type": "CPU_Cx6x86",
+    "rspeed": 80000000,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "100 (PR120+)",
+    "type": "CPU_Cx6x86",
+    "rspeed": 100000000,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "110 (PR133+)",
+    "type": "CPU_Cx6x86",
+    "rspeed": 110000000,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "120 (PR150+)",
+    "type": "CPU_Cx6x86",
+    "rspeed": 120000000,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "133 (PR166+)",
+    "type": "CPU_Cx6x86",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "150 (PR200+)",
+    "type": "CPU_Cx6x86",
+    "rspeed": 150000000,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET5_7",
+  "manufacturer": "Cyrix",
+  "name": "Cx6x86L",
+  "internal_name": "cx6x86l",
+  "types": [
+   "CPU_Cx6x86L"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "110 (PR133+)",
+    "type": "CPU_Cx6x86L",
+    "rspeed": 110000000,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "120 (PR150+)",
+    "type": "CPU_Cx6x86L",
+    "rspeed": 120000000,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "133 (PR166+)",
+    "type": "CPU_Cx6x86L",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "150 (PR200+)",
+    "type": "CPU_Cx6x86L",
+    "rspeed": 150000000,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET5_7",
+  "manufacturer": "Cyrix",
+  "name": "Cx6x86MX",
+  "internal_name": "cx6x86mx",
+  "types": [
+   "CPU_Cx6x86MX"
+  ],
+  "features": "MMX",
+  "speeds": [
+   {
+    "name": "133 (PR166)",
+    "type": "CPU_Cx6x86MX",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "166 (PR200)",
+    "type": "CPU_Cx6x86MX",
+    "rspeed": 166666666,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "187.5 (PR233)",
+    "type": "CPU_Cx6x86MX",
+    "rspeed": 187500000,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "208.3 (PR266)",
+    "type": "CPU_Cx6x86MX",
+    "rspeed": 208333333,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_GXM",
+  "manufacturer": "Cyrix",
+  "name": "MediaGX MMX",
+  "internal_name": "mediagxm",
+  "types": [
+   "CPU_CxGX1"
+  ],
+  "features": "MMX",
+  "speeds": [
+   {
+    "name": "166",
+    "type": "CPU_CxGX1",
+    "rspeed": 166666666,
+    "multi": "5.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "180",
+    "type": "CPU_CxGX1",
+    "rspeed": 180000000,
+    "multi": "6.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "200",
+    "type": "CPU_CxGX1",
+    "rspeed": 200000000,
+    "multi": "6.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "233",
+    "type": "CPU_CxGX1",
+    "rspeed": 233333333,
+    "multi": "7.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "266",
+    "type": "CPU_CxGX1",
+    "rspeed": 266666666,
+    "multi": "8.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET5_7",
+  "manufacturer": "Cyrix",
+  "name": "MII",
+  "internal_name": "mii",
+  "types": [
+   "CPU_Cx6x86MX"
+  ],
+  "features": "MMX",
+  "speeds": [
+   {
+    "name": "IBM 133 (PR166)",
+    "type": "CPU_Cx6x86MX",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "166 (PR200)",
+    "type": "CPU_Cx6x86MX",
+    "rspeed": 166666666,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "187.5 (PR233)",
+    "type": "CPU_Cx6x86MX",
+    "rspeed": 187500000,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "208.3 (PR266)",
+    "type": "CPU_Cx6x86MX",
+    "rspeed": 208333333,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "233 (PR300)",
+    "type": "CPU_Cx6x86MX",
+    "rspeed": 233333333,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "250/83 (PR333)",
+    "type": "CPU_Cx6x86MX",
+    "rspeed": 250000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "250/100 (PR366)",
+    "type": "CPU_Cx6x86MX",
+    "rspeed": 250000000,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "270 (PR350)",
+    "type": "CPU_Cx6x86MX",
+    "rspeed": 270000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "285 (PR400)",
+    "type": "CPU_Cx6x86MX",
+    "rspeed": 285000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "300 (PR433)",
+    "type": "CPU_Cx6x86MX",
+    "rspeed": 300000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET8",
+  "manufacturer": "Intel",
+  "name": "Pentium Pro",
+  "internal_name": "pentiumpro",
+  "types": [
+   "CPU_PENTIUMPRO"
+  ],
+  "features": "",
+  "speeds": [
+   {
+    "name": "60",
+    "type": "CPU_PENTIUMPRO",
+    "rspeed": 60000000,
+    "multi": "1.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "66",
+    "type": "CPU_PENTIUMPRO",
+    "rspeed": 66666666,
+    "multi": "1.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "90",
+    "type": "CPU_PENTIUMPRO",
+    "rspeed": 90000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "100",
+    "type": "CPU_PENTIUMPRO",
+    "rspeed": 100000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "120",
+    "type": "CPU_PENTIUMPRO",
+    "rspeed": 120000000,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "133",
+    "type": "CPU_PENTIUMPRO",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "150",
+    "type": "CPU_PENTIUMPRO",
+    "rspeed": 150000000,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "166",
+    "type": "CPU_PENTIUMPRO",
+    "rspeed": 166666666,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "180",
+    "type": "CPU_PENTIUMPRO",
+    "rspeed": 180000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "200",
+    "type": "CPU_PENTIUMPRO",
+    "rspeed": 200000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET8",
+  "manufacturer": "Intel",
+  "name": "Pentium II OverDrive",
+  "internal_name": "pentium2_od",
+  "types": [
+   "CPU_PENTIUM2D"
+  ],
+  "features": "MMX",
+  "speeds": [
+   {
+    "name": "66",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 66666666,
+    "multi": "1.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "100",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 100000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "133",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "166",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 166666666,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "200",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 200000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "233",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 233333333,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "266",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 266666666,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "300",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 300000000,
+    "multi": "5.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "333",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 333333333,
+    "multi": "5.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SLOT1",
+  "manufacturer": "Intel",
+  "name": "Pentium II (Klamath)",
+  "internal_name": "pentium2_klamath",
+  "types": [
+   "CPU_PENTIUM2"
+  ],
+  "features": "MMX",
+  "speeds": [
+   {
+    "name": "66",
+    "type": "CPU_PENTIUM2",
+    "rspeed": 66666666,
+    "multi": "1.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "100",
+    "type": "CPU_PENTIUM2",
+    "rspeed": 100000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "133",
+    "type": "CPU_PENTIUM2",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "166",
+    "type": "CPU_PENTIUM2",
+    "rspeed": 166666666,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "200",
+    "type": "CPU_PENTIUM2",
+    "rspeed": 200000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "233",
+    "type": "CPU_PENTIUM2",
+    "rspeed": 233333333,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "266",
+    "type": "CPU_PENTIUM2",
+    "rspeed": 266666666,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "300",
+    "type": "CPU_PENTIUM2",
+    "rspeed": 300000000,
+    "multi": "4.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SLOT1",
+  "manufacturer": "Intel",
+  "name": "Pentium II (Deschutes)",
+  "internal_name": "pentium2_deschutes",
+  "types": [
+   "CPU_PENTIUM2D"
+  ],
+  "features": "MMX",
+  "speeds": [
+   {
+    "name": "66",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 66666666,
+    "multi": "1.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "100",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 100000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "133",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "166",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 166666666,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "200",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 200000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "233",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 233333333,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "266",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 266666666,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "300",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 300000000,
+    "multi": "4.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "333",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 333333333,
+    "multi": "5.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "350",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 350000000,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "400",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 400000000,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "450",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 450000000,
+    "multi": "4.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SLOT1",
+  "manufacturer": "Intel",
+  "name": "Celeron (Covington)",
+  "internal_name": "celeron_covington",
+  "types": [
+   "CPU_PENTIUM2D"
+  ],
+  "features": "MMX",
+  "speeds": [
+   {
+    "name": "66",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 66666666,
+    "multi": "1.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "100",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 100000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "133",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "166",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 166666666,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "200",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 200000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "233",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 233333333,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "266",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 266666666,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "300",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 300000000,
+    "multi": "4.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SLOT2",
+  "manufacturer": "Intel",
+  "name": "Pentium II Xeon",
+  "internal_name": "pentium2_xeon",
+  "types": [
+   "CPU_PENTIUM2D"
+  ],
+  "features": "MMX",
+  "speeds": [
+   {
+    "name": "100",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 100000000,
+    "multi": "1.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "150",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 150000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "200",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 200000000,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "250",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 250000000,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "300",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 300000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "350",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 350000000,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "400",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 400000000,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   },
+   {
+    "name": "450",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 450000000,
+    "multi": "4.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET370",
+  "manufacturer": "Intel",
+  "name": "Celeron (Mendocino)",
+  "internal_name": "celeron_mendocino",
+  "types": [
+   "CPU_PENTIUM2D"
+  ],
+  "features": "MMX",
+  "speeds": [
+   {
+    "name": "66",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 66666666,
+    "multi": "1.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "100",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 100000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "133",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "166",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 166666666,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "200",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 200000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "233",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 233333333,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "266",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 266666666,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "300A",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 300000000,
+    "multi": "4.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "333",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 333333333,
+    "multi": "5.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "366",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 366666666,
+    "multi": "5.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "400",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 400000000,
+    "multi": "6.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "433",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 433333333,
+    "multi": "6.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "450A",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 450000000,
+    "multi": "4.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_OVERCLOCK"
+   },
+   {
+    "name": "466",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 466666666,
+    "multi": "7.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "500",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 500000000,
+    "multi": "7.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "533",
+    "type": "CPU_PENTIUM2D",
+    "rspeed": 533333333,
+    "multi": "8.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_REQUIRES_DYNAREC | CPU_FIXED_MULTIPLIER"
+   }
+  ]
+ },
+ {
+  "package": "CPU_PKG_SOCKET370",
+  "manufacturer": "VIA",
+  "name": "Cyrix III (Samuel)",
+  "internal_name": "c3_samuel",
+  "types": [
+   "CPU_CYRIX3S"
+  ],
+  "features": "3DNow! MMX",
+  "speeds": [
+   {
+    "name": "66",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 66666666,
+    "multi": "1.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "100",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 100000000,
+    "multi": "1.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "133",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 133333333,
+    "multi": "2.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "166",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 166666666,
+    "multi": "2.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "200",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 200000000,
+    "multi": "3.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "233",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 233333333,
+    "multi": "3.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "266",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 266666666,
+    "multi": "4.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "300",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 300000000,
+    "multi": "4.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "333",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 333333333,
+    "multi": "5.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "366",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 366666666,
+    "multi": "5.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "400",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 400000000,
+    "multi": "6.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "433",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 433333333,
+    "multi": "6.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "450",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 450000000,
+    "multi": "4.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "466",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 466666666,
+    "multi": "6.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "500",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 500000000,
+    "multi": "5.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "533",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 533333333,
+    "multi": "8.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER | CPU_UNDERCLOCK"
+   },
+   {
+    "name": "550",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 550000000,
+    "multi": "5.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "600/100",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 600000000,
+    "multi": "6.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "600/133",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 600000000,
+    "multi": "4.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "650",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 650000000,
+    "multi": "6.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "667",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 666666667,
+    "multi": "5.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "700",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 700000000,
+    "multi": "7.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "733",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 733333333,
+    "multi": "5.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "750",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 750000000,
+    "multi": "7.5",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "800/100",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 800000000,
+    "multi": "8.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER"
+   },
+   {
+    "name": "800/133",
+    "type": "CPU_CYRIX3S",
+    "rspeed": 800000000,
+    "multi": "6.0",
+    "flags": "CPU_SUPPORTS_DYNAREC | CPU_FIXED_MULTIPLIER"
+   }
+  ]
+ }
+]

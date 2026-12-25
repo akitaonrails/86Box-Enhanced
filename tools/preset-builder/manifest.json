@@ -1,0 +1,1120 @@
+{
+  "_doc": "Every input the builder uses. 'official' items are downloaded by tools/fetch.py from their publisher. 'archive' items are downloaded by tools/fetch.py from the Internet Archive, file by file: each file is pinned by the md5 archive.org lists in https://archive.org/metadata/<item> and by the sha256 recorded the first time a copy was verified (fetch.py status --record), so a changed or re-uploaded item is refused instead of used. 'page' is the WinWorld page of the same release, for reference only: WinWorld's robots.txt forbids automated downloads, so nothing is ever fetched from it. A 'manual' item is downloaded by hand from its page into downloads/<id>/. Product keys are never in this file: an item with 'key_source' needs its key in <root>/keys.json ({\"<id>\": \"<key>\"}), copied from where key_source says.",
+  "emulator": {
+    "repo": "86Box-Enhanced fork (local checkout)",
+    "commit": "0a2cc0a85ea75dad8f1b968011f88505a97e13f5",
+    "cmake": [
+      "--preset",
+      "regular",
+      "-DAUTOMATION=ON",
+      "-DRTMIDI=OFF",
+      "-DCMAKE_BUILD_TYPE=Release"
+    ],
+    "note": "branch builder-emulator: master plus fix-banshee-unknown-read (Voodoo3 BIOS setup crash) and intel-flash-data-blocks (flash files of just the BIOS settings, as tools/bios_nvr.py cuts them)"
+  },
+  "roms": {
+    "id": "roms",
+    "kind": "official",
+    "url": "https://github.com/86Box/roms/archive/cf24343a01526ca08f499fba351380bfa48e1bb2.tar.gz",
+    "file": "roms-cf24343a.tar.gz",
+    "sha256": "2a06ab387b4afa4cc07a8373d5f337b4101eda18fde91fea4a8d9bca1150cfea",
+    "extract": "strip1",
+    "dest": "roms",
+    "version": "master cf24343a01526ca08f499fba351380bfa48e1bb2 (2026-12-22)",
+    "note": "The v6.0 release lacks ROMs this 86Box needs (e.g. bp6, fic4386vcv, Voodoo AGP), so a master commit is pinned. Files in roms-extra/ (ROMs no public set carries, e.g. the Roland MT-32's, added by hand) are copied in after every unpack.",
+    "overlay": "roms-extra"
+  },
+  "media": [
+    {
+      "id": "freedos",
+      "os": "freedos",
+      "kind": "official",
+      "url": "https://download.freedos.org/1.4/FD14-FloppyEdition.zip",
+      "file": "FD14-FloppyEdition.zip",
+      "sha256": "45b1fa7c52dd996c3bfa5e352ffcd410781b952a6ad629f15a4c9ec4bbaefc5a",
+      "extract": "zip",
+      "license": "GPL and other free licenses"
+    },
+    {
+      "id": "gem",
+      "os": "gem",
+      "kind": "official",
+      "url": "https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/1.4/gui/opengem.zip",
+      "file": "opengem.zip",
+      "sha256": "148836915236a0f3d9fbcd0dacb2375cf933ea9a4b844f15f9de7fee2c732231",
+      "extract": "zip",
+      "license": "GPL (FreeGEM / OpenGEM release 6, from the FreeDOS 1.4 package repository)"
+    },
+    {
+      "id": "ctmouse19",
+      "os": "gem",
+      "kind": "official",
+      "url": "https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/dos/cutemouse/1.9/ctmous19.zip",
+      "file": "ctmous19.zip",
+      "sha256": "fd54371ea41be20ef092f29c68abe112324a074a2e09e57289988869236f57bf",
+      "extract": "zip",
+      "license": "GPL",
+      "note": "CuteMouse 1.9 (2002), for 8086 machines: the 2.1b4 in FreeDOS 1.4 and OpenGEM hangs an 8088/8086 once resident"
+    },
+    {
+      "id": "ctmouse21",
+      "os": "dos",
+      "kind": "official",
+      "url": "https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/1.4/base/ctmouse.zip",
+      "file": "ctmouse.zip",
+      "sha256": "fd47069fb3d9559604dcaef34ca4f3705a7f2f2cff3e4b205e361b79f10a8200",
+      "extract": "zip",
+      "license": "GPL 2",
+      "note": "CuteMouse 2.1b4, the mouse driver added to DOS masters on 286 and later machines"
+    },
+    {
+      "id": "crynwr",
+      "os": "dos",
+      "kind": "official",
+      "url": "https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/1.4/net/crynwr.zip",
+      "file": "crynwr.zip",
+      "sha256": "b5761639a1bf4ad4fa93bfa4643ca62ae46d08412c78d45ae1b5e10d91d0b9c8",
+      "extract": "zip",
+      "license": "open source (Crynwr packet driver collection)",
+      "note": "Crynwr packet drivers 2006-09-02c: NE2000, PCNTPK (AMD PCnet), 3C503, for the DOS masters' networking"
+    },
+    {
+      "id": "ps2-reference",
+      "os": "bios",
+      "kind": "archive",
+      "note": "IBM PS/2 Reference Diskettes, for lib/bios_ps2.py's automatic configuration of the Micro Channel presets. ref-50-60.img: the Model 50/60 disk patched by 86Box's TC1995 against the 164 memory error the original gives under emulation (86Box issues #3726, #4782); it also holds @611F.ADF, the NetWorth EtherNext/MC network adapter's description file. ref-70-80.img: the Model 70/80 disk v1.11 (91F8754), unmodified; the builder adds @611F.ADF from the other disk to a copy of it.",
+      "page": "https://archive.org/details/rf5060a",
+      "license": "IBM system software, redistributed by archive.org",
+      "files": [
+        {
+          "url": "https://archive.org/download/rf5060a/rf5060a.img",
+          "as": "ref-50-60.img",
+          "md5": "1546d5b6fc954e4b7226ddfc8f8da936",
+          "size": 1474560,
+          "sha256": "4e918e53ee5bde94a355349361db31ebe83e4f56c7cfa2e5ac17446309a0b947"
+        },
+        {
+          "url": "https://archive.org/download/ibm_ps2model7080referencediskette_v111_91f8754/IBM%20PS2%20Model%2070-80%20Reference%20Diskette%20v1.11%20%2891F8754%29%28IBM%20Corporation%29%281990%29%20%5B%21%5D.img",
+          "as": "ref-70-80.img",
+          "md5": "7227e666bf4e0aead57f699c48450565",
+          "size": 1474560,
+          "sha256": "dba1d14c17a5b0fed2a53dfbd4cc222364c3d251090a5439cc2d977fe0abc77e"
+        }
+      ]
+    },
+    {
+      "id": "e100pkt",
+      "os": "dos",
+      "kind": "official",
+      "url": "https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/1.4/net/e100pkt.zip",
+      "file": "e100pkt.zip",
+      "sha256": "901a0df1111bc0eceec57894e6d20e44c5f5653e96ab7c368f94c6bd36dc8a21",
+      "extract": "zip",
+      "license": "see package",
+      "note": "Intel 8255x (EtherExpress PRO/100) packet driver, for boards with an onboard Intel NIC"
+    },
+    {
+      "id": "mtcp",
+      "os": "dos",
+      "kind": "official",
+      "url": "https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/1.4/net/mtcp.zip",
+      "file": "mtcp.zip",
+      "sha256": "087ae50048004a8fd23f26f3e3a1bac7985107d1912e9244cf5ec0488432aedc",
+      "extract": "zip",
+      "license": "GPL 3",
+      "note": "mTCP 2025-01-10: DHCP at boot, and PING, TELNET, FTP, HTGET in C:\\\\NET on the DOS masters"
+    },
+    {
+      "id": "freebsd-351-iso",
+      "os": "freebsd-90s",
+      "kind": "official",
+      "url": "http://ftp-archive.freebsd.org/pub/FreeBSD-Archive/old-releases/i386/ISO-IMAGES/3.5.1/3.5.1-install.iso",
+      "file": "3.5.1-install.iso",
+      "sha256": "d63809bc0a318e4356819fe2bbfae315abd088bf49eef94693b7412591a05f3e",
+      "extract": "copy",
+      "license": "BSD",
+      "note": "FreeBSD 3.5.1 install CD"
+    },
+    {
+      "id": "freebsd-351-kern",
+      "os": "freebsd-90s",
+      "kind": "official",
+      "url": "http://ftp-archive.freebsd.org/pub/FreeBSD-Archive/old-releases/i386/3.5.1-RELEASE/floppies/kern.flp",
+      "file": "kern.flp",
+      "sha256": "3cd9be29283edab5def3199a864b1f606d0f92d853354a2ad09088f287a2d4f6",
+      "extract": "copy",
+      "license": "BSD",
+      "note": "FreeBSD 3.5.1 boot floppy (the CD's own boot image needs a BIOS that boots CDs)"
+    },
+    {
+      "id": "freebsd-351-mfsroot",
+      "os": "freebsd-90s",
+      "kind": "official",
+      "url": "http://ftp-archive.freebsd.org/pub/FreeBSD-Archive/old-releases/i386/3.5.1-RELEASE/floppies/mfsroot.flp",
+      "file": "mfsroot.flp",
+      "sha256": "505c4283072f7f0321389644c40731ccacfd782fe112d7312f25282fb3c9d72b",
+      "extract": "copy",
+      "license": "BSD",
+      "note": "FreeBSD 3.5.1 second floppy (the installer's root file system)"
+    },
+    {
+      "id": "pcdos-100",
+      "os": "pcdos-100",
+      "kind": "archive",
+      "note": "IBM PC DOS 1.00, 5.25\" 160 KB",
+      "page": "https://winworldpc.com/product/pc-dos/1x",
+      "files": [
+        {
+          "url": "https://archive.org/download/ibm-pc-dos-1.00-5.25-160k.-7z/IBM%20PC-DOS%201.00%20%285.25-160k%29.7z",
+          "md5": "07cf3787b3a4166edc7e16b1aaad725a",
+          "size": 3237626,
+          "sha256": "7187788b8c1e4f441428e81785134d433a014f7bd1252fd9f1417a9a55dfe65d",
+          "extract": "7z",
+          "keep": [
+            "*/images/raw/*"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pcdos-110",
+      "os": "pcdos-110",
+      "kind": "archive",
+      "note": "IBM PC DOS 1.10, 5.25\"",
+      "page": "https://winworldpc.com/product/pc-dos/1x",
+      "files": [
+        {
+          "url": "https://archive.org/download/ibm-pc-dos-1.10-5.25-160k.-7z/IBM%20PC-DOS%201.10%20%285.25-160k%29.7z",
+          "md5": "f4d0eec447eec9bb9fa32cc7edb423ef",
+          "size": 2934435,
+          "sha256": "785d0863245e022f06567be5025ed9d3bdda6844ca05a35e57c15f27a39152a1",
+          "extract": "7z",
+          "keep": [
+            "*/images/raw/*"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pcdos-200",
+      "os": "pcdos-200",
+      "kind": "archive",
+      "note": "IBM PC DOS 2.00, 5.25\" 360 KB",
+      "page": "https://winworldpc.com/product/pc-dos/2x",
+      "files": [
+        {
+          "url": "https://archive.org/download/ibm-pc-dos-2.00-5.25.-7z/IBM%20PC-DOS%202.00%20%285.25%29.7z",
+          "md5": "fc704e7090d9bdf81af2bd717e5a9de9",
+          "size": 3382112,
+          "sha256": "b47dff3322cd926e149521d5ce4d1e9246e0fc18291f1e8fc5d675ade8f9e351",
+          "extract": "7z",
+          "keep": [
+            "*.img"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pcdos-330",
+      "os": "pcdos-330",
+      "kind": "archive",
+      "note": "IBM PC DOS 3.30, 3.5\" 720 KB",
+      "page": "https://winworldpc.com/product/pc-dos/3x",
+      "files": [
+        {
+          "url": "https://archive.org/download/ibm-pc-dos-3.30-3.5.-7z/IBM%20PC-DOS%203.30%20%283.5%29.7z",
+          "md5": "d2d2b396237ca9fbf98764628c41754a",
+          "size": 230814,
+          "sha256": "f61669d5f2e2ad14da32aec80a616a314a7bdfcb56867d983af04bdef495816c",
+          "extract": "7z"
+        }
+      ]
+    },
+    {
+      "id": "msdos-330",
+      "os": "msdos-330",
+      "kind": "archive",
+      "note": "MS-DOS 3.30 OEM, two 5.25\" 360 KB disks",
+      "page": "https://winworldpc.com/product/ms-dos/3x",
+      "files": [
+        {
+          "url": "https://archive.org/download/msdos3.30/MS-DOS%203.30%20Disk%201.img",
+          "md5": "fca4b857b99609eccb78c7772533ecd8",
+          "size": 368640,
+          "sha256": "2606dbd63817ef36f225eeb539bad07a672a62bb5c2c7f254bddf8535d579381"
+        },
+        {
+          "url": "https://archive.org/download/msdos3.30/MS-DOS%203.30%20Disk%202.img",
+          "md5": "100e071754e4c1a4bf43464579a2355a",
+          "size": 368640,
+          "sha256": "10ec20396eb055dd9c33fa6588bbf6c8343f307fadd7a4630cd4b5bcb411f2e9"
+        }
+      ]
+    },
+    {
+      "id": "msdos-500",
+      "os": "msdos-500",
+      "kind": "archive",
+      "note": "MS-DOS 5.00, three 3.5\" 720 KB disks",
+      "page": "https://winworldpc.com/product/ms-dos/50",
+      "files": [
+        {
+          "url": "https://archive.org/download/ms-dos-5.0/Disc01.IMA",
+          "md5": "53fc29c0cd76848b0a9d056407cb7b3b",
+          "size": 737280,
+          "sha256": "aa294af1e066dae0bf2fd5ad118ad1eb585cb84909bf9d875118234f51b8b008"
+        },
+        {
+          "url": "https://archive.org/download/ms-dos-5.0/Disc02.IMA",
+          "md5": "a01fe3a39663e9062869a35d2f104647",
+          "size": 737280,
+          "sha256": "b5cb3040171cca61953f755f8efe4d1c968d24d976d8907e0091f3a711045d0a"
+        },
+        {
+          "url": "https://archive.org/download/ms-dos-5.0/Disc03.IMA",
+          "md5": "e4e83e6315666b4a56887dc4f95f0668",
+          "size": 737280,
+          "sha256": "16a43445a8113032a9fa4a007d301efe7602aa2e0dc5fabd2132007aec7e53f8"
+        }
+      ]
+    },
+    {
+      "id": "msdos-622",
+      "os": "msdos-622",
+      "kind": "archive",
+      "note": "MS-DOS 6.22, three 3.5\" 1.44 MB disks",
+      "page": "https://winworldpc.com/product/ms-dos/622",
+      "files": [
+        {
+          "url": "https://archive.org/download/ms-dos-6.22-with-cd-rom-driver.ver.6.22.english/MS-DOS%206.22%20with%20CD-ROM%20Driver.ver.6.22.English/Disk%201%20-%20Setup%20-%201.44mb.img",
+          "md5": "2cbec49c68a11ec06188e23737ab4824",
+          "size": 1474560,
+          "sha256": "b88030401122d234ea6aafba3cfed7de2b7b1782700a67be5498edca6f9fec5d"
+        },
+        {
+          "url": "https://archive.org/download/ms-dos-6.22-with-cd-rom-driver.ver.6.22.english/MS-DOS%206.22%20with%20CD-ROM%20Driver.ver.6.22.English/Disk%202%20-%201.44mb.img",
+          "md5": "2dd8d4b0f47e2c5aa92b7ffd5ae996c2",
+          "size": 1474560,
+          "sha256": "e1d48a415495a17d65316d5328a91d7df0910fb1e42b0b07e7dbf8a4b4df305a"
+        },
+        {
+          "url": "https://archive.org/download/ms-dos-6.22-with-cd-rom-driver.ver.6.22.english/MS-DOS%206.22%20with%20CD-ROM%20Driver.ver.6.22.English/Disk%203%20-%201.45mb.img",
+          "md5": "c41dca1ec654b231c97c576e05035b4b",
+          "size": 1474560,
+          "sha256": "52a3b4e7f5973c38f2517dbb20426bf5c8bd62f202e84a85d3d7283401d5e63c"
+        }
+      ]
+    },
+    {
+      "id": "pcdos-2000",
+      "os": "pcdos-2000",
+      "kind": "archive",
+      "note": "IBM PC DOS 2000, six 3.5\" 1.44 MB disks as raw images (the ibm-pcdos2k item's are LoadDskF-compressed, which 86Box can't read)",
+      "page": "https://winworldpc.com/product/pc-dos/2000",
+      "files": [
+        {
+          "url": "https://archive.org/download/pc-dos-2000/PC-DOS2000.rar",
+          "md5": "50eb61965d48dce8d35bdf07b2894405",
+          "size": 8122332,
+          "sha256": "b90bee06175bde3e71ae39c09f07067ac265597441165f309d69c58fcd18c5df",
+          "extract": "7z"
+        }
+      ]
+    },
+    {
+      "id": "drdos-70",
+      "os": "drdos-70",
+      "kind": "archive",
+      "note": "Novell DOS 7 (English)",
+      "page": "https://winworldpc.com/product/dr-dos",
+      "files": [
+        {
+          "url": "https://archive.org/download/novell-dos-7/novell-dos-7.zip",
+          "md5": "29dccd67594196b46d07c54e2f7632ec",
+          "size": 8710781,
+          "sha256": "eb4bba51f21367da266d17ca2870ed70f1bc9d2b304861f6b1f16bd32ee653a4",
+          "extract": "7z"
+        }
+      ]
+    },
+    {
+      "id": "win-101",
+      "os": "win-101",
+      "kind": "archive",
+      "note": "Windows 1.01, 5.25\" 360 KB disks",
+      "page": "https://winworldpc.com/product/windows-10/101",
+      "files": [
+        {
+          "url": "https://archive.org/download/windows-1.01-1985/Microsoft%20Windows%201.01%20%285.25%29.7z",
+          "md5": "a7eec19f5a078a2477f62327c88f4735",
+          "size": 541382,
+          "sha256": "483b7aa0eb35d9de73c4d9e52385291eb332a16f65b929ee66f55211920ab516",
+          "extract": "7z"
+        }
+      ]
+    },
+    {
+      "id": "win-203",
+      "os": "win-203",
+      "kind": "archive",
+      "note": "Windows 2.03, 3.5\" 720 KB disks",
+      "page": "https://winworldpc.com/product/windows-20/20",
+      "files": [
+        {
+          "url": "https://archive.org/download/microsoft-windows-2.03-3.5/Microsoft%20Windows%202.03%20%283.5%29.zip",
+          "md5": "99d4d9ff61c7ebd07dd0e2adaa851922",
+          "size": 1247740,
+          "sha256": "c6aee555924c21ad8a453dd34a936c028c1f29c22511450cca67458342355526",
+          "extract": "7z"
+        }
+      ]
+    },
+    {
+      "id": "win-203-525",
+      "os": "win-203",
+      "kind": "archive",
+      "note": "Windows 2.03 on nine 360 KB disks, for presets with only 5.25-inch drives (Amstrad PC1640)",
+      "page": "https://winworldpc.com/product/windows-20/203",
+      "files": [
+        {
+          "url": "https://archive.org/download/microsoft-windows-2.03-5.25_1987_12_08/Microsoft%20Windows%202.03%20%285.25%29/D1_Setup.img",
+          "md5": "3c022ce0b1ac4e1156f0b84195f3368b",
+          "size": 368640,
+          "sha256": "5e4e06dce8f35b924171d15dc3db22cc3c4bee392595a685bbce423b3f2fb2a2"
+        },
+        {
+          "url": "https://archive.org/download/microsoft-windows-2.03-5.25_1987_12_08/Microsoft%20Windows%202.03%20%285.25%29/D2_Build.img",
+          "md5": "8d260fcf2694bb1e5e943b5b9bea1e55",
+          "size": 368640,
+          "sha256": "f5f859e2d224a3e23856fa65c10a6a3410971b8835598136b49459c1c9971994"
+        },
+        {
+          "url": "https://archive.org/download/microsoft-windows-2.03-5.25_1987_12_08/Microsoft%20Windows%202.03%20%285.25%29/D3_Displays.img",
+          "md5": "3a1c5eb59d82bc0e8f9fa1ccc7fa2609",
+          "size": 368640,
+          "sha256": "e19313c96c1e7a93ea4cb7b742ac6546bf5ef99b2114c092990756dc9ea71a62"
+        },
+        {
+          "url": "https://archive.org/download/microsoft-windows-2.03-5.25_1987_12_08/Microsoft%20Windows%202.03%20%285.25%29/D4_Utilities1.img",
+          "md5": "7e5ea7dd9c2aac0ddaf8afe8ae886057",
+          "size": 368640,
+          "sha256": "b4bfc5e3d124b4a01148addd23fd1a24346658259bc68c557f53d0fec9adac5c"
+        },
+        {
+          "url": "https://archive.org/download/microsoft-windows-2.03-5.25_1987_12_08/Microsoft%20Windows%202.03%20%285.25%29/D5_Utilities2.img",
+          "md5": "7a22c637c719e9b531bed43544e9b862",
+          "size": 368640,
+          "sha256": "f4b24bf47f701d2689a27b18d1fdc20e130f68bab402b6d132086ecdac632300"
+        },
+        {
+          "url": "https://archive.org/download/microsoft-windows-2.03-5.25_1987_12_08/Microsoft%20Windows%202.03%20%285.25%29/D6_Font1.img",
+          "md5": "46027695974098aa81d1be286a6d6d50",
+          "size": 368640,
+          "sha256": "c2fb14ab3d77220a6d6b0425d9babf56bdcc9db7aaec347a69d9ea2df7fd2736"
+        },
+        {
+          "url": "https://archive.org/download/microsoft-windows-2.03-5.25_1987_12_08/Microsoft%20Windows%202.03%20%285.25%29/D7_Font2.img",
+          "md5": "7aef8a57582ac39e185db3fb03d9b84b",
+          "size": 368640,
+          "sha256": "dd4f125b489d5d8c97f045d1c6dceb6819fe7f83322907ae116684a7fd3ff2f7"
+        },
+        {
+          "url": "https://archive.org/download/microsoft-windows-2.03-5.25_1987_12_08/Microsoft%20Windows%202.03%20%285.25%29/D8_Deskapps.img",
+          "md5": "272a839b7d625d74b9b43fa35f28d8b2",
+          "size": 368640,
+          "sha256": "2c116a5e0d6d444c7981dfb9a7eb658072443ca417c1f7635b1080e9e3fb9208"
+        },
+        {
+          "url": "https://archive.org/download/microsoft-windows-2.03-5.25_1987_12_08/Microsoft%20Windows%202.03%20%285.25%29/D9_Write.img",
+          "md5": "1a46590d19f8027655287b1c885a7bb8",
+          "size": 368640,
+          "sha256": "190a47aeeb974c46711df847260b46f3e890f68d094fb5dc85ce1fe6bc4b1312"
+        }
+      ]
+    },
+    {
+      "id": "win-386",
+      "os": "win-386",
+      "kind": "archive",
+      "note": "Windows/386 2.11",
+      "page": "https://winworldpc.com/product/windows-20/windows-386",
+      "files": [
+        {
+          "url": "https://archive.org/download/windows386-2.11/Windows386%202.11.7z",
+          "md5": "ff1dfa7110a21573a623113b0e899007",
+          "size": 1171033,
+          "sha256": "e959457c6439211103e2d4c3a5610c9353c6ebd24dd82568593f123a05e446ca",
+          "extract": "7z",
+          "rename": {
+            "Setup, Build (08212).img": "1 Setup, Build (08212).img",
+            "Displays (08213).img": "2 Displays (08213).img",
+            "Utilities 1 (08214).img": "3 Utilities 1 (08214).img",
+            "Utilities 2 (08215).img": "4 Utilities 2 (08215).img",
+            "Fonts (08216).img": "5 Fonts (08216).img",
+            "Applications, Write (08217).img": "6 Applications, Write (08217).img",
+            "Additional Drivers (08211).img": "7 Additional Drivers (08211).img"
+          }
+        }
+      ]
+    },
+    {
+      "id": "win-30",
+      "os": "win-30",
+      "kind": "archive",
+      "note": "Windows 3.0 (English), 3.5\" 720 KB disks",
+      "page": "https://winworldpc.com/product/windows-3/30",
+      "files": [
+        {
+          "url": "https://archive.org/download/windows_3.00_english_with_ms-dos_6.22_eng/Microsoft%20Windows%203.0%20English%20%283.5%20720K%29.7z",
+          "md5": "afa18f76b0f41eb5879487634de2e4e2",
+          "size": 3936086,
+          "sha256": "1cf2d7f93aa7498d0454302c7959b01ca11dde5d28d357c8b52e5f9195455ff6",
+          "extract": "7z"
+        }
+      ]
+    },
+    {
+      "id": "win-31",
+      "os": "win-31",
+      "kind": "archive",
+      "note": "Windows 3.1, six 3.5\" 1.44 MB disks",
+      "page": "https://winworldpc.com/product/windows-3/31",
+      "files": [
+        {
+          "url": "https://archive.org/download/Windows3.1_201906/Disk01.img",
+          "md5": "ba7ac6da423696a35bc11f28de7430ee",
+          "size": 1474560,
+          "sha256": "86a56b7068993037ae950d0c81b29029b154e8c068c3f72f5e5e51a5833be8e2"
+        },
+        {
+          "url": "https://archive.org/download/Windows3.1_201906/Disk02.img",
+          "md5": "bcd8f3ea76c6327e825554886d666ffe",
+          "size": 1474560,
+          "sha256": "c8343fd2b8be589df1d3634cd73c7e6eb493e1009a7b58fdbaf856db113665c7"
+        },
+        {
+          "url": "https://archive.org/download/Windows3.1_201906/Disk03.img",
+          "md5": "96f308fda0282c924fcee6d10f869a8c",
+          "size": 1474560,
+          "sha256": "1f5e2bd0d96d1aabd4e83690f208f4b0b637f029bf53c93f0823291fe1fb6f0f"
+        },
+        {
+          "url": "https://archive.org/download/Windows3.1_201906/Disk04.img",
+          "md5": "54ac151a79a7482e15799eb83e83a702",
+          "size": 1474560,
+          "sha256": "ba4f934f75b80d8e7652a077b49724db67c7daa5c529cc877cb91a32f99ae576"
+        },
+        {
+          "url": "https://archive.org/download/Windows3.1_201906/Disk05.img",
+          "md5": "ec028ec11dc585c17fb36f80af0bf396",
+          "size": 1474560,
+          "sha256": "4560f34f960b54bec30a4d8cd90c94fc4e6d1f45814c8659d1e5626afce9c8c3"
+        },
+        {
+          "url": "https://archive.org/download/Windows3.1_201906/Disk06.img",
+          "md5": "675861d40a0f71f34283aeae72eb75b6",
+          "size": 1474560,
+          "sha256": "3747b2670dfbc5c5e91396853f372a1ffd6aa876e5af442518172bfb59a4ad15"
+        }
+      ]
+    },
+    {
+      "id": "win-311",
+      "os": "win-311",
+      "kind": "archive",
+      "note": "Windows for Workgroups 3.11, 3.5\" 1.44 MB disks",
+      "page": "https://winworldpc.com/product/windows-3/wfw-311",
+      "files": [
+        {
+          "url": "https://archive.org/download/Windows-for-Workgroups-3.11/WFW311.7z",
+          "md5": "3d6316e521ea8ff8f95b57ad97416bd1",
+          "size": 10753574,
+          "sha256": "96593a077343ac9f2d12f8671ea49ba8f49530d344939b73cf704730d31abc0e",
+          "extract": "7z"
+        }
+      ]
+    },
+    {
+      "id": "tcp32b",
+      "os": "win-311",
+      "kind": "archive",
+      "item": "microsoft-99891",
+      "page": "https://archive.org/details/microsoft-99891",
+      "files": [
+        {
+          "url": "https://archive.org/download/microsoft-99891/tcp32b.exe",
+          "md5": "e0d31c2edd2674f5ac21cd63006d08b0",
+          "size": 690031,
+          "sha256": "50c4a4b5230725ce2693038b132777160d6de61891c834546747afae1cc78631",
+          "extract": "sfx-zip",
+          "into": "tcp32b"
+        }
+      ],
+      "note": "Microsoft TCP/IP-32 3.11b, the free TCP/IP stack (with DHCP) for Windows for Workgroups 3.11"
+    },
+    {
+      "id": "win95",
+      "os": "win95",
+      "kind": "archive",
+      "note": "Windows 95 OSR2 CD, and the OSR2 boot disk (the CD doesn't boot)",
+      "page": "https://winworldpc.com/product/windows-95/osr-2",
+      "files": [
+        {
+          "url": "https://archive.org/download/microsoft-windows95-osr2/windows95osr2.iso",
+          "md5": "5c3188e4685d19a98defc011395aaa6b",
+          "size": 626272256,
+          "sha256": "b4f39760e99b1f53d8de40bc1485463b91684a17265d89366fc5227cc1d99900"
+        },
+        {
+          "url": "https://archive.org/download/Windows95OSR2boot/Windows95b.img",
+          "md5": "0966a429efffba9739991982d15b000f",
+          "size": 1474560,
+          "sha256": "40d13344acc529f29c0f83b6f645c8167150eacefbb508790b76f62289014c9b",
+          "as": "boot.img"
+        }
+      ],
+      "key_source": "the archive.org item's description (microsoft-windows95-osr2)"
+    },
+    {
+      "id": "win98se",
+      "os": "win98se",
+      "kind": "archive",
+      "note": "Windows 98 Second Edition CD; the key is in CdKey.txt",
+      "page": "https://winworldpc.com/product/windows-98/98-second-edition",
+      "files": [
+        {
+          "url": "https://archive.org/download/win98se_201607/Windows%2098%20Second%20Edition.iso",
+          "md5": "7c32b76e1b8374597cb5ef58a22aa635",
+          "size": 655591424,
+          "sha256": "2adfb46df8a9c7bbd2f67bff07461cc2f9d9ec8e01f0e112cb044c9e3e62f607"
+        },
+        {
+          "url": "https://archive.org/download/win98se_201607/CdKey.txt",
+          "md5": "feed62648c14667660f29322210bfe5c",
+          "size": 114,
+          "sha256": "368e17c7c7459152938f615718d3aa024974facec7a9064ca28bc2b19ffba877"
+        }
+      ]
+    },
+    {
+      "id": "winme",
+      "os": "winme",
+      "kind": "archive",
+      "note": "Windows Me retail full CD",
+      "page": "https://winworldpc.com/product/windows-me/final",
+      "files": [
+        {
+          "url": "https://archive.org/download/windows-me-iso/Windows%20Me%20%28101%20-%20Retail%20Full%29.iso",
+          "md5": "34e4454500f8ae0793f6fc6c8aa8c66f",
+          "size": 428832768,
+          "sha256": "147316e775bb7f9394f8847fced5a082920278a9244d8fa124010eff20a7783a"
+        }
+      ],
+      "key_source": "archive.org item windows-me-en-us-pt-br, file 'Serial Windows ME EN-US Full.txt' (md5 760a56e9750c5287a21841e6645d2d37); the key in windows-me-iso's own description is rejected by this CD"
+    },
+    {
+      "id": "winnt-351",
+      "os": "winnt-351",
+      "kind": "archive",
+      "note": "Windows NT 3.51 Workstation CD and its three setup disks",
+      "page": "https://winworldpc.com/product/windows-nt-3x",
+      "files": [
+        {
+          "url": "https://archive.org/download/ntwks351_iso/NTWKS351.iso",
+          "md5": "02c7cee16a69a239c5f6a68825b89636",
+          "size": 312762368,
+          "sha256": "ac39baed18a7b01f28347bb77f4b83cf9f3799e3ec8ec457dfbbe4fe4159bc3c"
+        },
+        {
+          "url": "https://archive.org/download/winnt351wks/Disk01.img",
+          "md5": "055baf3aac635313bce7c90381cd80ae",
+          "size": 1474560,
+          "sha256": "eeeeb5b96f2f7e3b36810e3318603a096daa24661215e94883d2b0a51c51a844",
+          "as": "setup1.img"
+        },
+        {
+          "url": "https://archive.org/download/winnt351wks/Disk02.img",
+          "md5": "97dace185e99a55c7573083dff551f45",
+          "size": 1474560,
+          "sha256": "d2d2853f916e882bc8e7e3a33bf3869c0dde9910a80d6eab80f4ece444e6acf5",
+          "as": "setup2.img"
+        },
+        {
+          "url": "https://archive.org/download/winnt351wks/Disk03.img",
+          "md5": "12d6d49e01049fe20ceb44f01f347a43",
+          "size": 1474560,
+          "sha256": "136c7806cc0cf501dfc3bb95178a4d4fae6ca04fda9702d5361a51bf3b62ed91",
+          "as": "setup3.img"
+        }
+      ]
+    },
+    {
+      "id": "winnt-40",
+      "os": "winnt-40",
+      "kind": "archive",
+      "note": "Windows NT 4.0 Workstation CD",
+      "page": "https://winworldpc.com/product/windows-nt-40/40",
+      "files": [
+        {
+          "url": "https://archive.org/download/Microsoft_Windows_NT_Workstation_4.0_Microsoft_1996/Microsoft%20Windows%20NT%20Workstation%20%284.0%29%20%28Microsoft%29%20%281996%29.iso",
+          "md5": "9ccaedd6e5c40a83ad855b9879cca2ab",
+          "size": 596840448,
+          "sha256": "5d86a1e541dc7c69a90da4af043d254d89a2605039cfc2b83487beccc90c3aca"
+        }
+      ]
+    },
+    {
+      "id": "win2000",
+      "os": "win2000",
+      "kind": "archive",
+      "note": "Windows 2000 Professional CD; the key is in Product Key.txt",
+      "page": "https://winworldpc.com/product/windows-nt-2000/final",
+      "files": [
+        {
+          "url": "https://archive.org/download/win2kproiso/Windows%202000%20Professional.ISO",
+          "md5": "369cd79f37e17e8c7e2b37fb75d59522",
+          "size": 387424256,
+          "sha256": "08b11c3897eb38d1e6566a17cec5cdf2b3c620444e160e3db200a7e223aabbd8"
+        },
+        {
+          "url": "https://archive.org/download/win2kproiso/Product%20Key.txt",
+          "md5": "ddaaf10ff120d33a0196f4ff18abd12c",
+          "size": 37,
+          "sha256": "a4bd297cae5904f7b06238f7486cd69aab4273496aff7c560523b9963ec7004a"
+        }
+      ]
+    },
+    {
+      "id": "winxp",
+      "os": "winxp",
+      "kind": "archive",
+      "note": "Windows XP Professional (2001, no service pack) CD; the product key is the one in the item's description; put it in <root>/keys.json",
+      "page": "https://winworldpc.com/product/windows-xp/final",
+      "files": [
+        {
+          "url": "https://archive.org/download/win_xp_pro_202204/win_xp_pro.iso",
+          "md5": "5db1a137ba7bc8b561a1dd120f5c7d8d",
+          "size": 512342016,
+          "sha256": "63763b1e0d3a15b1604ad5fca725d2c53cfecc766ee8272019adcf45663cf863"
+        }
+      ],
+      "key_source": "the archive.org item's description (win_xp_pro_202204)"
+    },
+    {
+      "id": "redhat-62",
+      "os": "linux-90s",
+      "kind": "archive",
+      "note": "Red Hat Linux 6.2 (2000) i386 CD 1, installed with kickstart",
+      "page": "https://archive.org/details/red-hat-linux-6.2-i386",
+      "files": [
+        {
+          "url": "https://archive.org/download/red-hat-linux-6.2-i386/Red%20Hat%20Linux%206.2%20i386%20CD1.iso",
+          "md5": "71ecba5abfc7f23105bff1ef7aba8d58",
+          "size": 671885312,
+          "sha256": "a7d818a5ec11540c8a1483f00e80d628f205f5a31d777607ced094eeeda7f749",
+          "as": "rh62-cd1.iso"
+        }
+      ]
+    },
+    {
+      "id": "os2-13",
+      "os": "os2-13",
+      "kind": "archive",
+      "note": "OS/2 1.30 Standard Edition, 3.5\" 1.44 MB disks",
+      "page": "https://winworldpc.com/product/os-2-1x",
+      "files": [
+        {
+          "url": "https://archive.org/download/ibm-os-2-1.30-extended-edition-3.5-1.44mb.-7z/IBM%20OS2%201.30%20Standard%20Edition%20%283.5-1.44mb%29.7z",
+          "md5": "19903af01f19e3e9a9f46bc20d0bc365",
+          "size": 14292346,
+          "sha256": "22315bae59b87214e1758950a110b48cc7f282827a89c78224c2f97df2cc23d7",
+          "extract": "7z"
+        }
+      ]
+    },
+    {
+      "id": "os2-21",
+      "os": "os2-21",
+      "kind": "archive",
+      "note": "OS/2 2.1 (XR02010, English) diskettes",
+      "page": "https://winworldpc.com/product/os-2-20",
+      "files": [
+        {
+          "url": "https://archive.org/download/IBMOS22.1XR02010EnglishDiskettes/IBM%20OS2%202.1%20-%20XR02010%20-%20English%20-%20Diskettes.zip",
+          "md5": "8c96efc6cfd18356ba568263e377d898",
+          "size": 25163746,
+          "sha256": "a030d61fa15050ce10d16186963578539a01ba847453cc7204811e2f5428077f",
+          "extract": "7z"
+        }
+      ]
+    },
+    {
+      "id": "os2-warp3",
+      "os": "os2-warp3",
+      "kind": "archive",
+      "note": "OS/2 Warp 3 (red, 8.162, English) CD and its Installation diskette and Diskette 1 (in the same zip; archive.org's separate os2warp3diskettes item is Warp Connect's, which this CD doesn't install)",
+      "page": "https://winworldpc.com/product/os-2-3x/os-2-30",
+      "files": [
+        {
+          "url": "https://archive.org/download/IBMOS2Warp3Collection/IBM%20OS2%20Warp%203%20-%20Red%20-%208.162%20-%20English%20-%20CDROM.zip",
+          "md5": "246b9ab9f2901ae78420000e945a613a",
+          "size": 342836085,
+          "sha256": "13fc3ea63725a0a310957e349a3c85095b0716c9f6306ed54af7ecb5e012b297",
+          "extract": "7z",
+          "rename": {
+            "INSTALL.DSK": "1-install.img",
+            "DISK1.DSK": "2-disk1.img"
+          }
+        }
+      ]
+    },
+    {
+      "id": "os2-warp4",
+      "os": "os2-warp4",
+      "kind": "archive",
+      "note": "OS/2 Warp 4 CD and its three boot disks",
+      "page": "https://winworldpc.com/product/os-2-warp-4/os-2-warp-40",
+      "files": [
+        {
+          "url": "https://archive.org/download/ibm-os2-warp-version-4/ibm-os2-warp-version-4.iso",
+          "md5": "ba3dc33f4dd829f72b66c92b10445d98",
+          "size": 540424192,
+          "sha256": "a91d2c9ea556e7708d21771a20afcdb0b6134f6857131b9ab6adc2559e564555"
+        },
+        {
+          "url": "https://archive.org/download/ibm-os2-warp-version-4/ibm-os2-warp-version-4-disk0.img",
+          "md5": "8b0ddf8f956b9a868566e11fd4e90c4b",
+          "size": 1474560,
+          "sha256": "407dede32d3e80058fecaa71433c9fee609c0e80716fb7e1f106b3494d49ac32"
+        },
+        {
+          "url": "https://archive.org/download/ibm-os2-warp-version-4/ibm-os2-warp-version-4-disk1.img",
+          "md5": "116cb153a5adb47e7e799de5705fbde6",
+          "size": 1474560,
+          "sha256": "1e076abe71ec7b85249ab782db16365ffc71cec7f1824507ff6c99e87317121c"
+        },
+        {
+          "url": "https://archive.org/download/ibm-os2-warp-version-4/ibm-os2-warp-version-4-disk2.img",
+          "md5": "fb767d6f1557c3692a083c5bccb43ad8",
+          "size": 1474560,
+          "sha256": "a74c2f0677f9f5027526ef2c0283b81a656cf1a9d85168ddd83bfe50ffc7c0f2"
+        }
+      ]
+    },
+    {
+      "id": "os2-warp452",
+      "os": "os2-warp452",
+      "kind": "archive",
+      "note": "OS/2 Warp 4.52 (14.089_W4, CP2 refresh) CD",
+      "page": "https://winworldpc.com/product/os-2-warp-4/os-2-warp-452",
+      "files": [
+        {
+          "url": "https://archive.org/download/ibm-os-2-warp-4.52-14.089-w-4-cp-2-refresh-2002-04-iso.-7z/IBM%20OS2%20Warp%204.52%20%2814.089_W4%29%20%28CP%202%20Refresh%29%20%282002-04%29%20%28ISO%29.7z",
+          "md5": "01ad6a9bafea99006779f70006bbb881",
+          "size": 603380386,
+          "sha256": "958510d1813c99fdbfee534499d8b3b658650fb082fac8059e07a3cc94d5662d",
+          "extract": "7z"
+        }
+      ]
+    },
+    {
+      "id": "xenix",
+      "os": "xenix",
+      "kind": "archive",
+      "note": "SCO Xenix 2.2 / 2.2.3 floppies",
+      "page": "https://winworldpc.com/product/xenix",
+      "files": [
+        {
+          "url": "https://archive.org/download/SCOXENIX2.2FLOPPIES/SCO_XENIX_2.2%2C2.2.3_FLOPPIES.zip",
+          "md5": "5db64bf12830c3a5a0c4cfcee80d0a54",
+          "size": 57582584,
+          "sha256": "41f96776938b07b8a416295074d3529638e15a369c290d46598642fdb859d0dc",
+          "extract": "7z"
+        }
+      ]
+    },
+    {
+      "id": "nextstep-33",
+      "os": "nextstep-33",
+      "kind": "archive",
+      "note": "NeXTSTEP 3.3 user CD (i386/m68k), its Intel boot and driver disks",
+      "page": "https://winworldpc.com/product/nextstep",
+      "files": [
+        {
+          "url": "https://archive.org/download/NeXTSTEP33CISC/NeXTSTEP_3.3_User_%28i386_m68k%29.iso",
+          "md5": "f7a33bfd43e67c6fc7ae02c8e999fd17",
+          "size": 373768192,
+          "sha256": "3525538bdbab5b56c5a6fd4abb1570f1ee28ac7942b447ae6be76ed8643d4013"
+        },
+        {
+          "url": "https://archive.org/download/NeXTSTEP33CISC/3.3_Boot_Disk.img",
+          "md5": "7c9504251b1b292169fdfb85d24291d8",
+          "size": 1474560,
+          "sha256": "fef58e073948c18eb4092acd25e15de31923aaaff2681ca19235e57d93343df9",
+          "rename": {
+            "3.3_Boot_Disk.img": "1-boot.img"
+          }
+        },
+        {
+          "url": "https://archive.org/download/NeXTSTEP33CISC/3.3_Driver_Disk.img",
+          "md5": "473642b20c772b511203f884f862b085",
+          "size": 1474560,
+          "sha256": "7bc87bc39bc37deba59cbc90c797a60e282e9ecae4508cd29dedccde4e1b05c4",
+          "rename": {
+            "3.3_Driver_Disk.img": "2-drivers.img"
+          }
+        },
+        {
+          "url": "https://archive.org/download/NeXTSTEP33CISC/3.3_Addl_Drivers.img",
+          "md5": "11ade20c90c3b4694b8e463a9a9d870e",
+          "size": 1474560,
+          "sha256": "d9e6410d8946b53d7b51e17874b64ada03606c5c74f6d075b34ebd0f229504aa",
+          "rename": {
+            "3.3_Addl_Drivers.img": "3-addl-drivers.img"
+          }
+        }
+      ]
+    },
+    {
+      "id": "openstep-42",
+      "os": "openstep-42",
+      "kind": "archive",
+      "note": "OPENSTEP 4.2 Intel user CD, its Intel install and driver disks",
+      "page": "https://winworldpc.com/product/nextstep",
+      "files": [
+        {
+          "url": "https://archive.org/download/Openstep4.2/Openstep-4.2-Intel-User.iso",
+          "md5": "ea39ce5ffc95842cee731b77edf70630",
+          "size": 512180224,
+          "sha256": "b2b38021a6e169a1a614e5e7700655e1b77d35e3f7d1062aa3f760242a6b7d3d"
+        },
+        {
+          "url": "https://archive.org/download/apple-openstep-4.2/apple-openstep-4.2-install-intel.img",
+          "md5": "b3ef5792c36e54ebf8aa7f63a21f8f44",
+          "size": 1474560,
+          "sha256": "58e391565c3dab98e01a8e5ff0c2a67ecbc67e0e5376a211a4a40761f20a238a",
+          "rename": {
+            "apple-openstep-4.2-install-intel.img": "1-install.img"
+          }
+        },
+        {
+          "url": "https://archive.org/download/apple-openstep-4.2/apple-openstep-4.2-drivers.img",
+          "md5": "cf8205724ab99f42602b736530d7a444",
+          "size": 1474560,
+          "sha256": "1a95c61b33ae2d5430541b080cd8e03f60e8ed66e02910617c127e65d5ad8f20",
+          "rename": {
+            "apple-openstep-4.2-drivers.img": "2-drivers.img"
+          }
+        }
+      ]
+    },
+    {
+      "id": "solaris",
+      "os": "solaris",
+      "kind": "archive",
+      "note": "Solaris 7 (10/98) Intel software CD and the Device Configuration Assistant boot disk",
+      "page": "https://winworldpc.com/product/sun-solaris",
+      "files": [
+        {
+          "url": "https://archive.org/download/solaris7_1098/Solaris%207%20Software%20INTEL%20%28704-6161-11%29%28Sun%20Microsystems%2C%20Inc.%29%28October%201998%29.iso",
+          "md5": "18f2ca88ca9161f91a338c182cba2daf",
+          "size": 528998400,
+          "sha256": "633fc4866f9597450728d02ca6a48194bdd6f4c0520d136002a66568e169ee79"
+        },
+        {
+          "url": "https://archive.org/download/solaris7_1098/Solaris%207%20Device%20Configuration%20Assistant%20INTEL%20%28702-4499-10%29%28Sun%20Microsystems%2C%20Inc.%29%28October%201998%29%20%5B%21%5D.img",
+          "md5": "b8c7a074c6e279f4a711671fa72d494b",
+          "size": 1474560,
+          "sha256": "e42d3e002ffce565c4fcfe00c395ce1dcc4dd60948e224ca5381d88634f3cbad",
+          "as": "dca.img"
+        }
+      ]
+    },
+    {
+      "id": "beos",
+      "os": "beos",
+      "kind": "archive",
+      "note": "BeOS 5 Personal Edition, as the bootable 'PE Max Edition 2.1' CD (Be's own PE installs from Windows). The CD is a container: BeOS5PEMaxEditionV21.img is the BFS volume the installer runs from (mounted as the CD), and floppyP4.img a small ISO holding the boot floppy BEOSP4.IMG, which the recipe takes out at build time (the machines' BIOSes don't boot the CD itself)",
+      "page": "https://winworldpc.com/product/beos",
+      "files": [
+        {
+          "url": "https://archive.org/download/Beos5.0screen/BeOs%205%20PE.iso",
+          "md5": "f652ec67e5fb7e5a6d28f87ad048669e",
+          "size": 653557760,
+          "sha256": "803bf8ba8e2b1a4c0f5a4c38c3bd79ea561e142aa3739ac9a75b09434d3f2074",
+          "extract": "7z-lenient",
+          "keep": [
+            "BeOS5PEMaxEditionV21.img",
+            "floppyP4.img",
+            "Readme1st.txt",
+            "What_is_new_in_MAX.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drv-voodoo3-1.07",
+      "os": "win9x-driver",
+      "kind": "archive",
+      "item": "3Dfx_drivers",
+      "page": "https://archive.org/details/3Dfx_drivers",
+      "note": "3dfx Voodoo3 Windows 9x driver kit 1.07.00 (display driver 4.12.01.0666, 2000-11-02), 3dfx's last Win9x release: Voodoo3 1000/2000/3000/3500 (Voodoo3.inf: PCI\\VEN_121A&DEV_0005&SUBSYS_0030121A/003A121A/0060121A&REV_01, the IDs 86Box's voodoo3_2k/3k/3500_agp report) on Windows 98 SE and Me. driver9x/ holds the INF and every file it copies. No Banshee (DEV_0003) support.",
+      "license": "freeware driver from the hardware vendor, redistributed by archive.org",
+      "files": [
+        {
+          "url": "https://archive.org/download/3Dfx_drivers/Voodoo%203/Win9x/v3-w9x-1.07.00.exe",
+          "md5": "0bc16217a3228491f8540b3339a6ff5d",
+          "size": 8768000,
+          "sha256": "7933b379cf15e8a2f2e39012a36306b3f929b22377548e383e48264b05a55b25",
+          "extract": "7z",
+          "keep": [
+            "driver9x/*"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drv-mga-millennium-4.12",
+      "os": "win9x-driver",
+      "kind": "archive",
+      "item": "Matrox_Graphics",
+      "page": "https://archive.org/details/Matrox_Graphics",
+      "note": "Matrox PowerDesk for Windows 95/98 4.12.013 (1998-07-22), Matrox's last Win9x display driver listing the Millennium (mgapdx64.inf: PCI\\VEN_102B&DEV_0519, 86Box's millennium) for Windows 95 OSR2/98/Me; the INF and its driver files are at the top level. Its INF has no Millennium II PCI (DEV_051B): see drv-mga-millennium2-4.33.",
+      "license": "freeware driver from the hardware vendor, redistributed by archive.org",
+      "files": [
+        {
+          "url": "https://archive.org/download/Matrox_Graphics/Matrox_Millenium_W9x_1677-4.12.013.exe",
+          "md5": "ca23b5005e94bc607df809d6e63ca5d0",
+          "size": 1657522,
+          "sha256": "98bc33adc675618a44bf0676f03c61b483a57bcc02094e647339ffa3057911ee",
+          "extract": "7z"
+        }
+      ]
+    },
+    {
+      "id": "drv-mga-millennium2-4.33",
+      "os": "win9x-driver",
+      "kind": "archive",
+      "item": "matroxmillenniumiiv4.33.045",
+      "page": "https://archive.org/details/matroxmillenniumiiv4.33.045",
+      "note": "Matrox PowerDesk for Windows 95/98 4.33.045 (DriverVer 4.33.00.0045, 1999-02-25): Millennium II PCI (mgapdx64.inf: PCI\\VEN_102B&DEV_051B, 86Box's millennium_ii) and AGP, G100, G200 on Windows 95 OSR2/98/Me. The zip holds Matrox's installer folder as shipped (driver files LZ-compressed as *.dr_, *.vx_, *.dl_, which Windows' INF installer expands); it has no Millennium (DEV_0519).",
+      "license": "freeware driver from the hardware vendor, redistributed by archive.org",
+      "files": [
+        {
+          "url": "https://archive.org/download/matroxmillenniumiiv4.33.045/Matrox%20Millennium%20II%20v4.33.045.zip",
+          "md5": "5ce20396a49ce58166f4343d07c63f1d",
+          "size": 1791874,
+          "sha256": "1224f2b66921b84c680ece44ca33705687f59b4cd3ccea777dd453459edf4d9d",
+          "extract": "zip"
+        }
+      ]
+    },
+    {
+      "id": "drv-s3-savage4-8.20.31",
+      "os": "win9x-driver",
+      "kind": "archive",
+      "item": "s3-driver-archive",
+      "page": "https://archive.org/details/s3-driver-archive",
+      "note": "S3 Savage4 display driver 8.20.31 (DriverVer 4.12.01.8226, 2000-08-30), the newest Win9x release in S3's own driver archive (mirrored by archive.org from s3graphics.com): SAVAGE4.INF lists PCI\\VEN_5333&DEV_8A22 (86Box's savage4_agp). Two zips kept, still zipped: 82031w9xrowlogo.zip for Windows 98 SE, 82031wmerowlogo.zip for Windows Me; each has S3_AGP/ with the INF and its files (some LZ-compressed, *.dl_).",
+      "license": "freeware driver from the hardware vendor, redistributed by archive.org",
+      "files": [
+        {
+          "url": "https://archive.org/download/s3-driver-archive/Savage4_394-398.7z",
+          "md5": "1e04cdf1c68b46fd48f23051becf9130",
+          "size": 7789419,
+          "sha256": "6cf3726b5a944dbf8b49fec180dd21cfd8c7e7e6446af637ffb2166538245c31",
+          "extract": "7z",
+          "keep": [
+            "Savage4_394-398/82031w9xrowlogo.zip",
+            "Savage4_394-398/82031wmerowlogo.zip"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drv-s3-virge-3.42.02",
+      "os": "win9x-driver",
+      "kind": "archive",
+      "item": "s3-driver-archive",
+      "page": "https://archive.org/details/s3-driver-archive",
+      "note": "S3 ViRGE/DX/GX/GX2 logo'd Windows 9x driver 4.10.01.2122-3.42.02 (1998-05-14), the newest Win9x ViRGE/DX release in S3's own driver archive (mirrored by archive.org from s3graphics.com): S3VIRGE.INF lists PCI\\VEN_5333&DEV_8A01 (86Box's virge_dx_pci). For Windows 95 OSR2 (98 SE and Me have it in the box). Kept still zipped: w9534202.zip holds the INF and its files at its top level.",
+      "license": "freeware driver from the hardware vendor, redistributed by archive.org",
+      "files": [
+        {
+          "url": "https://archive.org/download/s3-driver-archive/ViRGEDX-GX_375-385.7z",
+          "md5": "ed24ad2dd9ace51658583bfab0eb70c0",
+          "size": 4661161,
+          "sha256": "1e24f33c2939a1d590d87ea7e20b44d2590dd2c588cb9caa71af5ea09dd2b8cb",
+          "extract": "7z",
+          "keep": [
+            "ViRGEDX-GX_375-385/w9534202.zip"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drv-s3-trio64v2-2.41.07",
+      "os": "win9x-driver",
+      "kind": "archive",
+      "item": "s3-driver-archive",
+      "page": "https://archive.org/details/s3-driver-archive",
+      "note": "S3 Trio64V2/DX/GX Windows 95 driver 2.41.07 from S3's own driver archive (mirrored by archive.org from s3graphics.com): S3TRIO.INF lists PCI\\VEN_5333&DEV_8901 (86Box's Trio64V2/DX, onboard on the Compaq Presario 4500). Kept still zipped: w9524107.zip holds the INF and its files at its top level.",
+      "license": "freeware driver from the hardware vendor, redistributed by archive.org",
+      "files": [
+        {
+          "url": "https://archive.org/download/s3-driver-archive/Trio64V2DX-GX_775-785.7z",
+          "md5": "69463ddf947303a8134e4f9405987eba",
+          "size": 5751444,
+          "sha256": "976ae9741b6d7e823f47cb024034db72ae3ea8ec10ffd610ccfa998582bbf57c",
+          "extract": "7z",
+          "keep": [
+            "Trio64V2DX-GX_775-785/w9524107.zip"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drv-cyrix-mediagx-4.10.1305",
+      "os": "win9x-driver",
+      "kind": "archive",
+      "item": "bcm-fm519",
+      "page": "https://archive.org/details/bcm-fm519",
+      "note": "Cyrix XpressGRAPHICS Windows 95/98 display driver 4.10.01.1305 (1998-05-18, Cyrix's own build, with GXm and Cx5530 support), from the BCM FM519 board's driver set: VGA/WIN95/GX95.INF lists PCI\\VEN_1078&DEV_0104 (the CS5530 video function 86Box's MediaGX boards report) and *CRX0003/*CRX0001; the folder has every file it copies. For Windows 95 OSR2 and 98 SE.",
+      "license": "freeware driver from the hardware vendor, redistributed by archive.org",
+      "files": [
+        {
+          "url": "https://archive.org/download/bcm-fm519/BCM/FM519/driver/mgx7520-vga.zip",
+          "md5": "4796cb2a45179bb837d9842fc7a3ed25",
+          "size": 371899,
+          "sha256": "d86da7e7b5fcb9c5bb401f61a5a74ee9cac15f0193b3e5614e6940d0124e9d0f",
+          "extract": "zip",
+          "keep": [
+            "VGA/WIN95/*"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drv-sis-530-620",
+      "os": "win9x-driver",
+      "kind": "archive",
+      "item": "sis-legacy-drivers",
+      "page": "https://archive.org/details/sis-legacy-drivers",
+      "note": "SiS's own integrated-VGA Windows drivers (archive.org mirror of SiS's FTP server, 2021), two zips kept still zipped: 530_108.zip, SiS 530 VGA 1.08 (DriverVer 4.12.01.1081) for the SiS 530 boards (IBM Aptiva 2187, Compaq presario-k6-2, GA-5SMM, BCM IN530), and 620_107.zip, SiS 620 VGA 1.07, for the SiS 620 boards (ASUS ME-99, PC Chips M748MR, BCM IN620). Both INFs (Win98/WIN98/SIS530V.INF, WIN98/WIN98/SIS620V.INF; Win95/ folders too) list PCI\\VEN_1039&DEV_6306&SUBSYS_63061039, what 86Box's sis6306_onboard reports. SiS lists 95/98/98SE; Windows Me takes the same INF (untested).",
+      "license": "freeware driver from the hardware vendor, redistributed by archive.org",
+      "files": [
+        {
+          "url": "https://archive.org/download/sis-legacy-drivers/SiS%20Legacy%20Drivers.7z",
+          "md5": "c6da4593988f48a4962b17bc8d11d854",
+          "size": 155086467,
+          "sha256": "6b8f8a3d18c01112681c993de6b0b46eef3c56235f86cf8c0f4284358dd67870",
+          "extract": "7z",
+          "keep": [
+            "Integrated/530_108.zip",
+            "Integrated/620_107.zip"
+          ]
+        }
+      ]
+    }
+  ]
+}
