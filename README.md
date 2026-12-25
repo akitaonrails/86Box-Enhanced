@@ -52,8 +52,9 @@ socket and checks that it boots and reaches the network.
 - [`packaging/README.md`](packaging/README.md): the AppImage, the Arch packages and the Windows zip.
 
 **Downloads** are on the [releases page](https://github.com/akitaonrails/86Box-Enhanced/releases):
-AppImages for x86_64 and arm64, a portable Windows x64 zip, and the Arch package
-`86box-enhanced-bin`.
+AppImages for x86_64 and arm64 and a portable Windows x64 zip. On Arch, install `86box-enhanced`
+(the latest release) or `86box-enhanced-git` (master) from the AUR, for example
+`yay -S 86box-enhanced`. Either installs next to Arch's `86box`: run it as `86box-enhanced`.
 
 Features
 --------

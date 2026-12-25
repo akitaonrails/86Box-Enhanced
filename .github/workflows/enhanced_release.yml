@@ -3,18 +3,16 @@ name: 86Box-Enhanced release
 # The fork's own packages, run by hand (Actions > 86Box-Enhanced release > Run workflow):
 #
 # - AppImages for x86_64 and arm64 (packaging/appimage/build.sh, as built locally).
-# - The Arch package 86box-enhanced-bin, made from the x86_64 AppImage
-#   (packaging/arch/86box-enhanced-bin, packaging/arch/update-bin.sh).
+# - The Arch package 86box-enhanced (packaging/arch/86box-enhanced), built from the commit being
+#   released. It installs next to Arch's 86box, as the command 86box-enhanced.
 # - A portable Windows x64 zip: the MSYS2 UCRT64 build with static Qt 6 that
 #   cmake_windows_msys2.yml makes, with the regular (release) preset.
 #
 # With "publish" ticked, it also creates the GitHub release v<version> at the commit built, with
 # those files, and, when the repository has an AUR_SSH_PRIVATE_KEY secret (the key of the AUR
-# account that maintains 86box-enhanced-bin), pushes the updated PKGBUILD and .SRCINFO to the
-# AUR. The version is the one the packages use: CMakeLists.txt's, the commit count and the commit
+# account that maintains the packages), pushes 86box-enhanced and 86box-enhanced-git to the AUR.
+# The version is the one the packages use: CMakeLists.txt's, the commit count and the commit
 # (7.0.r30398.gf7e61a87a).
-#
-# packaging/arch/86box-enhanced-git builds from source on the user's machine and needs no CI.
 
 on:
   workflow_dispatch:
@@ -77,41 +75,44 @@ jobs:
           if-no-files-found: error
 
   arch:
-    name: Arch package (86box-enhanced-bin)
-    needs: appimage
+    name: Arch package (86box-enhanced)
+    needs: appimage   # for the version
     runs-on: ubuntu-26.04
     container: archlinux:base-devel
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-
-      - name: Download the x86_64 AppImage
-        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
         with:
-          name: 86Box-Enhanced-${{ needs.appimage.outputs.version }}-x86_64.AppImage
-          path: appimage
+          fetch-depth: 0  # makepkg clones this checkout
 
-      # makepkg refuses to run as root.
+      # The PKGBUILD for the release (its tag, v<version>, comes with the release job), built here
+      # from the commit being released. makepkg checks every dependency, and the builder user
+      # (makepkg refuses root) can't install them.
       - name: Make the package
+        env:
+          VERSION: ${{ needs.appimage.outputs.version }}
         run: |
           pacman -Syu --noconfirm --needed git
-          # makepkg checks the runtime dependencies too, and the builder user can't install them.
-          pacman -S --noconfirm --needed $(. packaging/arch/86box-enhanced-bin/PKGBUILD && echo "${depends[@]}")
           useradd -m builder
+          git config --system --add safe.directory '*'
           chown -R builder: .
-          appimage="$PWD/appimage/86Box-Enhanced-${{ needs.appimage.outputs.version }}-x86_64.AppImage"
-          su builder -c "packaging/arch/update-bin.sh '$appimage'"
-          su builder -c "cd packaging/arch/86box-enhanced-bin && ENHANCED_APPIMAGE_URL='file://$appimage' makepkg --noconfirm"
+          su builder -c "packaging/arch/update-release.sh '$VERSION'"
+          pacman -S --noconfirm --needed $(cd packaging/arch/86box-enhanced && . ./PKGBUILD && echo "${depends[@]} ${makedepends[@]}")
+          su builder -c "cd packaging/arch/86box-enhanced && ENHANCED_REPO='$PWD' ENHANCED_REF='commit=$GITHUB_SHA' makepkg --noconfirm"
+          rm -f packaging/arch/86box-enhanced/*-debug-*.pkg.tar.zst
+          su builder -c "cd packaging/arch/86box-enhanced-git && makepkg --printsrcinfo > .SRCINFO"
 
       - name: Upload the package
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
-          name: 86box-enhanced-bin-${{ needs.appimage.outputs.version }}
+          name: 86box-enhanced-${{ needs.appimage.outputs.version }}
           path: |
-            packaging/arch/86box-enhanced-bin/*.pkg.tar.zst
-            packaging/arch/86box-enhanced-bin/PKGBUILD
-            packaging/arch/86box-enhanced-bin/.SRCINFO
+            packaging/arch/86box-enhanced/*.pkg.tar.zst
+            packaging/arch/86box-enhanced/PKGBUILD
+            packaging/arch/86box-enhanced/.SRCINFO
+            packaging/arch/86box-enhanced-git/PKGBUILD
+            packaging/arch/86box-enhanced-git/.SRCINFO
           include-hidden-files: true
           if-no-files-found: error
 
@@ -184,26 +185,28 @@ jobs:
             dist/*.AppImage dist/*.pkg.tar.zst dist/*.zip
 
   aur:
-    name: AUR (86box-enhanced-bin)
+    name: AUR (86box-enhanced, 86box-enhanced-git)
     if: inputs.publish
     needs: [appimage, release]
     runs-on: ubuntu-26.04
     container: archlinux:base-devel
 
     steps:
-      - name: Download the PKGBUILD
+      - name: Download the PKGBUILDs
         uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
         with:
-          name: 86box-enhanced-bin-${{ needs.appimage.outputs.version }}
+          name: 86box-enhanced-${{ needs.appimage.outputs.version }}
           path: pkg
 
+      # 86box-enhanced follows each release. 86box-enhanced-git builds master on the user's
+      # machine, so it's pushed the first time and when its PKGBUILD changes.
       - name: Push to the AUR
         env:
           AUR_KEY: ${{ secrets.AUR_SSH_PRIVATE_KEY }}
           VERSION: ${{ needs.appimage.outputs.version }}
         run: |
           if [ -z "$AUR_KEY" ]; then
-            echo "No AUR_SSH_PRIVATE_KEY secret: the AUR package is left as it is."
+            echo "No AUR_SSH_PRIVATE_KEY secret: the AUR packages are left as they are."
             exit 0
           fi
           pacman -Syu --noconfirm --needed git openssh
@@ -211,12 +214,21 @@ jobs:
           printf '%s\n' "$AUR_KEY" > ~/.ssh/aur && chmod 600 ~/.ssh/aur
           ssh-keyscan -t ed25519 aur.archlinux.org >> ~/.ssh/known_hosts
           export GIT_SSH_COMMAND="ssh -i ~/.ssh/aur"
-          git clone ssh://aur@aur.archlinux.org/86box-enhanced-bin.git aur
-          cp pkg/PKGBUILD pkg/.SRCINFO aur/
-          cd aur
-          git config user.name "86Box-Enhanced release"
-          git config user.email "noreply@github.com"
-          git add PKGBUILD .SRCINFO
-          git diff --cached --quiet && { echo "AUR package already at $VERSION"; exit 0; }
-          git commit -m "Update to $VERSION"
-          git push origin HEAD:master
+          git config --global user.name "86Box-Enhanced release"
+          git config --global user.email "noreply@github.com"
+          for name in 86box-enhanced 86box-enhanced-git; do
+            src="pkg/86box-enhanced"
+            [ "$name" = 86box-enhanced ] || src="pkg/86box-enhanced-git"
+            git clone "ssh://aur@aur.archlinux.org/$name.git" "aur-$name"
+            cp "$src/PKGBUILD" "$src/.SRCINFO" "aur-$name/"
+            (
+              cd "aur-$name"
+              git add PKGBUILD .SRCINFO
+              if git diff --cached --quiet; then
+                echo "$name already up to date"
+              else
+                git commit -m "Update to $VERSION"
+                git push origin HEAD:master
+              fi
+            )
+          done

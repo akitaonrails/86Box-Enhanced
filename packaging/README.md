@@ -6,22 +6,24 @@ Each package is built by the same script locally and in CI
 | Package | Built by | What it is |
 |---|---|---|
 | AppImage (x86_64, aarch64) | `appimage/build.sh [out dir]` | Qt 6 release build, bundled with linuxdeploy (pinned by SHA-256) |
-| `86box-enhanced-bin` (Arch) | `arch/update-bin.sh <AppImage>`, then `makepkg` in `arch/86box-enhanced-bin` | the AppImage unpacked into `/opt/86box-enhanced`, with an `86Box` command, the desktop entry and icons |
-| `86box-enhanced-git` (Arch) | `makepkg` in `arch/86box-enhanced-git` | built from source against the system's Qt 6 |
+| `86box-enhanced` (Arch) | `arch/update-release.sh <version>`, then `makepkg` in `arch/86box-enhanced` | a release tag built from source against the system's Qt 6 |
+| `86box-enhanced-git` (Arch) | `makepkg` in `arch/86box-enhanced-git` | the same, from `master` |
 | Windows x64 zip | the workflow's `windows` job (MSYS2 UCRT64) | the release build with static Qt 6, as upstream's `cmake_windows_msys2.yml` makes it, plus `windows/README.txt`; unzip and run `86Box.exe` |
 
 The version is `CMakeLists.txt`'s, then the commit count and the commit: `7.0.r30398.gf7e61a87a`.
-The fork has no release tags.
+Each release is tagged `v<version>`.
+
+The Arch packages install next to Arch's own `86box` instead of replacing it: the program and its
+sound assets go in `/opt/86box-enhanced`, the command is `86box-enhanced`, and the desktop entry
+and icons are named `86box-enhanced`. Both 86Box builds share the same VMs, settings and ROMs.
 
 ## Locally
 
 ```sh
 packaging/appimage/build.sh /tmp/appimage              # prints the AppImage's path
 
-packaging/arch/update-bin.sh /tmp/appimage/86Box-Enhanced-<version>-x86_64.AppImage
-cd packaging/arch/86box-enhanced-bin
-ENHANCED_APPIMAGE_URL=file:///tmp/appimage/86Box-Enhanced-<version>-x86_64.AppImage makepkg
-git checkout PKGBUILD                                  # update-bin.sh rewrote pkgver and sha256
+cd packaging/arch/86box-enhanced                       # a local commit, as CI builds it
+ENHANCED_REPO=$PWD/../../.. ENHANCED_REF=commit=$(git rev-parse HEAD) makepkg
 
 cd packaging/arch/86box-enhanced-git                   # a local checkout and branch
 ENHANCED_REPO=$PWD/../../.. ENHANCED_REF=branch=preset-wizard makepkg
@@ -33,10 +35,8 @@ ENHANCED_REPO=$PWD/../../.. ENHANCED_REF=branch=preset-wizard makepkg
 
 Run the workflow with **publish** ticked. It builds the AppImages, the Arch package and the
 Windows zip, creates the GitHub release `v<version>` at that commit, and, if the repository has an
-`AUR_SSH_PRIVATE_KEY` secret, pushes the new `PKGBUILD` and `.SRCINFO` to the AUR's
-`86box-enhanced-bin`. The `-bin` package downloads the AppImage from that release. The `-git`
-package needs no CI. It goes on the AUR once, by hand, and builds from the repository on the
-user's machine.
+`AUR_SSH_PRIVATE_KEY` secret, pushes `86box-enhanced` (set to that release) and
+`86box-enhanced-git` to the AUR, creating them on the first push.
 
 ## Where the Wizard looks
 
