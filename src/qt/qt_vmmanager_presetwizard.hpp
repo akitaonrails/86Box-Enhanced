@@ -73,6 +73,8 @@ private:
     void     fillOses();
     void     showPage(int page);
     void     refreshMedia();
+    void     setLibrary(const QString &path);
+    bool     hasMedia(const PresetOs &os) const;
     bool     create();
 
     const Preset   *currentPreset() const;
@@ -107,11 +109,12 @@ private:
     QWidget      *mediaBox_     = nullptr;
     QVBoxLayout  *sourceLinks_  = nullptr;
     QLabel       *mediaText_    = nullptr;
+    QLineEdit    *libraryPath_  = nullptr;
+    QLabel       *libraryNote_  = nullptr;
 
     // Name page
     QLineEdit *name_        = nullptr;
     QLineEdit *display_     = nullptr;
-    QLineEdit *libraryPath_ = nullptr;
     QLabel    *summary_     = nullptr;
     QLabel    *nameError_   = nullptr;
 

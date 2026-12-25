@@ -377,7 +377,24 @@ QWidget *
 VMManagerPresetWizard::buildOsPage()
 {
     auto *page  = new QWidget;
-    auto *split = new QHBoxLayout(page);
+    auto *outer = new QVBoxLayout(page);
+
+    // The library comes first: it decides which systems come pre-installed.
+    auto *lib    = new QHBoxLayout;
+    libraryPath_ = new QLineEdit(library_.root());
+    auto *browse = new QPushButton(tr("Browse…"));
+    lib->addWidget(new QLabel(tr("Preset library:")));
+    lib->addWidget(libraryPath_, 1);
+    lib->addWidget(browse);
+    outer->addLayout(lib);
+    libraryNote_ = new QLabel;
+    libraryNote_->setWordWrap(true);
+    outer->addWidget(libraryNote_);
+    connect(browse, &QPushButton::clicked, this, &VMManagerPresetWizard::chooseLibrary);
+    connect(libraryPath_, &QLineEdit::editingFinished, this, [this]() { setLibrary(libraryPath_->text()); });
+
+    auto *split = new QHBoxLayout;
+    outer->addLayout(split, 1);
     osList_     = new QListWidget;
     osList_->setMinimumWidth(320);
     osList_->setHorizontalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
@@ -475,6 +492,21 @@ VMManagerPresetWizard::fillOses()
         osList_->addItem(item);
     }
     osList_->setCurrentItem(installed ? installed : first ? first : none);
+
+    int masters = 0;
+    for (const auto &id : p->os)
+        masters += library_.masterDir(p->id, id).isEmpty() ? 0 : 1;
+    const auto where = QDir::toNativeSeparators(library_.root());
+    if (!QDir(library_.root()).exists())
+        libraryNote_->setText(tr("<b>The preset library folder %1 does not exist.</b> Choose the folder that holds "
+                                 "your pre-installed disks (its <i>images/hdd</i> folder) to get ready-to-boot machines.")
+                                  .arg(where.toHtmlEscaped()));
+    else if (masters == 0)
+        libraryNote_->setText(tr("<b>No pre-installed disks for this computer in %1.</b> Choose another library "
+                                 "folder, or install a system yourself from its disks.")
+                                  .arg(where.toHtmlEscaped()));
+    else
+        libraryNote_->setText(tr("%n system(s) come pre-installed for this computer.", nullptr, masters));
 }
 
 static QString
@@ -549,6 +581,13 @@ VMManagerPresetWizard::osChanged()
     updateButtons();
 }
 
+bool
+VMManagerPresetWizard::hasMedia(const PresetOs &os) const
+{
+    const auto found = library_.findMedia(os.id);
+    return !found.floppies.isEmpty() || !found.cds.isEmpty();
+}
+
 void
 VMManagerPresetWizard::refreshMedia()
 {
@@ -559,7 +598,8 @@ VMManagerPresetWizard::refreshMedia()
     QString    text  = tr("Media folder: %1").arg(QDir::toNativeSeparators(library_.mediaDir(os->id)));
     if (found.floppies.isEmpty() && found.cds.isEmpty())
         text += QStringLiteral("\n") + tr("No disk images yet. Download the OS (the links above open in your browser), "
-                                         "then import the archive here.");
+                                         "then import the archive here. The machine can be created once its install "
+                                         "disks are here.");
     else
         text += QStringLiteral("\n") + tr("Found %n floppy image(s)", nullptr, found.floppies.size())
              + QStringLiteral(", ") + tr("%n CD image(s).", nullptr, found.cds.size())
@@ -590,7 +630,7 @@ VMManagerPresetWizard::importArchive()
         if (!QFile::copy(file, to))
             QMessageBox::warning(this, tr("Import"), tr("Can't copy %1 to %2.").arg(file, to));
     }
-    refreshMedia();
+    refreshMedia();    updateButtons();
 }
 
 void
@@ -614,27 +654,35 @@ VMManagerPresetWizard::buildNamePage()
     display_   = new QLineEdit;
     nameError_ = new QLabel;
     nameError_->setStyleSheet(QStringLiteral("color: red;"));
-    auto *lib    = new QHBoxLayout;
-    libraryPath_ = new QLineEdit(library_.root());
-    auto *browse = new QPushButton(tr("Browse…"));
-    lib->addWidget(libraryPath_, 1);
-    lib->addWidget(browse);
     summary_ = new QLabel;
     summary_->setWordWrap(true);
     summary_->setTextFormat(Qt::RichText);
     form->addRow(tr("Folder name:"), name_);
     form->addRow(QString(), nameError_);
     form->addRow(tr("Display name:"), display_);
-    form->addRow(tr("Preset library:"), lib);
     form->addRow(summary_);
     connect(name_, &QLineEdit::textChanged, this, &VMManagerPresetWizard::updateButtons);
-    connect(browse, &QPushButton::clicked, this, &VMManagerPresetWizard::chooseLibrary);
-    connect(libraryPath_, &QLineEdit::editingFinished, this, [this]() {
-        library_ = PresetLibrary(libraryPath_->text());
-        const VMManagerConfig config(VMManagerConfig::ConfigType::General);
-        config.setStringValue(QStringLiteral("preset_library"), libraryPath_->text());
-    });
     return page;
+}
+
+void
+VMManagerPresetWizard::setLibrary(const QString &path)
+{
+    if (QDir::cleanPath(path) != QDir::cleanPath(library_.root())) {
+        library_ = PresetLibrary(path);
+        const VMManagerConfig config(VMManagerConfig::ConfigType::General);
+        config.setStringValue(QStringLiteral("preset_library"), path);
+    }
+    // Keep the chosen system selected while its "pre-installed" mark is redone.
+    const auto *item = osList_->currentItem();
+    const auto  keep = item ? item->data(RoleOs).toString() : QString();
+    fillOses();
+    for (int i = 0; !keep.isEmpty() && i < osList_->count(); i++) {
+        if (osList_->item(i)->data(RoleOs).toString() == keep && (osList_->item(i)->flags() & Qt::ItemIsEnabled)) {
+            osList_->setCurrentRow(i);
+            break;
+        }
+    }
 }
 
 void
@@ -709,7 +757,9 @@ VMManagerPresetWizard::updateButtons()
             ok = currentPreset() && machineProblem(*currentPreset()).isEmpty();
             break;
         case PageOs:
-            ok = !currentOs() || (useMaster_->isChecked() && useMaster_->isEnabled()) || (useMedia_->isChecked() && useMedia_->isEnabled());
+            // Installing needs the install disks: without them the new machine has nothing to boot.
+            ok = !currentOs() || (useMaster_->isChecked() && useMaster_->isEnabled())
+                || (useMedia_->isChecked() && useMedia_->isEnabled() && hasMedia(*currentOs()));
             mediaBox_->setVisible(currentOs() && useMedia_->isChecked() && useMedia_->isEnabled());
             break;
         case PageName: {
