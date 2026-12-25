@@ -68,6 +68,20 @@ qmake="$(command -v qmake6 || command -v qmake || true)"
 # The same version as the Arch packages: CMakeLists.txt's, the commit count and the commit.
 version="${ENHANCED_VERSION:-$(sed -n 's/^ *VERSION \([0-9.]*\)$/\1/p' "$src/CMakeLists.txt" | head -1).r$(git -C "$src" rev-list --count HEAD).g$(git -C "$src" rev-parse --short HEAD)}"
 name="86Box-Enhanced-$version-$arch.AppImage"
+# linuxdeploy-plugin-qt bundles only the X11 platform plugin unless told otherwise: add Wayland's,
+# so Wayland desktops don't fall back to XWayland. Qt 6.10 merged it into libqwayland.so; older Qt 6
+# calls it libqwayland-generic.so.
+plugins="$("$qmake" -query QT_INSTALL_PLUGINS)/platforms"
+for p in libqwayland.so libqwayland-generic.so; do
+  if [ -f "$plugins/$p" ]; then export EXTRA_PLATFORM_PLUGINS="$p"; break; fi
+done
+if [ -n "${EXTRA_PLATFORM_PLUGINS:-}" ]; then
+  # The Wayland plugin loads xdg-shell and the decorations from plugin folders of their own, which
+  # the plugin's "waylandcompositor" deployer copies (wayland-shell-integration, ...).
+  export EXTRA_QT_PLUGINS="waylandcompositor"
+else
+  echo "warning: no Qt Wayland platform plugin; the AppImage will use X11 only" >&2
+fi
 cd "$out"
 rm -f "$name"
 QMAKE="$qmake" LDAI_OUTPUT="$name" "linuxdeploy-$arch.AppImage" --appdir "$appdir" --plugin qt --output appimage \

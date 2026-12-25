@@ -3,8 +3,8 @@ name: 86Box-Enhanced release
 # The fork's own packages, run by hand (Actions > 86Box-Enhanced release > Run workflow):
 #
 # - AppImages for x86_64 and arm64 (packaging/appimage/build.sh, as built locally).
-# - The Arch package 86box-enhanced (packaging/arch/86box-enhanced), built from the commit being
-#   released. It installs next to Arch's 86box, as the command 86box-enhanced.
+# - The Arch package 86box-enhanced (packaging/arch/86box-enhanced): the release's AppImages,
+#   unpacked into /opt. It installs next to Arch's 86box, as the command 86box-enhanced.
 # - A portable Windows x64 zip: the MSYS2 UCRT64 build with static Qt 6 that
 #   cmake_windows_msys2.yml makes, with the regular (release) preset.
 #
@@ -42,7 +42,8 @@ jobs:
       version: ${{ steps.build.outputs.version }}
 
     steps:
-      # The Qt 6 list from cmake_linux.yml, plus libarchive for the preset Wizard.
+      # The Qt 6 list from cmake_linux.yml, plus libarchive for the preset Wizard and qt6-wayland
+      # for the AppImage's Wayland platform plugin.
       - name: Install dependencies
         run: >-
           sudo apt update && sudo apt install
@@ -50,7 +51,7 @@ jobs:
           libc6-dev libopenal-dev libslirp-dev libfluidsynth-dev libvdeplug-dev
           libserialport-dev libzstd-dev libarchive-dev
           qt6-base-dev qt6-base-private-dev qt6-tools-dev qt6-tools-dev-tools qt6-l10n-tools
-          qt6-translations-l10n libevdev-dev libxkbcommon-x11-dev libvulkan-dev
+          qt6-translations-l10n qt6-wayland libevdev-dev libxkbcommon-x11-dev libvulkan-dev
 
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -76,34 +77,33 @@ jobs:
 
   arch:
     name: Arch package (86box-enhanced)
-    needs: appimage   # for the version
+    needs: appimage
     runs-on: ubuntu-26.04
     container: archlinux:base-devel
 
     steps:
-      # Without git, actions/checkout downloads a tarball, and makepkg needs a repository to clone.
-      - name: Install git
-        run: pacman -Syu --noconfirm --needed git
-
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          fetch-depth: 0  # makepkg clones this checkout
 
-      # The PKGBUILD for the release (its tag, v<version>, comes with the release job), built here
-      # from the commit being released. makepkg checks every dependency, and the builder user
-      # (makepkg refuses root) can't install them.
+      - name: Download the AppImages
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          pattern: 86Box-Enhanced-${{ needs.appimage.outputs.version }}-*.AppImage
+          path: appimage
+          merge-multiple: true
+
+      # The PKGBUILD for the release: pkgver and both AppImages' sha256 (update-release.sh). The
+      # x86_64 package is built here from the downloaded AppImage. makepkg refuses to run as root.
       - name: Make the package
         env:
           VERSION: ${{ needs.appimage.outputs.version }}
         run: |
+          pacman -Syu --noconfirm --needed git
           useradd -m builder
-          git config --system --add safe.directory '*'
           chown -R builder: .
-          su builder -c "packaging/arch/update-release.sh '$VERSION'"
-          pacman -S --noconfirm --needed $(cd packaging/arch/86box-enhanced && . ./PKGBUILD && echo "${depends[@]} ${makedepends[@]}")
-          su builder -c "cd packaging/arch/86box-enhanced && ENHANCED_REPO='$PWD' ENHANCED_REF='commit=$GITHUB_SHA' makepkg --noconfirm"
-          rm -f packaging/arch/86box-enhanced/*-debug-*.pkg.tar.zst
+          su builder -c "packaging/arch/update-release.sh appimage/86Box-Enhanced-$VERSION-x86_64.AppImage appimage/86Box-Enhanced-$VERSION-aarch64.AppImage"
+          pacman -S --noconfirm --needed $(cd packaging/arch/86box-enhanced && . ./PKGBUILD && echo "${depends[@]}")
+          su builder -c "cd packaging/arch/86box-enhanced && ENHANCED_APPIMAGE_DIR='file://$PWD/appimage' makepkg --noconfirm"
           su builder -c "cd packaging/arch/86box-enhanced-git && makepkg --printsrcinfo > .SRCINFO"
 
       - name: Upload the package

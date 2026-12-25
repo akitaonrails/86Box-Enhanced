@@ -6,12 +6,14 @@ Each package is built by the same script locally and in CI
 | Package | Built by | What it is |
 |---|---|---|
 | AppImage (x86_64, aarch64) | `appimage/build.sh [out dir]` | Qt 6 release build, bundled with linuxdeploy (pinned by SHA-256) |
-| `86box-enhanced` (Arch) | `arch/update-release.sh <version>`, then `makepkg` in `arch/86box-enhanced` | a release tag built from source against the system's Qt 6 |
-| `86box-enhanced-git` (Arch) | `makepkg` in `arch/86box-enhanced-git` | the same, from `master` |
+| `86box-enhanced` (Arch) | `arch/update-release.sh <AppImage>...`, then `makepkg` in `arch/86box-enhanced` | the release's AppImage (x86_64 or aarch64) unpacked into `/opt/86box-enhanced` |
+| `86box-enhanced-git` (Arch) | `makepkg` in `arch/86box-enhanced-git` | `master` built from source against the system's Qt 6 |
 | Windows x64 zip | the workflow's `windows` job (MSYS2 UCRT64) | the release build with static Qt 6, as upstream's `cmake_windows_msys2.yml` makes it, plus `windows/README.txt`; unzip and run `86Box.exe` |
 
 The version is `CMakeLists.txt`'s, then the commit count and the commit: `7.0.r30398.gf7e61a87a`.
 Each release is tagged `v<version>`.
+
+The AppImages bundle Qt's X11 and Wayland platform plugins, so they run natively on either.
 
 The Arch packages install next to Arch's own `86box` instead of replacing it: the program and its
 sound assets go in `/opt/86box-enhanced`, the command is `86box-enhanced`, and the desktop entry
@@ -22,8 +24,10 @@ and icons are named `86box-enhanced`. Both 86Box builds share the same VMs, sett
 ```sh
 packaging/appimage/build.sh /tmp/appimage              # prints the AppImage's path
 
-cd packaging/arch/86box-enhanced                       # a local commit, as CI builds it
-ENHANCED_REPO=$PWD/../../.. ENHANCED_REF=commit=$(git rev-parse HEAD) makepkg
+packaging/arch/update-release.sh /tmp/appimage/86Box-Enhanced-<version>-x86_64.AppImage
+cd packaging/arch/86box-enhanced
+ENHANCED_APPIMAGE_DIR=file:///tmp/appimage makepkg
+git checkout PKGBUILD                                  # update-release.sh set pkgver and sha256
 
 cd packaging/arch/86box-enhanced-git                   # a local checkout and branch
 ENHANCED_REPO=$PWD/../../.. ENHANCED_REF=branch=preset-wizard makepkg

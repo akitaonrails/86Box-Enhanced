@@ -1,13 +1,25 @@
 #!/usr/bin/env bash
-# Set 86box-enhanced/PKGBUILD's pkgver to a release (its tag is v<version>) with pkgrel 1, and
-# regenerate .SRCINFO when makepkg is there (the AUR needs it).
+# Point 86box-enhanced/PKGBUILD at a release's AppImages: pkgver from the file name
+# (86Box-Enhanced-<version>-<arch>.AppImage), each one's sha256, and pkgrel 1. Then regenerate
+# .SRCINFO when makepkg is there (the AUR needs it).
 #
-#   packaging/arch/update-release.sh 7.0.r30442.gef422ad73
+#   packaging/arch/update-release.sh 86Box-Enhanced-<version>-x86_64.AppImage [86Box-Enhanced-<version>-aarch64.AppImage]
 set -euo pipefail
-version="${1:?usage: update-release.sh <version>}"
-dir="$(dirname "$0")/86box-enhanced"
-sed -i -e "s/^pkgver=.*/pkgver=$version/" -e "s/^pkgrel=.*/pkgrel=1/" "$dir/PKGBUILD"
+[ $# -ge 1 ] || { echo "usage: update-release.sh <x86_64 AppImage> [<aarch64 AppImage>]" >&2; exit 1; }
+pkgbuild="$(dirname "$0")/86box-enhanced/PKGBUILD"
+version=
+for appimage in "$@"; do
+    name="$(basename "$appimage")"
+    arch="${name##*-}"; arch="${arch%.AppImage}"
+    v="${name#86Box-Enhanced-}"; v="${v%-$arch.AppImage}"
+    case "$arch" in x86_64|aarch64) ;; *) echo "not an 86Box-Enhanced AppImage name: $name" >&2; exit 1 ;; esac
+    [ -z "$version" ] || [ "$version" = "$v" ] || { echo "AppImages of different versions" >&2; exit 1; }
+    version="$v"
+    sum="$(sha256sum "$appimage" | cut -d' ' -f1)"
+    sed -i "s/^sha256sums_$arch=.*/sha256sums_$arch=('$sum')/" "$pkgbuild"
+done
+sed -i -e "s/^pkgver=.*/pkgver=$version/" -e "s/^pkgrel=.*/pkgrel=1/" "$pkgbuild"
 if command -v makepkg >/dev/null; then
-    (cd "$dir" && makepkg --printsrcinfo > .SRCINFO)
+    (cd "$(dirname "$pkgbuild")" && makepkg --printsrcinfo > .SRCINFO)
 fi
-echo "$dir/PKGBUILD: $version"
+echo "$pkgbuild: $version"
