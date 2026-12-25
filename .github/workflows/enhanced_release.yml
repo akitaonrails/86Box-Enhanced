@@ -185,7 +185,7 @@ jobs:
           gh release create "v$VERSION" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
             --title "86Box-Enhanced $VERSION" \
             --notes "86Box with the VM Manager's preset Wizard, built from $GITHUB_SHA." \
-            dist/*.AppImage dist/*.pkg.tar.zst dist/*.zip
+            dist/*.AppImage dist/86box-enhanced/*.pkg.tar.zst dist/*.zip
 
   aur:
     name: AUR (86box-enhanced, 86box-enhanced-git)
