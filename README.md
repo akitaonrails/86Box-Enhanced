@@ -11,6 +11,50 @@
 
 **86Box** is a low level x86 emulator that runs older operating systems and software designed for IBM PC systems and compatibles from 1981 through fairly recent system designs based on the PCI bus.
 
+86Box-Enhanced
+--------------
+
+This fork adds a **Wizard** to the VM Manager. It makes a new machine from one of 67 curated period
+PCs, from the 1981 IBM PC to the Celeron and Pentium II desktops of 2000. It offers only the operating
+systems that suit the machine, and it can start the machine with one already installed and set up.
+
+<p>
+<img src="docs/images/wizard/wizard-computer.png" width="49%" alt="Choosing a computer in the Wizard">
+<img src="docs/images/wizard/wizard-os.png" width="49%" alt="Choosing an operating system">
+</p>
+
+- **Era presets.** Each preset is a real or typical PC of its time, with its motherboard, processor,
+  memory, video, sound and drives already chosen. Each one has its own illustration.
+- **Only what fits.** A system the machine can't run is greyed out, and its tooltip says why: the
+  processor, the memory, or drives that can't read its disks.
+- **ROMs in one click.** **Download ROMs** fetches the pinned 86Box ROM set and checks its SHA-256.
+- **Pre-installed systems.** With a *preset library*, the new machine gets its own copy of a
+  pre-installed disk. It boots straight to DOS, Windows 1.0 to XP, OS/2 Warp, BeOS or Red Hat Linux,
+  with drivers and networking already set up. The originals are never modified.
+- **Or install it yourself.** The Wizard puts the install floppies or CD in the drives, boot disk
+  first. It links to where each system can be found and imports a downloaded archive.
+- **A "Before you start" card** says what's missing (the library, the ROMs) and how to set it up.
+
+<p>
+<img src="docs/images/wizard/wizard-setup-card.png" width="49%" alt="The Before you start card">
+<img src="docs/images/wizard/vm-win98.png" width="49%" alt="Windows 98 SE booted from a pre-installed disk">
+</p>
+
+The pre-installed disks are built on your own machine: the repository ships no OS images, media or
+ROMs. [`tools/preset-builder`](tools/preset-builder) downloads every install disk from archive.org or
+its publisher, each pinned by hash. Then it installs each system unattended under 86Box's automation
+socket and checks that it boots and reaches the network.
+
+- **[The preset library guide](docs/preset-library.md)**: where everything lives on Linux and Windows,
+  keeping the library on a NAS, the Wizard step by step, and building the library from scratch.
+- [`src/qt/presets/README.md`](src/qt/presets/README.md): the Wizard's data (catalog, art, CMOS files).
+- [`tools/preset-builder/README.md`](tools/preset-builder/README.md): how builds and recipes work.
+- [`packaging/README.md`](packaging/README.md): the AppImage, the Arch packages and the Windows zip.
+
+**Downloads** are on the [releases page](https://github.com/akitaonrails/86Box-Enhanced/releases):
+AppImages for x86_64 and arm64, a portable Windows x64 zip, and the Arch package
+`86box-enhanced-bin`.
+
 Features
 --------
 

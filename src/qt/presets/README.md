@@ -13,13 +13,13 @@ builds a new machine from one of these presets. The files here are compiled into
 
 ## catalog.json
 
-It is exported by the preset builder (`catalog/export_wizard.py`), the same tool that builds the
+It is exported by the preset builder ([`tools/preset-builder`](../../../tools/preset-builder), `catalog/export_wizard.py`), the same tool that builds the
 pre-installed hard disk images. Each preset carries the `86box.cfg` that the builder uses for it,
 with `@DISK@` where the hard disk file goes, so a machine made by the Wizard has the same hardware as
 the builder's images.
 
 ```sh
-python3 catalog/export_wizard.py path/to/86Box/src/qt/presets/catalog.json
+python3 tools/preset-builder/catalog/export_wizard.py   # writes src/qt/presets/catalog.json
 ```
 
 Then regenerate `presets.qrc` when presets were added or removed: one `<file>` per art image, plus
@@ -30,7 +30,9 @@ OS a preset offers passes the CPU, memory and machine rules.
 
 Pre-installed images, install media and downloads live outside the source tree, in the preset
 library. That's `$INFINITEPC_ROOT` if set, else the Wizard's "Preset library" setting, else
-`<data dir>/86Box/library`:
+`<data dir>/86Box/library` (`~/.local/share/86Box/library`, `%LOCALAPPDATA%\86Box\library` on Windows,
+`library/` next to the executable in portable mode). [docs/preset-library.md](../../../docs/preset-library.md)
+is the full guide:
 
 ```
 images/hdd/<preset>/<os>/   86box.cfg, disk.img, nvr/   (a pre-installed master)
@@ -65,7 +67,7 @@ reopen the Wizard. Masters can stay read-only on the share: the Wizard only read
 it makes in the new machine's folder is writable.
 
 When the library folder is missing or holds no pre-installed disks, or ROM files are missing, the
-Wizard's first page shows a "Before you start" card saying what's missing. It links here (the link is
+Wizard's first page shows a "Before you start" card saying what's missing. It links to the setup guide, docs/preset-library.md (the link is
 `SETUP_GUIDE_URL` in `qt_vmmanager_presetwizard.cpp`) and has **Choose library folder**,
 **Download ROMs** and **Check again** buttons.
 
