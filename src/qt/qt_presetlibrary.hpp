@@ -67,6 +67,12 @@ public:
     // extracted, or -1 and sets error.
     static int importArchive(const QString &archive, const QString &destDir, QString *error);
 
+    // The floppies to install from in a drive of driveType ("35_2hd", ...; "" for any): of sets
+    // kept in sub-folders (FreeDOS has 1.2 MB, 1.44 MB and 720 KB ones) the one with the largest
+    // disks the drive takes, then the boot disk first (a name with "install" or "boot" in it,
+    // as OS/2's Install.img or NeXTSTEP's Boot_Disk) and the rest in disk order.
+    static QStringList installSet(const QStringList &floppies, const QString &driveType);
+
     // Write an .m3u playlist of floppies (relative to its folder) so the floppy menu can step
     // through the set. Returns the playlist path, or "" on failure.
     static QString writePlaylist(const QStringList &floppies, const QString &path);

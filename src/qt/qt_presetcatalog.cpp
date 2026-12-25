@@ -324,8 +324,11 @@ PresetCatalog::configText(const Preset &p, const QString &diskFile, const Media 
             out += QStringLiteral("%1 = %2\n").arg(kv.first, value);
         }
         if (drives) {
+            // 86Box mounts an image from fdd_01_fn, never a playlist: the playlist has its own key.
             if (!media.floppy.isEmpty())
                 out += QStringLiteral("fdd_01_fn = %1\n").arg(media.floppy);
+            if (!media.floppy.isEmpty() && !media.playlist.isEmpty())
+                out += QStringLiteral("fdd_01_playlist = %1\nfdd_01_playlist_index = 0\n").arg(media.playlist);
             if (!media.cdrom.isEmpty() && p.cdrom)
                 out += QStringLiteral("cdrom_01_image_path = %1\n").arg(media.cdrom);
         }

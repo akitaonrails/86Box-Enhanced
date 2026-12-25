@@ -135,7 +135,8 @@ public:
     static PresetGeometry geometryFor(const Preset &preset, int sizeMb);
 
     struct Media {
-        QString floppy; // image or .m3u playlist for A:
+        QString floppy;   // image for A:
+        QString playlist; // .m3u of the whole set, which floppy starts, for stepping through it
         QString cdrom;  // image for the first CD-ROM drive
     };
     // Disk size for a fresh install: the preset's, capped at what the OS can use.

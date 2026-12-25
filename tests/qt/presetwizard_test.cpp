@@ -175,13 +175,15 @@ TEST(PresetCatalog, ConfigText)
 {
     const auto           p = xt();
     PresetCatalog::Media m;
-    m.floppy       = QStringLiteral("install.m3u");
+    m.floppy       = QStringLiteral("Install.img");
+    m.playlist     = QStringLiteral("install.m3u");
     m.cdrom        = QStringLiteral("os.iso"); // no CD-ROM drive: dropped
     const auto cfg = PresetCatalog::configText(p, QStringLiteral("disk.img"), m, 20);
     EXPECT_FALSE(cfg.contains(QLatin1String("@DISK@")));
     EXPECT_TRUE(cfg.contains(QLatin1String("hdd_01_fn = disk.img\n")));
     EXPECT_TRUE(cfg.contains(QLatin1String("hdd_01_parameters = 63, 16, 40, 0, ide\n")));
-    EXPECT_TRUE(cfg.contains(QLatin1String("fdd_01_fn = install.m3u\n")));
+    // 86Box can't mount a playlist from fdd_01_fn: the image goes there, the playlist in its own key.
+    EXPECT_TRUE(cfg.contains(QLatin1String("fdd_01_fn = Install.img\nfdd_01_playlist = install.m3u\nfdd_01_playlist_index = 0\n")));
     EXPECT_FALSE(cfg.contains(QLatin1String("cdrom_01_image_path")));
     EXPECT_TRUE(cfg.startsWith(QLatin1String("[Hard disks]\n")));
 
@@ -201,6 +203,58 @@ TEST(PresetCatalog, ConfigText)
     EXPECT_EQ(PresetCatalog::diskMbFor(xta, &os2), 20);
     EXPECT_TRUE(PresetCatalog::configText(xta, QStringLiteral("disk.img"), m, 100)
                     .contains(QLatin1String("hdd_01_parameters = 17, 4, 615, 0, ide\n")));
+}
+
+static void
+writeImage(const QString &path, qint64 size)
+{
+    QDir().mkpath(QFileInfo(path).absolutePath());
+    QFile f(path);
+    ASSERT_TRUE(f.open(QIODevice::WriteOnly));
+    ASSERT_TRUE(f.resize(size));
+}
+
+TEST(PresetLibrary, InstallSetPutsTheBootDiskFirst)
+{
+    QTemporaryDir tmp;
+    QStringList   os2;
+    for (const auto *n : { "Disk01.img", "Disk02.img", "Driver1.img", "Fonts.img", "Install.img" }) {
+        os2 << tmp.filePath(QStringLiteral("os2/%1").arg(QLatin1String(n)));
+        writeImage(os2.last(), 1474560);
+    }
+    const auto set = PresetLibrary::installSet(os2, QStringLiteral("35_2hd"));
+    ASSERT_EQ(set.size(), 5);
+    EXPECT_EQ(QFileInfo(set[0]).fileName(), QStringLiteral("Install.img"));
+    EXPECT_EQ(QFileInfo(set[1]).fileName(), QStringLiteral("Disk01.img"));
+    EXPECT_EQ(QFileInfo(set[4]).fileName(), QStringLiteral("Fonts.img"));
+
+    // NeXTSTEP: "Addl" sorts before "Boot".
+    const QStringList next = { tmp.filePath(QStringLiteral("next/3.3_Addl_Drivers.img")),
+                               tmp.filePath(QStringLiteral("next/3.3_Boot_Disk.img")) };
+    for (const auto &f : next)
+        writeImage(f, 1474560);
+    EXPECT_EQ(QFileInfo(PresetLibrary::installSet(next, QString()).first()).fileName(), QStringLiteral("3.3_Boot_Disk.img"));
+}
+
+TEST(PresetLibrary, InstallSetPicksTheSetTheDriveTakes)
+{
+    // FreeDOS ships its disks three times: 1.2 MB, 1.44 MB and 720 KB.
+    QTemporaryDir tmp;
+    QStringList   all;
+    const QPair<const char *, qint64> sets[] = { { "120m", 1228800 }, { "144m", 1474560 }, { "720k", 737280 } };
+    for (const auto &s : sets) {
+        for (const auto *n : { "x86BOOT.img", "x86DSK01.img" }) {
+            all << tmp.filePath(QStringLiteral("%1/%2").arg(QLatin1String(s.first), QLatin1String(n)));
+            writeImage(all.last(), s.second);
+        }
+    }
+    const auto dirOf = [](const QStringList &set) { return QFileInfo(set.first()).dir().dirName(); };
+    EXPECT_EQ(dirOf(PresetLibrary::installSet(all, QStringLiteral("35_2hd"))), QStringLiteral("144m"));
+    EXPECT_EQ(dirOf(PresetLibrary::installSet(all, QStringLiteral("525_2hd"))), QStringLiteral("120m"));
+    EXPECT_EQ(dirOf(PresetLibrary::installSet(all, QStringLiteral("35_2dd"))), QStringLiteral("720k"));
+    const auto set = PresetLibrary::installSet(all, QStringLiteral("35_2hd"));
+    EXPECT_EQ(set.size(), 2);
+    EXPECT_EQ(QFileInfo(set.first()).fileName(), QStringLiteral("x86BOOT.img"));
 }
 
 TEST(PresetLibrary, SparseCopyKeepsTheData)

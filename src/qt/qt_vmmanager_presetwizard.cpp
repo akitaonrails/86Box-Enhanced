@@ -39,6 +39,7 @@
 #include <QPushButton>
 #include <QRadioButton>
 #include <QRegularExpression>
+#include <QSignalBlocker>
 #include <QSplitter>
 #include <QStackedWidget>
 #include <QUrl>
@@ -662,6 +663,9 @@ VMManagerPresetWizard::osChanged()
     useMedia_->setEnabled(mediaReason.isEmpty());
     useMedia_->setText(mediaReason.isEmpty() ? tr("Install it myself from its disks")
                                              : tr("Install from its disks: %1").arg(mediaReason));
+    // Choosing for the user mustn't run this again (useMaster_'s toggled is connected here): the
+    // nested run would add the source links, and this one add them a second time.
+    const QSignalBlocker block(useMaster_);
     if (!useMaster_->isEnabled() && useMaster_->isChecked())
         useMedia_->setChecked(true);
     if (!useMedia_->isEnabled() && useMedia_->isChecked())
@@ -933,11 +937,13 @@ VMManagerPresetWizard::create()
     } else {
         PresetCatalog::Media media;
         if (os) {
-            const auto found = library_.findMedia(os->id);
-            if (found.floppies.size() > 1)
-                media.floppy = PresetLibrary::writePlaylist(found.floppies, dir.filePath(QStringLiteral("install.m3u")));
-            else if (!found.floppies.isEmpty())
-                media.floppy = found.floppies.first();
+            const auto found    = library_.findMedia(os->id);
+            const auto floppies = PresetLibrary::installSet(found.floppies, p->fdd.value(0));
+            if (!floppies.isEmpty())
+                media.floppy = floppies.first();
+            if (floppies.size() > 1)
+                // Relative to the machine's folder, as hdd_01_fn is, so the machine can be moved.
+                media.playlist = QFileInfo(PresetLibrary::writePlaylist(floppies, dir.filePath(QStringLiteral("install.m3u")))).fileName();
             if (!found.cds.isEmpty())
                 media.cdrom = found.cds.first();
         }

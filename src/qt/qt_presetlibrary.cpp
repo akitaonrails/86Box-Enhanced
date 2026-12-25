@@ -18,6 +18,7 @@
 #include <QCoreApplication>
 #include <QDir>
 #include <QDirIterator>
+#include <QMap>
 #include <QFile>
 #include <QFileInfo>
 #include <QRegularExpression>
@@ -241,6 +242,52 @@ PresetLibrary::findMediaIn(const QString &dir)
     std::sort(found.floppies.begin(), found.floppies.end(), cmp);
     std::sort(found.cds.begin(), found.cds.end(), cmp);
     return found;
+}
+
+static qint64
+driveBytes(const QString &type)
+{
+    // The largest image each drive type takes; 3.5" HD allows DMF (1.68 MB) disks.
+    static const QPair<const char *, qint64> sizes[] = {
+        { "525_1dd", 184320 }, { "525_2dd", 368640 },  { "525_qd", 737280 },  { "525_2hd", 1228800 },
+        { "35_1dd", 368640 },  { "35_2dd", 737280 },   { "35_2hd", 1802240 }, { "35_2ed", 2949120 },
+    };
+    for (const auto &s : sizes) {
+        if (type == QLatin1String(s.first))
+            return s.second;
+    }
+    return 0; // unknown: any
+}
+
+QStringList
+PresetLibrary::installSet(const QStringList &floppies, const QString &driveType)
+{
+    // One set per folder.
+    QMap<QString, QStringList> sets;
+    QMap<QString, qint64>      largest;
+    for (const auto &f : floppies) {
+        const QFileInfo fi(f);
+        sets[fi.absolutePath()] << f;
+        largest[fi.absolutePath()] = qMax(largest.value(fi.absolutePath()), fi.size());
+    }
+    QStringList chosen = floppies;
+    if (sets.size() > 1) {
+        const qint64 cap  = driveBytes(driveType);
+        QString      best;
+        for (auto it = largest.constBegin(); it != largest.constEnd(); ++it) {
+            const bool fits = cap == 0 || it.value() <= cap;
+            if (fits && (best.isEmpty() || it.value() > largest.value(best)))
+                best = it.key();
+        }
+        if (!best.isEmpty())
+            chosen = sets.value(best);
+    }
+    // floppies is in disk order already: a stable sort keeps it among the rest.
+    static const QRegularExpression boot(QStringLiteral("install|boot"), QRegularExpression::CaseInsensitiveOption);
+    std::stable_sort(chosen.begin(), chosen.end(), [](const QString &a, const QString &b) {
+        return boot.match(QFileInfo(a).completeBaseName()).hasMatch() && !boot.match(QFileInfo(b).completeBaseName()).hasMatch();
+    });
+    return chosen;
 }
 
 PresetLibrary::Found
