@@ -49,7 +49,15 @@ Leave the Wizard on its default folder and make that folder a symlink to where t
 ```sh
 mkdir -p ~/.local/share/86Box
 ln -s /path/to/library ~/.local/share/86Box/library      # e.g. an NFS mount
+ln -s /path/to/library/roms ~/.local/share/86Box/roms    # if the ROM set lives there too
 ```
+
+Move an existing `~/.local/share/86Box/roms` folder aside before linking it, and keep any ROMs you
+added by hand that no public set carries (the Roland MT-32 and CM-32L ones, under `sound/`). In
+the builder's layout they go in the library's `roms-extra/`, which `tools/fetch.py roms` copies into
+`roms/` after every unpack. 86Box reads ROMs only from `~/.local/share/86Box/roms` (and the same
+folder under `$XDG_DATA_DIRS`), and the Wizard's **Download ROMs** writes into it file by file, so
+the link and the extra ROMs survive a download.
 
 Check that `~/.local/share/86Box/library/images/hdd` lists the presets. If the share isn't mounted, the
 Wizard's OS page says the library folder doesn't exist and offers no pre-installed disks; mount it and
