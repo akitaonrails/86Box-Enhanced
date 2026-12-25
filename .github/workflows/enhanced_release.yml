@@ -5,6 +5,8 @@ name: 86Box-Enhanced release
 # - AppImages for x86_64 and arm64 (packaging/appimage/build.sh, as built locally).
 # - The Arch package 86box-enhanced-bin, made from the x86_64 AppImage
 #   (packaging/arch/86box-enhanced-bin, packaging/arch/update-bin.sh).
+# - A portable Windows x64 zip: the MSYS2 UCRT64 build with static Qt 6 that
+#   cmake_windows_msys2.yml makes, with the regular (release) preset.
 #
 # With "publish" ticked, it also creates the GitHub release v<version> at the commit built, with
 # those files, and, when the repository has an AUR_SSH_PRIVATE_KEY secret (the key of the AUR
@@ -111,10 +113,53 @@ jobs:
           include-hidden-files: true
           if-no-files-found: error
 
+  windows:
+    name: Windows x64
+    needs: appimage   # for the version
+    runs-on: windows-2022
+    defaults:
+      run:
+        shell: msys2 {0}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Prepare MSYS2 environment
+        uses: ./.github/actions/setup-msys2
+        with:
+          msystem: UCRT64
+
+      - name: Configure CMake
+        run: cmake -S . -B build --preset regular -D QT=on -D USE_QT6=on
+
+      - name: Build
+        run: cmake --build build
+
+      - name: Generate package
+        run: cmake --install build
+
+      # 86Box.exe and what it needs, with the licence and the Wizard's notes on where it looks.
+      - name: Make the zip
+        shell: pwsh
+        env:
+          VERSION: ${{ needs.appimage.outputs.version }}
+        run: |
+          Copy-Item COPYING build/artifacts/
+          Copy-Item packaging/windows/README.txt build/artifacts/
+          Compress-Archive -Path build/artifacts/* -DestinationPath "86Box-Enhanced-$env:VERSION-windows-x64.zip"
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: 86Box-Enhanced-${{ needs.appimage.outputs.version }}-windows-x64.zip
+          path: 86Box-Enhanced-${{ needs.appimage.outputs.version }}-windows-x64.zip
+          if-no-files-found: error
+
   release:
     name: GitHub release
     if: inputs.publish
-    needs: [appimage, arch]
+    needs: [appimage, arch, windows]
     runs-on: ubuntu-26.04
     permissions:
       contents: write
@@ -134,7 +179,7 @@ jobs:
           gh release create "v$VERSION" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
             --title "86Box-Enhanced $VERSION" \
             --notes "86Box with the VM Manager's preset Wizard, built from $GITHUB_SHA." \
-            dist/*.AppImage dist/*.pkg.tar.zst
+            dist/*.AppImage dist/*.pkg.tar.zst dist/*.zip
 
   aur:
     name: AUR (86box-enhanced-bin)
