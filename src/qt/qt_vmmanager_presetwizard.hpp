@@ -25,6 +25,7 @@
 #include "qt_presetlibrary.hpp"
 
 class QComboBox;
+class QFrame;
 class QLabel;
 class QLineEdit;
 class QListWidget;
@@ -52,6 +53,9 @@ public:
     // True when the ROMs were installed.
     static bool downloadPinnedRoms(QWidget *parent);
 
+protected:
+    bool eventFilter(QObject *watched, QEvent *event) override;
+
 private slots:
     void back();
     void next();
@@ -74,6 +78,9 @@ private:
     void     showPage(int page);
     void     refreshMedia();
     void     setLibrary(const QString &path);
+    void     showArt();
+    void     refreshSetupCard();
+    bool     libraryHasMasters() const;
     bool     hasMedia(const PresetOs &os) const;
     bool     create();
 
@@ -100,6 +107,9 @@ private:
     QLabel      *presetText_   = nullptr;
     QLabel      *romStatus_    = nullptr;
     QPushButton *romButton_    = nullptr;
+    QFrame      *setupCard_    = nullptr;
+    QLabel      *setupText_    = nullptr;
+    QPushButton *setupRoms_    = nullptr;
 
     // OS page
     QListWidget  *osList_       = nullptr;

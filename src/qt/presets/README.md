@@ -56,6 +56,11 @@ Wizard's OS page says the library folder doesn't exist and offers no pre-install
 reopen the Wizard. Masters can stay read-only on the share: the Wizard only reads them, and the copy
 it makes in the new machine's folder is writable.
 
+When the library folder is missing or holds no pre-installed disks, or ROM files are missing, the
+Wizard's first page shows a "Before you start" card saying what's missing. It links here (the link is
+`SETUP_GUIDE_URL` in `qt_vmmanager_presetwizard.cpp`) and has **Choose library folder**,
+**Download ROMs** and **Check again** buttons.
+
 The "Preset library" field on the Wizard's OS page and `$INFINITEPC_ROOT` also point it elsewhere.
 They're for trying out another library; for everyday use prefer the symlink.
 

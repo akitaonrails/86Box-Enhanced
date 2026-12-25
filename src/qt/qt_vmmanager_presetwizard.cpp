@@ -23,10 +23,12 @@
 #include <QDebug>
 #include <QDesktopServices>
 #include <QDir>
+#include <QEvent>
 #include <QEventLoop>
 #include <QFile>
 #include <QFileDialog>
 #include <QFormLayout>
+#include <QFrame>
 #include <QGroupBox>
 #include <QHBoxLayout>
 #include <QLabel>
@@ -66,6 +68,10 @@ VMManagerPresetWizard::loadCatalog(PresetCatalog &catalog, QString *error)
     }
     return catalog.load(f.readAll(), error);
 }
+
+// Where a user reads how to set the library and ROMs up (the "Keeping the library on another disk
+// or a NAS" section and the ones around it).
+static const char *SETUP_GUIDE_URL = "https://github.com/akitaonrails/86Box-Enhanced/blob/master/src/qt/presets/README.md#the-library";
 
 static QString
 configuredLibrary()
@@ -118,6 +124,7 @@ VMManagerPresetWizard::VMManagerPresetWizard(QWidget *parent)
     connect(cancelBtn, &QPushButton::clicked, this, &QDialog::reject);
 
     fillPresets();
+    refreshSetupCard();
     showPage(PageMachine);
 }
 
@@ -130,6 +137,37 @@ VMManagerPresetWizard::buildMachinePage()
 {
     auto *page   = new QWidget;
     auto *layout = new QVBoxLayout(page);
+
+    // Shown when the library or the ROMs aren't there yet, so a first-time user isn't left with
+    // greyed-out computers and blank disks without knowing why.
+    setupCard_ = new QFrame;
+    setupCard_->setObjectName(QStringLiteral("setupCard"));
+    setupCard_->setStyleSheet(QStringLiteral("#setupCard { border: 1px solid palette(highlight); border-radius: 6px; "
+                                             "background: palette(alternate-base); }"));
+    auto *cl   = new QVBoxLayout(setupCard_);
+    setupText_ = new QLabel;
+    setupText_->setWordWrap(true);
+    setupText_->setTextFormat(Qt::RichText);
+    cl->addWidget(setupText_);
+    auto *cb       = new QHBoxLayout;
+    auto *guideBt  = new QPushButton(tr("Open the setup guide"));
+    auto *chooseBt = new QPushButton(tr("Choose library folder…"));
+    setupRoms_     = new QPushButton(tr("Download ROMs…"));
+    auto *recheck  = new QPushButton(tr("Check again"));
+    cb->addWidget(guideBt);
+    cb->addWidget(chooseBt);
+    cb->addWidget(setupRoms_);
+    cb->addWidget(recheck);
+    cb->addStretch();
+    cl->addLayout(cb);
+    layout->addWidget(setupCard_);
+    connect(guideBt, &QPushButton::clicked, this, []() { QDesktopServices::openUrl(QUrl(QString::fromLatin1(SETUP_GUIDE_URL))); });
+    connect(chooseBt, &QPushButton::clicked, this, &VMManagerPresetWizard::chooseLibrary);
+    connect(setupRoms_, &QPushButton::clicked, this, &VMManagerPresetWizard::downloadRoms);
+    connect(recheck, &QPushButton::clicked, this, [this]() {
+        setLibrary(library_.root());
+        fillPresets();
+    });
 
     auto *filters = new QHBoxLayout;
     era_          = new QComboBox;
@@ -159,7 +197,10 @@ VMManagerPresetWizard::buildMachinePage()
     auto *dl     = new QVBoxLayout(detail);
     presetArt_   = new QLabel;
     presetArt_->setAlignment(Qt::AlignCenter);
-    presetArt_->setMinimumSize(400, 300);
+    // The picture takes the room the text leaves, and is redrawn to fit it (see eventFilter).
+    presetArt_->setMinimumSize(160, 120);
+    presetArt_->setSizePolicy(QSizePolicy::Ignored, QSizePolicy::Ignored);
+    presetArt_->installEventFilter(this);
     presetText_ = new QLabel;
     presetText_->setWordWrap(true);
     presetText_->setTextFormat(Qt::RichText);
@@ -167,8 +208,8 @@ VMManagerPresetWizard::buildMachinePage()
     romStatus_ = new QLabel;
     romStatus_->setWordWrap(true);
     romButton_ = new QPushButton(tr("Download ROMs…"));
-    dl->addWidget(presetArt_);
-    dl->addWidget(presetText_, 1);
+    dl->addWidget(presetArt_, 1);
+    dl->addWidget(presetText_);
     dl->addWidget(romStatus_);
     dl->addWidget(romButton_, 0, Qt::AlignLeft);
     split->addWidget(detail);
@@ -275,6 +316,22 @@ memText(int kb)
 }
 
 void
+VMManagerPresetWizard::showArt()
+{
+    const auto *p = currentPreset();
+    if (p)
+        presetArt_->setPixmap(art(*p, presetArt_->size().boundedTo(QSize(440, 330))));
+}
+
+bool
+VMManagerPresetWizard::eventFilter(QObject *watched, QEvent *event)
+{
+    if (watched == presetArt_ && event->type() == QEvent::Resize)
+        showArt();
+    return QDialog::eventFilter(watched, event);
+}
+
+void
 VMManagerPresetWizard::presetChanged()
 {
     const auto *p = currentPreset();
@@ -286,7 +343,7 @@ VMManagerPresetWizard::presetChanged()
         updateButtons();
         return;
     }
-    presetArt_->setPixmap(art(*p, QSize(440, 330)));
+    showArt();
     const int   m       = machine_get_machine_from_internal_name(p->machine.toUtf8().constData());
     const char *board   = m >= 0 ? machine_getname(m) : nullptr;
     QString     specs   = QStringLiteral("<table cellspacing=2>");
@@ -317,6 +374,46 @@ VMManagerPresetWizard::downloadRoms()
 {
     downloadPinnedRoms(this);
     fillPresets();
+    refreshSetupCard();
+}
+
+bool
+VMManagerPresetWizard::libraryHasMasters() const
+{
+    const QDir hdd(QDir(library_.root()).filePath(QStringLiteral("images/hdd")));
+    return !hdd.entryList(QDir::Dirs | QDir::NoDotAndDotDot).isEmpty();
+}
+
+void
+VMManagerPresetWizard::refreshSetupCard()
+{
+    int total = 0, noRoms = 0;
+    for (const auto *p : catalog_.presets(QString(), PresetCatalog::Order::HighEndFirst)) {
+        total++;
+        noRoms += romsMissing(*p) ? 1 : 0;
+    }
+    const auto where   = QDir::toNativeSeparators(library_.root()).toHtmlEscaped();
+    const bool library = libraryHasMasters();
+    QStringList items;
+    if (!QDir(library_.root()).exists())
+        items << tr("<li><b>No preset library at %1.</b> That folder holds the pre-installed hard disks "
+                    "(<i>images/hdd</i>) and install media; without it every system is installed from its own "
+                    "disks. If your library is on another disk or a NAS, make that folder a symbolic link to "
+                    "it (the setup guide shows how), or choose the library's folder here.</li>")
+                     .arg(where);
+    else if (!library)
+        items << tr("<li><b>The preset library at %1 has no pre-installed hard disks</b> (no <i>images/hdd</i> "
+                    "folder). Check that it's the right folder, and that the share it links to is mounted.</li>")
+                     .arg(where);
+    if (noRoms == total)
+        items << tr("<li><b>The 86Box ROM files are missing</b>, so no computer can be chosen yet. "
+                    "Download ROMs fetches the set this catalog was tested with.</li>");
+    else if (noRoms > 0)
+        items << tr("<li>%n computer(s) lack their ROM files. Download ROMs fetches the set this catalog was "
+                    "tested with.</li>", nullptr, noRoms);
+    setupRoms_->setVisible(noRoms > 0);
+    setupCard_->setVisible(!items.isEmpty());
+    setupText_->setText(tr("<p><b>Before you start</b></p><ul>%1</ul>").arg(items.join(QString())));
 }
 
 bool
@@ -389,6 +486,7 @@ VMManagerPresetWizard::buildOsPage()
     outer->addLayout(lib);
     libraryNote_ = new QLabel;
     libraryNote_->setWordWrap(true);
+    libraryNote_->setOpenExternalLinks(true);
     outer->addWidget(libraryNote_);
     connect(browse, &QPushButton::clicked, this, &VMManagerPresetWizard::chooseLibrary);
     connect(libraryPath_, &QLineEdit::editingFinished, this, [this]() { setLibrary(libraryPath_->text()); });
@@ -499,12 +597,14 @@ VMManagerPresetWizard::fillOses()
     const auto where = QDir::toNativeSeparators(library_.root());
     if (!QDir(library_.root()).exists())
         libraryNote_->setText(tr("<b>The preset library folder %1 does not exist.</b> Choose the folder that holds "
-                                 "your pre-installed disks (its <i>images/hdd</i> folder) to get ready-to-boot machines.")
-                                  .arg(where.toHtmlEscaped()));
+                                 "your pre-installed disks (its <i>images/hdd</i> folder) to get ready-to-boot machines. "
+                                 "<a href=\"%2\">How to set up the library</a>")
+                                  .arg(where.toHtmlEscaped(), QString::fromLatin1(SETUP_GUIDE_URL)));
     else if (masters == 0)
         libraryNote_->setText(tr("<b>No pre-installed disks for this computer in %1.</b> Choose another library "
-                                 "folder, or install a system yourself from its disks.")
-                                  .arg(where.toHtmlEscaped()));
+                                 "folder, or install a system yourself from its disks. "
+                                 "<a href=\"%2\">How to set up the library</a>")
+                                  .arg(where.toHtmlEscaped(), QString::fromLatin1(SETUP_GUIDE_URL)));
     else
         libraryNote_->setText(tr("%n system(s) come pre-installed for this computer.", nullptr, masters));
 }
@@ -677,6 +777,7 @@ VMManagerPresetWizard::setLibrary(const QString &path)
     const auto *item = osList_->currentItem();
     const auto  keep = item ? item->data(RoleOs).toString() : QString();
     fillOses();
+    refreshSetupCard();
     for (int i = 0; !keep.isEmpty() && i < osList_->count(); i++) {
         if (osList_->item(i)->data(RoleOs).toString() == keep && (osList_->item(i)->flags() & Qt::ItemIsEnabled)) {
             osList_->setCurrentRow(i);
