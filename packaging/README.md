@@ -44,3 +44,5 @@ Packaged builds use the standard locations:
 - ROMs: `~/.local/share/86Box/roms` (the Wizard's **Download ROMs** installs there).
 - The preset library (pre-installed disks in `images/hdd/`, media, downloads):
   `~/.local/share/86Box/library`, or the folder chosen in the Wizard, or `$INFINITEPC_ROOT`.
+  To keep the library on a NAS or another disk, make `~/.local/share/86Box/library` a symlink to it
+  (see `src/qt/presets/README.md`, "Keeping the library on another disk or a NAS").

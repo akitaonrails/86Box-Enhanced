@@ -41,6 +41,24 @@ downloads/<os>/             archives as downloaded
 A master is never used in place. The Wizard copies it (sparse) into the new machine's folder, so the
 library stays as it was built.
 
+### Keeping the library on another disk or a NAS
+
+Leave the Wizard on its default folder and make that folder a symlink to where the library really is.
+86Box then only ever sees the standard path, and nothing in its settings names the share:
+
+```sh
+mkdir -p ~/.local/share/86Box
+ln -s /path/to/library ~/.local/share/86Box/library      # e.g. an NFS mount
+```
+
+Check that `~/.local/share/86Box/library/images/hdd` lists the presets. If the share isn't mounted, the
+Wizard's OS page says the library folder doesn't exist and offers no pre-installed disks; mount it and
+reopen the Wizard. Masters can stay read-only on the share: the Wizard only reads them, and the copy
+it makes in the new machine's folder is writable.
+
+The "Preset library" field on the Wizard's OS page and `$INFINITEPC_ROOT` also point it elsewhere.
+They're for trying out another library; for everyday use prefer the symlink.
+
 ## ROMs
 
 "Download ROMs…" fetches the ROM set pinned in `catalog.json` (`roms`: a commit archive of
