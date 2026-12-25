@@ -96,6 +96,8 @@ jobs:
       - name: Make the package
         run: |
           pacman -Syu --noconfirm --needed git
+          # makepkg checks the runtime dependencies too, and the builder user can't install them.
+          pacman -S --noconfirm --needed $(. packaging/arch/86box-enhanced-bin/PKGBUILD && echo "${depends[@]}")
           useradd -m builder
           chown -R builder: .
           appimage="$PWD/appimage/86Box-Enhanced-${{ needs.appimage.outputs.version }}-x86_64.AppImage"
